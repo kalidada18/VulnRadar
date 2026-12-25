@@ -48,7 +48,6 @@ vendors:
   # --- Endpoint, identity & access ---
   - ivanti            # Ivanti Connect Secure, EPMM, EPM
   - beyondtrust       # PAM, Remote Support
-  - manageengine      # ADManager, ServiceDesk, Endpoint Central
   - crowdstrike       # Falcon sensor, platform
   - sophos            # Sophos Firewall, Intercept X
   - trend micro       # Apex One, Deep Security
@@ -60,7 +59,6 @@ vendors:
   - solarwinds        # Orion, Web Help Desk
   - servicenow        # ServiceNow platform
   - progress          # MOVEit, LoadMaster, WhatsUp Gold
-  - zohocorp          # ManageEngine, Zoho apps
 
   # --- Backup, storage & virtualisation ---
   - veeam             # Veeam Backup & Replication
