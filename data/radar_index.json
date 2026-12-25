@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T19:11:00+00:00",
-  "total_count": 35508,
-  "vendor_count": 52,
+  "generated_at": "2026-12-25T22:48:20+00:00",
+  "total_count": 35364,
+  "vendor_count": 50,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 1946
+      "count": 1959
     },
     "abb": {
       "file": "vendors/abb.json",
@@ -107,10 +107,6 @@
       "file": "vendors/linux.json",
       "count": 8140
     },
-    "manageengine": {
-      "file": "vendors/manageengine.json",
-      "count": 60
-    },
     "microsoft": {
       "file": "vendors/microsoft.json",
       "count": 8247
@@ -202,10 +198,6 @@
     "wazuh": {
       "file": "vendors/wazuh.json",
       "count": 61
-    },
-    "zohocorp": {
-      "file": "vendors/zohocorp.json",
-      "count": 97
     },
     "zyxel": {
       "file": "vendors/zyxel.json",
