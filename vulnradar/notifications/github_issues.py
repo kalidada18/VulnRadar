@@ -47,6 +47,7 @@ class GitHubIssueProvider(NotificationProvider):
         self._existing_cves: set[str] | None = None
         self._issue_map: dict[str, int] | None = None
         self._project_id: str | None = None
+        self._issues_enabled_cache: bool | None = None
 
     @staticmethod
     def _make_session(token: str) -> requests.Session:
@@ -131,14 +132,18 @@ class GitHubIssueProvider(NotificationProvider):
         r.raise_for_status()
 
     def _issues_enabled(self) -> bool:
-        """Check if issues are enabled on the repo."""
+        """Check if issues are enabled on the repo (cached per instance)."""
+        if self._issues_enabled_cache is not None:
+            return self._issues_enabled_cache
+        enabled = True
         try:
             r = self.session.get(f"https://api.github.com/repos/{self.repo}", timeout=DEFAULT_TIMEOUT)
             if r.ok:
-                return r.json().get("has_issues", True)
+                enabled = bool(r.json().get("has_issues", True))
         except Exception:
             pass
-        return True
+        self._issues_enabled_cache = enabled
+        return enabled
 
     # ─── GitHub Projects v2 ───────────────────────────────────────────
 
@@ -491,6 +496,10 @@ class GitHubIssueProvider(NotificationProvider):
             vendors: List of monitored vendors from watchlist.
             products: List of monitored products from watchlist.
         """
+        if not self._issues_enabled():
+            print(f"⚠️ GitHub Issues are disabled for {self.repo}; skipping baseline issue creation.")
+            return
+
         total = len(items)
         critical_count = len(critical_items)
         kev_count = sum(1 for i in items if bool(i.get("active_threat")))
@@ -591,6 +600,10 @@ class GitHubIssueProvider(NotificationProvider):
             items: All radar items.
             state: Optional ``StateManager`` for change statistics.
         """
+        if not self._issues_enabled():
+            print(f"⚠️ GitHub Issues are disabled for {self.repo}; skipping weekly summary issue creation.")
+            return
+
         now = dt.datetime.now(dt.timezone.utc)
         week_ago = now - dt.timedelta(days=7)
         week_start = week_ago.strftime("%b %d")
@@ -692,6 +705,10 @@ class GitHubIssueProvider(NotificationProvider):
         Returns:
             Tuple of (issues_created, escalations_added).
         """
+        if not self._issues_enabled():
+            print(f"⚠️ GitHub Issues are disabled for {self.repo}; skipping issue creation.")
+            return 0, 0
+
         existing = self._load_existing_cves()
         issue_map = self._load_issue_map()
         created = 0

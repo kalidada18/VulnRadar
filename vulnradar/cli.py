@@ -525,12 +525,15 @@ def main_notify() -> int:
         project_url=args.project_url,
     )
 
-    if is_first_run and len(candidates) > 5:
-        # First run: baseline summary only, no individual alerts
-        print(f"\n🚀 First run detected! Creating baseline summary for {len(candidates)} items.")
-        gh.send_baseline(items, candidates, repo, vendors=wl.vendors, products=wl.products)
-    else:
-        created, escalated = gh.send_all(candidates, changes_by_cve, dry_run=args.dry_run)
+    try:
+        if is_first_run and len(candidates) > 5:
+            # First run: baseline summary only, no individual alerts
+            print(f"\n🚀 First run detected! Creating baseline summary for {len(candidates)} items.")
+            gh.send_baseline(items, candidates, repo, vendors=wl.vendors, products=wl.products)
+        else:
+            created, escalated = gh.send_all(candidates, changes_by_cve, dry_run=args.dry_run)
+    except Exception as e:
+        print(f"GitHub issue notification failed: {e}")
 
     # ── Webhook providers ─────────────────────────────────────────────
     alerted_channels: dict[str, list[str]] = {}

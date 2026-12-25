@@ -8,6 +8,7 @@ import pytest
 from vulnradar.notifications import load_providers
 from vulnradar.notifications.base import NotificationProvider
 from vulnradar.notifications.discord import DiscordProvider
+from vulnradar.notifications.github_issues import GitHubIssueProvider
 from vulnradar.notifications.slack import SlackProvider
 from vulnradar.notifications.teams import TeamsProvider
 from vulnradar.state import Change
@@ -365,3 +366,56 @@ class TestTeamsSendBaseline:
         items = [_sample_item()]
         p.send_baseline(items, items, "owner/repo")
         mock_post.assert_called_once()
+
+
+# ── GitHubIssueProvider issues disabled ──────────────────────────────────────
+
+
+class TestGitHubIssueProviderIssuesDisabled:
+    def _provider(self, *, has_issues: bool) -> tuple[GitHubIssueProvider, MagicMock]:
+        provider = GitHubIssueProvider(token="test-token", repo="owner/repo")
+        session = MagicMock()
+        repo_response = MagicMock()
+        repo_response.ok = True
+        repo_response.json.return_value = {"has_issues": has_issues}
+        session.get.return_value = repo_response
+        provider.session = session
+        return provider, session
+
+    def test_send_baseline_skips_when_issues_disabled(self):
+        provider, session = self._provider(has_issues=False)
+        items = [_sample_item()]
+        provider.send_baseline(items, items, "owner/repo")
+        session.post.assert_not_called()
+        session.get.assert_called_once()
+
+    def test_send_all_skips_when_issues_disabled(self):
+        provider, session = self._provider(has_issues=False)
+        created, escalated = provider.send_all([_sample_item()], {})
+        assert (created, escalated) == (0, 0)
+        session.post.assert_not_called()
+        assert session.get.call_count == 1
+
+    def test_create_weekly_summary_skips_when_issues_disabled(self):
+        provider, session = self._provider(has_issues=False)
+        provider.create_weekly_summary([_sample_item()])
+        session.post.assert_not_called()
+        session.get.assert_called_once()
+
+    def test_repo_check_cached_across_paths(self):
+        provider, session = self._provider(has_issues=False)
+        items = [_sample_item()]
+        provider.send_baseline(items, items, "owner/repo")
+        provider.send_all([_sample_item()], {})
+        provider.create_weekly_summary(items)
+        assert session.get.call_count == 1
+        session.post.assert_not_called()
+
+    def test_issues_enabled_still_creates_issue(self):
+        provider, session = self._provider(has_issues=True)
+        response = MagicMock()
+        response.json.return_value = {"node_id": "node-1"}
+        session.post.return_value = response
+        created, _ = provider.send_all([_sample_item()], {})
+        assert created == 1
+        session.post.assert_called_once()
