@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-25T19:02:11+00:00",
-  "total_count": 28837,
-  "vendor_count": 17,
+  "generated_at": "2026-12-25T19:11:00+00:00",
+  "total_count": 35508,
+  "vendor_count": 52,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 1284
+      "count": 1946
+    },
+    "abb": {
+      "file": "vendors/abb.json",
+      "count": 107
+    },
+    "acronis": {
+      "file": "vendors/acronis.json",
+      "count": 80
     },
     "apache_software_foundation": {
       "file": "vendors/apache_software_foundation.json",
@@ -15,13 +23,45 @@
       "file": "vendors/apple.json",
       "count": 1575
     },
+    "arista_networks": {
+      "file": "vendors/arista_networks.json",
+      "count": 96
+    },
+    "atlassian": {
+      "file": "vendors/atlassian.json",
+      "count": 80
+    },
     "cisco": {
       "file": "vendors/cisco.json",
       "count": 603
     },
+    "citrix": {
+      "file": "vendors/citrix.json",
+      "count": 55
+    },
+    "d_link": {
+      "file": "vendors/d_link.json",
+      "count": 599
+    },
+    "drupal": {
+      "file": "vendors/drupal.json",
+      "count": 146
+    },
+    "elastic": {
+      "file": "vendors/elastic.json",
+      "count": 76
+    },
+    "f5": {
+      "file": "vendors/f5.json",
+      "count": 240
+    },
     "fortinet": {
       "file": "vendors/fortinet.json",
-      "count": 51
+      "count": 349
+    },
+    "gitlab": {
+      "file": "vendors/gitlab.json",
+      "count": 211
     },
     "google": {
       "file": "vendors/google.json",
@@ -39,6 +79,10 @@
       "file": "vendors/isc.json",
       "count": 64
     },
+    "ivanti": {
+      "file": "vendors/ivanti.json",
+      "count": 327
+    },
     "jahlives": {
       "file": "vendors/jahlives.json",
       "count": 61
@@ -47,9 +91,25 @@
       "file": "vendors/jenkins_project.json",
       "count": 272
     },
+    "jetbrains": {
+      "file": "vendors/jetbrains.json",
+      "count": 258
+    },
+    "joomla_project": {
+      "file": "vendors/joomla_project.json",
+      "count": 76
+    },
+    "juniper_networks": {
+      "file": "vendors/juniper_networks.json",
+      "count": 304
+    },
     "linux": {
       "file": "vendors/linux.json",
       "count": 8140
+    },
+    "manageengine": {
+      "file": "vendors/manageengine.json",
+      "count": 60
     },
     "microsoft": {
       "file": "vendors/microsoft.json",
@@ -59,17 +119,97 @@
       "file": "vendors/mozilla.json",
       "count": 1278
     },
+    "ni": {
+      "file": "vendors/ni.json",
+      "count": 77
+    },
     "openssl": {
       "file": "vendors/openssl.json",
       "count": 72
+    },
+    "palo_alto_networks": {
+      "file": "vendors/palo_alto_networks.json",
+      "count": 62
+    },
+    "progress": {
+      "file": "vendors/progress.json",
+      "count": 58
+    },
+    "progress_software": {
+      "file": "vendors/progress_software.json",
+      "count": 140
+    },
+    "progress_software_corporation": {
+      "file": "vendors/progress_software_corporation.json",
+      "count": 120
+    },
+    "qnap_systems_inc": {
+      "file": "vendors/qnap_systems_inc.json",
+      "count": 156
+    },
+    "qualcomm_inc": {
+      "file": "vendors/qualcomm_inc.json",
+      "count": 863
     },
     "red_hat": {
       "file": "vendors/red_hat.json",
       "count": 294
     },
+    "solarwinds": {
+      "file": "vendors/solarwinds.json",
+      "count": 135
+    },
+    "sonicwall": {
+      "file": "vendors/sonicwall.json",
+      "count": 104
+    },
+    "splunk": {
+      "file": "vendors/splunk.json",
+      "count": 192
+    },
+    "synology": {
+      "file": "vendors/synology.json",
+      "count": 85
+    },
+    "tp_link": {
+      "file": "vendors/tp_link.json",
+      "count": 65
+    },
+    "tp_link_systems_inc": {
+      "file": "vendors/tp_link_systems_inc.json",
+      "count": 146
+    },
+    "trend_micro_inc": {
+      "file": "vendors/trend_micro_inc.json",
+      "count": 145
+    },
+    "ubiquiti_inc": {
+      "file": "vendors/ubiquiti_inc.json",
+      "count": 120
+    },
+    "veeam": {
+      "file": "vendors/veeam.json",
+      "count": 108
+    },
     "vmware": {
       "file": "vendors/vmware.json",
       "count": 114
+    },
+    "watchguard": {
+      "file": "vendors/watchguard.json",
+      "count": 168
+    },
+    "wazuh": {
+      "file": "vendors/wazuh.json",
+      "count": 61
+    },
+    "zohocorp": {
+      "file": "vendors/zohocorp.json",
+      "count": 97
+    },
+    "zyxel": {
+      "file": "vendors/zyxel.json",
+      "count": 94
     }
   }
 }

@@ -1,0 +1,5934 @@
+{
+  "generated_at": "2026-12-25T19:11:00+00:00",
+  "vendor": "zyxel",
+  "count": 94,
+  "items": [
+    {
+      "cve_id": "CVE-2022-0342",
+      "description": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg/zywall series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.20 through 4.70"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.50 through 5.20"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.32 through 5.20"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.30 through 5.20"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nsg series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.20 through 1.33 Patch 4"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:nsg series firmware",
+        "product:usg flex series firmware",
+        "product:usg/zywall series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.99844,
+      "kev": {
+        "cveID": "CVE-2022-0342",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 7.5,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 48,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2022-0556",
+      "description": "A local privilege escalation vulnerability caused by incorrect permission assignment in some directories of the Zyxel AP Configurator (ZAC) version 1.1.4, which could allow an attacker to execute arbitrary code as a local administrator.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "zyxel ap configurator (zac)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V1.1.4"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:zyxel ap configurator (zac)",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00366,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 7.2,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269",
+          "CWE-732"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-26413",
+      "description": "A command injection vulnerability in the CGI program of Zyxel VMG3312-T20A firmware version 5.30(ABFX.5)C0 could allow a local authenticated attacker to execute arbitrary OS commands on a vulnerable device via a LAN interface.",
+      "cvss_score": 8.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg3312-t20a firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.30(ABFX.5)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vmg3312-t20a firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00696,
+      "nvd": {
+        "cvss_v3_score": 8.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 7.7,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 66,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-26532",
+      "description": "A argument injection vulnerability in the 'packet-trace' CLI command of Zyxel USG/ZyWALL series firmware versions 4.09 through 4.71, USG FLEX series firmware versions 4.50 through 5.21, ATP series firmware versions 4.32 through 5.21, VPN series firmware versions 4.30 through 5.21, NSG series firmware versions 1.00 through 1.33 Patch 4, NXC2500 firmware version 6.10(AAIG.3) and earlier versions, NAP203 firmware version 6.25(ABFA.7) and earlier versions, NWA50AX firmware version 6.25(ABYW.5) and earlier versions, WAC500 firmware version 6.30(ABVS.2) and earlier versions, and WAX510D firmware version 6.30(ABTF.2) and earlier versions, that could allow a local authenticated attacker to execute arbitrary OS commands by including crafted arguments to the CLI command.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg/zywall series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.09 through 4.71"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.50 through 5.21"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.32 through 5.21"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.30 through 5.21"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nsg series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.00 through 1.33 Patch 4"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nxc2500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 6.10(AAIG.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nap203 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 6.25(ABFA.7)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nwa50ax firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 6.25(ABYW.5)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wac500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 6.30(ABVS.2)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wax510d firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 6.30(ABTF.2)"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:nap203 firmware",
+        "product:nsg series firmware",
+        "product:nwa50ax firmware",
+        "product:nxc2500 firmware",
+        "product:usg flex series firmware",
+        "product:usg/zywall series firmware",
+        "product:vpn series firmware",
+        "product:wac500 firmware",
+        "product:wax510d firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.04829,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 7.2,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-88",
+          "CWE-78"
+        ],
+        "cpe_count": 145,
+        "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30525",
+      "description": "A OS command injection vulnerability in the CGI program of Zyxel USG FLEX 100(W) firmware versions 5.00 through 5.21 Patch 1, USG FLEX 200 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 500 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 700 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 50(W) firmware versions 5.10 through 5.21 Patch 1, USG20(W)-VPN firmware versions 5.10 through 5.21 Patch 1, ATP series firmware versions 5.10 through 5.21 Patch 1, VPN series firmware versions 4.60 through 5.21 Patch 1, which could allow an attacker to modify specific files and then execute some OS commands on a vulnerable device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 100(w) firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 200 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 700 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg 20(w)-vpn firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.21 Patch 1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg 20(w)-vpn firmware",
+        "product:usg flex 100(w) firmware",
+        "product:usg flex 200 firmware",
+        "product:usg flex 50(w) firmware",
+        "product:usg flex 500 firmware",
+        "product:usg flex 700 firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.99944,
+      "kev": {
+        "cveID": "CVE-2022-30525",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls OS Command Injection Vulnerability",
+        "dateAdded": "2022-05-16",
+        "shortDescription": "A command injection vulnerability in the CGI program of some Zyxel firewall versions could allow an attacker to modify specific files and then execute some OS commands on a vulnerable device.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2022-06-06",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 10.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 32,
+        "reference_count": 11
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30526",
+      "description": "A privilege escalation vulnerability was identified in the CLI command of Zyxel USG FLEX 100(W) firmware versions 4.50 through 5.30, USG FLEX 200 firmware versions 4.50 through 5.30, USG FLEX 500 firmware versions 4.50 through 5.30, USG FLEX 700 firmware versions 4.50 through 5.30, USG FLEX 50(W) firmware versions 4.16 through 5.30, USG20(W)-VPN firmware versions 4.16 through 5.30, ATP series firmware versions 4.32 through 5.30, VPN series firmware versions 4.30 through 5.30, USG/ZyWALL series firmware versions 4.09 through 4.72, which could allow a local attacker to execute some OS commands with root privileges in some directories on a vulnerable device.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 100(w) firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.50 through 5.30"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 200 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.50 through 5.30"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.50 through 5.30"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 700 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.50 through 5.30"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.32 through 5.30"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.30 through 5.30"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.16 through 5.30"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg 20(w)-vpn firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.16 through 5.30"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg/zywall series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.09 through 4.72"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg 20(w)-vpn firmware",
+        "product:usg flex 100(w) firmware",
+        "product:usg flex 200 firmware",
+        "product:usg flex 50(w) firmware",
+        "product:usg flex 500 firmware",
+        "product:usg flex 700 firmware",
+        "product:usg/zywall series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01153,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 50,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2022-34747",
+      "description": "A format string vulnerability in Zyxel NAS326 firmware versions prior to V5.21(AAZF.12)C0 could allow an attacker to achieve unauthorized remote code execution via a crafted UDP packet.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "zyxel nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(AAZF.12)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:zyxel nas326 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01834,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-134"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-38547",
+      "description": "A post-authentication command injection vulnerability in the CLI command of Zyxel ZyWALL/USG series firmware versions 4.20 through 4.72, VPN series firmware versions 4.30 through 5.32, USG FLEX series firmware versions 4.50 through 5.32, and ATP series firmware versions 4.32 through 5.32, which could allow an authenticated attacker with administrator privileges to execute OS commands.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "zywall/usg series firmware",
+          "versions": [
+            {
+              "version": "4.20 through 4.72",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.32",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.50 through 5.32",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "version": "4.32 through 5.32",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex series firmware",
+        "product:vpn series firmware",
+        "product:zywall/usg series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.02864,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 50,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-40602",
+      "description": "A flaw in the Zyxel LTE3301-M209 firmware verisons prior to V1.00(ABLG.6)C0 could allow a remote attacker to access the device using an improper pre-configured password if the remote administration feature has been enabled by an authenticated administrator.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "lte3301-m209",
+          "versions": [
+            {
+              "version": "< V1.00(ABLG.6)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:lte3301-m209",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01161,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287",
+          "CWE-798"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-43389",
+      "description": "A buffer overflow vulnerability in the library of the web server in Zyxel NR7101 firmware prior to V1.15(ACCC.3)C0, which could allow an unauthenticated attacker to execute some OS commands or to cause denial-of-service (DoS) conditions on a vulnerable device.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nr7101 firmware",
+          "versions": [
+            {
+              "version": "< V1.15(ACCC.3)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nr7101 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0067,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 34,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-43393",
+      "description": "An improper check for unusual or exceptional conditions in the HTTP request processing function of Zyxel GS1920-24v2 firmware prior to V4.70(ABMH.8)C0, which could allow an unauthenticated attacker to corrupt the contents of the memory and result in a denial-of-service (DoS) condition on a vulnerable device.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "gs1920-24v2 firmware",
+          "versions": [
+            {
+              "version": "< V4.70(ABMH.8)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:gs1920-24v2 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00616,
+      "nvd": {
+        "cvss_v3_score": 8.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-754"
+        ],
+        "cpe_count": 92,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22913",
+      "description": "A post-authentication command injection vulnerability in the \u201caccount_operator.cgi\u201d CGI program of Zyxel USG FLEX series firmware versions 4.50 through 5.35, and VPN series firmware versions 4.30 through 5.35, which could allow a remote authenticated attacker to modify device configuration data, resulting in denial-of-service (DoS) conditions on an affected device.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.50 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.35",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:usg flex series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01291,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77"
+        ],
+        "cpe_count": 22,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22914",
+      "description": "A path traversal vulnerability in the \u201caccount_print.cgi\u201d CGI program of Zyxel USG FLEX series firmware versions 4.50 through 5.35, and VPN series firmware versions 4.30 through 5.35, which could allow a remote authenticated attacker with administrator privileges to execute unauthorized OS commands in the \u201ctmp\u201d directory by uploading a crafted file if the hotspot function were enabled.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.50 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.35",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:usg flex series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01033,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 22,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22915",
+      "description": "A buffer overflow vulnerability in the \u201cfbwifi_forward.cgi\u201d CGI program of Zyxel USG FLEX series firmware versions 4.50 through 5.35, USG FLEX 50(W) firmware versions 4.30 through 5.35, USG20(W)-VPN firmware versions 4.30 through 5.35, and VPN series firmware versions 4.30 through 5.35, which could allow a remote unauthenticated attacker to cause DoS conditions by sending a crafted HTTP request if the Facebook WiFi function were enabled on an affected device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.50 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.35",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:usg flex 50(w) firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01054,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 24,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22916",
+      "description": "The configuration parser of Zyxel ATP series firmware versions 5.10 through 5.35, USG FLEX series firmware versions 5.00 through 5.35, USG FLEX 50(W) firmware versions 5.10 through 5.35, USG20(W)-VPN firmware versions 5.10 through 5.35, and VPN series firmware versions 5.00 through 5.35, which fails to properly sanitize user input. A remote unauthenticated attacker could leverage the vulnerability to modify device configuration data, resulting in DoS conditions on an affected device if the attacker could trick an authorized administrator to switch the management mode to the cloud mode.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "version": "5.10 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "5.00 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "version": "5.10 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn firmware",
+          "versions": [
+            {
+              "version": "5.10 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "5.00 through 5.35",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00693,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 36,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22917",
+      "description": "A buffer overflow vulnerability in the \u201csdwan_iface_ipc\u201d binary of Zyxel ATP series firmware versions 5.10 through 5.32, USG FLEX series firmware versions 5.00 through 5.32, USG FLEX 50(W) firmware versions 5.10 through 5.32, USG20(W)-VPN firmware versions 5.10 through 5.32, and VPN series firmware versions 5.00 through 5.35, which could allow a remote unauthenticated attacker to cause a core dump with a request error message on a vulnerable device by uploading a crafted configuration file.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "version": "5.10 through 5.32",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "5.00 through 5.32",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "version": "5.10 through 5.32",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn firmware",
+          "versions": [
+            {
+              "version": "5.10 through 5.32",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "5.00 through 5.35",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00879,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 36,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22919",
+      "description": "The post-authentication command injection vulnerability in the Zyxel NBG6604 firmware version V1.01(ABIR.0)C0 could allow an authenticated attacker to execute some OS commands remotely by sending a crafted HTTP request.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nbg6604 firmware",
+          "versions": [
+            {
+              "version": "V1.01(ABIR.0)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nbg6604 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01587,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22920",
+      "description": "A security misconfiguration vulnerability exists in the Zyxel LTE3316-M604 firmware version V2.00(ABMP.6)C0 due to a factory default misconfiguration intended for testing purposes. A remote attacker could leverage this vulnerability to access an affected device using Telnet.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "lte3316-m604",
+          "versions": [
+            {
+              "version": "V2.00(ABMP.6)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:lte3316-m604",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00897,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-284"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22921",
+      "description": "A cross-site scripting (XSS) vulnerability in the Zyxel NBG-418N v2 firmware versions prior to V1.00(AARP.14)C0 could allow a remote authenticated attacker with administrator privileges to store malicious scripts using a web management interface parameter, resulting in denial-of-service (DoS) conditions on an affected device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nbg-418n v2 firmware",
+          "versions": [
+            {
+              "version": "< V1.00(AARP.14)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nbg-418n v2 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00502,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-22922",
+      "description": "A buffer overflow vulnerability in the Zyxel NBG-418N v2 firmware versions prior to V1.00(AARP.14)C0 could allow a remote unauthenticated attacker to cause DoS conditions by sending crafted packets if Telnet is enabled on a vulnerable device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nbg-418n v2 firmware",
+          "versions": [
+            {
+              "version": "< V1.00(AARP.14)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nbg-418n v2 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00933,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-27988",
+      "description": "The post-authentication command injection vulnerability in the Zyxel NAS326 firmware versions prior to V5.21(AAZF.13)C0 could allow an authenticated attacker with administrator privileges to execute some operating system (OS) commands on an affected device remotely.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "version": "< V5.21(AAZF.13)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01363,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 6,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-27991",
+      "description": "The post-authentication command injection vulnerability in the CLI command of Zyxel ATP series firmware versions 4.32 through 5.35, USG FLEX series firmware versions 4.50 through 5.35, USG FLEX 50(W) firmware versions 4.16 through 5.35, USG20(W)-VPN firmware versions 4.16 through 5.35, and VPN series firmware versions 4.30 through 5.35, which could allow an authenticated attacker to execute some OS commands remotely.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "version": "4.32 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.50 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "version": "4.16 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn firmware",
+          "versions": [
+            {
+              "version": "4.16 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.35",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01453,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 38,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-27992",
+      "description": "The pre-authentication command injection vulnerability in the Zyxel NAS326 firmware versions prior to\u00a0V5.21(AAZF.14)C0, NAS540 firmware versions prior to\u00a0V5.21(AATB.11)C0, and NAS542\u00a0firmware versions prior to V5.21(ABAG.11)C0 could allow an unauthenticated attacker to execute some operating system (OS) commands remotely by sending a crafted HTTP request.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(AAZF.14)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas540 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(AATB.11)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(ABAG.11)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas540 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.82264,
+      "kev": {
+        "cveID": "CVE-2023-27992",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Network-Attached Storage (NAS) Devices",
+        "vulnerabilityName": "Zyxel Multiple NAS Devices Command Injection Vulnerability",
+        "dateAdded": "2023-06-23",
+        "shortDescription": "Multiple Zyxel network-attached storage (NAS) devices contain a pre-authentication command injection vulnerability that could allow an unauthenticated attacker to execute commands remotely via a crafted HTTP request.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2023-07-14",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 6,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2023-28767",
+      "description": "The configuration parser fails to sanitize user-controlled input in the Zyxel ATP series firmware versions 5.10 through 5.36, USG FLEX series firmware versions\u00a05.00 through 5.36,\u00a0 USG FLEX 50(W) series firmware versions 5.10 through 5.36, \n\nUSG20(W)-VPN series firmware versions 5.10 through 5.36, and VPN series firmware versions 5.00 through 5.36. An unauthenticated, LAN-based attacker could leverage the vulnerability to inject some operating system (OS) commands into the device configuration data on an affected device when the cloud management mode is enabled.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00404,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 44,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-28769",
+      "description": "The buffer overflow vulnerability in the library \u201clibclinkc.so\u201d of the web server \u201czhttpd\u201d in Zyxel DX5401-B0 firmware versions prior to V5.17(ABYO.1)C0 could allow a remote unauthenticated attacker to execute some OS commands or to cause denial-of-service (DoS) conditions on a vulnerable device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "dx5401-b0 firmware",
+          "versions": [
+            {
+              "version": "< V5.17(ABYO.1)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:dx5401-b0 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0542,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-28770",
+      "description": "The sensitive information exposure vulnerability in the CGI \u201cExport_Log\u201d and the binary \u201czcmd\u201d in Zyxel DX5401-B0 firmware versions prior to V5.17(ABYO.1)C0 could allow a remote unauthenticated attacker to read the system files and to retrieve the password of the supervisor from the encrypted file.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "dx5401-b0 firmware",
+          "versions": [
+            {
+              "version": "< V5.17(ABYO.1)C0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:dx5401-b0 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.57778,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-200",
+          "CWE-203"
+        ],
+        "cpe_count": 2,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2023-28771",
+      "description": "Improper error message handling in Zyxel ZyWALL/USG series firmware versions 4.60 through 4.73, VPN series firmware versions 4.60 through 5.35, USG FLEX series firmware versions 4.60 through 5.35, and ATP series firmware versions 4.60 through 5.35, which could allow an unauthenticated attacker to execute some OS commands remotely by sending crafted packets to an affected device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "zywall/usg series firmware",
+          "versions": [
+            {
+              "version": "4.60 through 4.73",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.60 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.60 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "version": "4.60 through 5.35",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex series firmware",
+        "product:vpn series firmware",
+        "product:zywall/usg series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.99284,
+      "kev": {
+        "cveID": "CVE-2023-28771",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls OS Command Injection Vulnerability",
+        "dateAdded": "2023-05-31",
+        "shortDescription": "Zyxel ATP, USG FLEX, VPN, and ZyWALL/USG firewalls allow for improper error message handling which could allow an unauthenticated attacker to execute OS commands remotely by sending crafted packets to an affected device.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2023-06-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 40,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2023-33009",
+      "description": "A buffer overflow vulnerability in the notification function in Zyxel ATP series firmware versions 4.60 through 5.36 Patch 1, USG FLEX series firmware versions 4.60 through 5.36 Patch 1, USG FLEX 50(W) firmware versions 4.60 through 5.36 Patch 1, USG20(W)-VPN firmware versions 4.60 through 5.36 Patch 1, VPN series firmware versions 4.60 through 5.36 Patch 1, ZyWALL/USG series firmware versions 4.60 through 4.73 Patch 1, could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and even a remote code execution on an affected device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "zywall/usg series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 4.73 Patch 1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn firmware",
+        "product:vpn series firmware",
+        "product:zywall/usg series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.28144,
+      "kev": {
+        "cveID": "CVE-2023-33009",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls Buffer Overflow Vulnerability",
+        "dateAdded": "2023-06-05",
+        "shortDescription": "Zyxel ATP, USG FLEX, USG FLEX 50(W), USG20(W)-VPN, VPN, and ZyWALL/USG firewalls contain a buffer overflow vulnerability in the notification function that could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and remote code execution on an affected device.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2023-06-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 92,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2023-33010",
+      "description": "A buffer overflow vulnerability in the ID processing function in Zyxel ATP series firmware versions 4.32 through 5.36 Patch 1, USG FLEX series firmware versions 4.50 through 5.36 Patch 1, USG FLEX 50(W) firmware versions 4.25 through 5.36 Patch 1, USG20(W)-VPN firmware versions 4.25 through 5.36 Patch 1, VPN series firmware versions 4.30 through 5.36 Patch 1, ZyWALL/USG series firmware versions 4.25 through 4.73 Patch 1, could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and even a remote code execution on an affected device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "version": "4.32 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.50 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "version": "4.25 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn firmware",
+          "versions": [
+            {
+              "version": "4.25 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "zywall/usg series firmware",
+          "versions": [
+            {
+              "version": "4.25 through 4.73 Patch 1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn firmware",
+        "product:vpn series firmware",
+        "product:zywall/usg series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.29024,
+      "kev": {
+        "cveID": "CVE-2023-33010",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls Buffer Overflow Vulnerability",
+        "dateAdded": "2023-06-05",
+        "shortDescription": "Zyxel ATP, USG FLEX, USG FLEX 50(W), USG20(W)-VPN, VPN, and ZyWALL/USG firewalls contain a buffer overflow vulnerability in the ID processing function that could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and remote code execution on an affected device.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2023-06-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 90,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2023-33011",
+      "description": "A format string vulnerability in the Zyxel ATP series firmware versions 5.10 through 5.36 Patch 2, USG FLEX series firmware versions 5.00 through 5.36 Patch 2,  USG FLEX 50(W) series firmware versions 5.10 through 5.36 Patch 2, USG20(W)-VPN series firmware versions 5.10 through 5.36 Patch 2, and VPN series firmware versions 5.00 through 5.36 Patch 2, could allow an unauthenticated, LAN-based attacker to execute some OS commands by using a crafted PPPoE configuration on an affected device when the cloud management mode is enabled.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0034,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-134"
+        ],
+        "cpe_count": 44,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-33012",
+      "description": "A command injection vulnerability in the configuration parser of the Zyxel ATP series firmware versions 5.10 through 5.36 Patch 2, USG FLEX series firmware versions 5.00 through 5.36 Patch 2,  USG FLEX 50(W) series firmware versions 5.10 through 5.36 Patch 2, USG20(W)-VPN series firmware versions 5.10 through 5.36 Patch 2, and VPN series firmware versions 5.00 through 5.36 Patch 2,\u00a0could allow an unauthenticated, LAN-based attacker to execute some OS commands by using a crafted GRE configuration when the cloud management mode is enabled.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.09527,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 44,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-33013",
+      "description": "A post-authentication command injection vulnerability in the NTP feature of Zyxel NBG6604 firmware version V1.01(ABIR.1)C0 could allow an authenticated attacker to execute some OS commands remotely by sending a crafted HTTP request.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nbg6604 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V1.01(ABIR.1)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nbg6604 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0162,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-34138",
+      "description": "A command injection vulnerability in the hotspot management feature of the Zyxel ATP series firmware versions 4.60 through 5.36 Patch 2, USG FLEX series firmware versions 4.60 through 5.36 Patch 2,  USG FLEX 50(W) series firmware versions 4.60 through 5.36 Patch 2, USG20(W)-VPN series firmware versions 4.60 through 5.36 Patch 2, and VPN series firmware versions 4.60 through 5.36 Patch 2, could allow an unauthenticated, LAN-based attacker to execute some OS commands on an affected device if the attacker could trick an authorized administrator to add their IP address to the list of trusted RADIUS clients in advance.",
+      "cvss_score": 8.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00659,
+      "nvd": {
+        "cvss_v3_score": 8.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 44,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-34139",
+      "description": "A command injection vulnerability in the Free Time WiFi hotspot feature of the Zyxel USG FLEX series firmware versions 4.50 through 5.36 Patch 2 and VPN series firmware versions 4.20 through 5.36 Patch 2,\u00a0could allow an unauthenticated, LAN-based attacker to execute some OS commands on an affected device.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.50 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.20 through 5.36 Patch 2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:usg flex series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00731,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 30,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-34141",
+      "description": "A command injection vulnerability in the access point (AP) management feature of the Zyxel ATP series firmware versions 5.00 through 5.36 Patch 2, USG FLEX series firmware versions 5.00 through 5.36 Patch 2,  USG FLEX 50(W) series firmware versions 5.00 through 5.36 Patch 2, USG20(W)-VPN series firmware versions 5.00 through 5.36 Patch 2, VPN series firmware versions 5.00 through 5.36 Patch 2, NXC2500 firmware versions 6.10(AAIG.0) through 6.10(AAIG.3), and NXC5500 firmware versions 6.10(AAOS.0) through 6.10(AAOS.4), could allow an unauthenticated, LAN-based attacker to execute some OS commands on an affected device if the attacker could trick an authorized administrator to add their IP address to the managed AP list in advance.",
+      "cvss_score": 8.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.36 Patch 2"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nxc2500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.10(AAIG.0) through 6.10(AAIG.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nxc5500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": " 6.10(AAOS.0) through 6.10(AAOS.4)"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:nxc2500 firmware",
+        "product:nxc5500 firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00659,
+      "nvd": {
+        "cvss_v3_score": 8.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 48,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-35137",
+      "description": "An improper authentication vulnerability in the authentication module of the Zyxel NAS326 firmware version V5.21(AAZF.14)C0 and NAS542 firmware version V5.21(ABAG.11)C0 could allow an unauthenticated attacker to obtain system information by sending a crafted URL to a vulnerable device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(AAZF.14)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(ABAG.11)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00972,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-35138",
+      "description": "A command injection vulnerability in the \u201cshow_zysync_server_contents\u201d function of the Zyxel NAS326 firmware version V5.21(AAZF.14)C0 and NAS542 firmware version V5.21(ABAG.11)C0 could allow an unauthenticated attacker to execute some operating system (OS) commands by sending a crafted HTTP POST request.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(AAZF.14)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(ABAG.11)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.38805,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-37927",
+      "description": "The improper neutralization of special elements in the CGI program of the Zyxel NAS326 firmware version V5.21(AAZF.14)C0 and NAS542 firmware version V5.21(ABAG.11)C0 could allow an authenticated attacker to execute some operating system (OS) commands by sending a crafted URL to a vulnerable device.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(AAZF.14)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(ABAG.11)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01809,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2023-37928",
+      "description": "A post-authentication command injection vulnerability in the WSGI server of the Zyxel NAS326 firmware version V5.21(AAZF.14)C0 and NAS542 firmware version V5.21(ABAG.11)C0 could allow an authenticated attacker to execute some operating system (OS) commands by sending a crafted URL to a vulnerable device.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(AAZF.14)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(ABAG.11)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.60541,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2023-43314",
+      "description": "** UNSUPPORTED WHEN ASSIGNED **The buffer overflow vulnerability in the Zyxel PMG2005-T20B firmware version V1.00(ABNK.2)b11_C0\u00a0could allow an unauthenticated attacker to cause a denial of service condition via a crafted uid.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "pmg2005-t20b",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V1.00(ABNK.2)b11_C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:pmg2005-t20b",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00787,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-4398",
+      "description": "An integer overflow vulnerability in the source code of the QuickSec IPSec toolkit used in the VPN feature of the Zyxel ATP series firmware versions 4.32 through 5.37, USG FLEX series firmware versions 4.50 through 5.37, USG FLEX 50(W) series firmware versions 4.16 through 5.37, USG20(W)-VPN series firmware versions 4.16 through 5.37, and VPN series firmware versions 4.30 through 5.37, could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions on an affected device by sending a crafted IKE packet.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions 4.32 through 5.37"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions 4.50 through 5.37"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions 4.16 through 5.37"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions 4.16 through 5.37"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions 4.30 through 5.37"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "product:vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01084,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-190"
+        ],
+        "cpe_count": 23,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-4473",
+      "description": "A command injection vulnerability in the web server of the Zyxel NAS326 firmware version V5.21(AAZF.14)C0 and NAS542 firmware version V5.21(ABAG.11)C0 could allow an unauthenticated attacker to execute some operating system (OS) commands by sending a crafted URL to a vulnerable device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(AAZF.14)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(ABAG.11)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.4229,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2023-4474",
+      "description": "The improper neutralization of special elements in the WSGI server of the Zyxel NAS326 firmware version V5.21(AAZF.14)C0 and NAS542 firmware version V5.21(ABAG.11)C0 could allow an unauthenticated attacker to execute some operating system (OS) commands by sending a crafted URL to a vulnerable device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(AAZF.14)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V5.21(ABAG.11)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.23172,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2023-5372",
+      "description": "The post-authentication command injection vulnerability in Zyxel NAS326 firmware versions through V5.21(AAZF.15)C0 and NAS542 firmware versions through V5.21(ABAG.12)C0 could allow an authenticated attacker with administrator privileges to execute some operating system (OS) commands by sending a crafted query parameter attached to the URL of an affected device\u2019s web management interface.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= V5.21(AAZF.15)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= V5.21(ABAG.12)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.28472,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-5593",
+      "description": "The out-of-bounds write vulnerability in the Windows-based SecuExtender SSL VPN Client software version 4.0.4.0 could allow an authenticated local user to gain a privilege escalation by sending a crafted CREATE message.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "secuextender ssl vpn client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.4.0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:secuextender ssl vpn client",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00237,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-6398",
+      "description": "A post-authentication command injection vulnerability in the file upload binary in Zyxel ATP series firmware versions from 4.32 through 5.37 Patch 1, USG FLEX series firmware versions from 4.50 through 5.37 Patch 1, USG FLEX 50(W) series firmware versions from 4.16 through 5.37 Patch 1, USG20(W)-VPN series firmware versions from 4.16 through 5.37 Patch 1, \n\nUSG FLEX H series firmware versions from 1.10 through 1.10 Patch 1,\n\nNWA50AX firmware versions through 6.29(ABYW.3), WAC500 firmware versions through 6.65(ABVS.1), WAX300H firmware versions through 6.60(ACHF.1), and WBE660S firmware versions through 6.65(ACGG.1) could allow an authenticated attacker with administrator privileges to execute some operating system (OS) commands on an affected device via FTP.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version 4.32 through 5.37 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version 4.50 through 5.37 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": " version 4.16 through 5.37 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version 4.16 through 5.37 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nwa50ax firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< 6.29(ABYW.4)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wac500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< 6.70(ABVS.1)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wax300h firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< 6.70(ACHF.1)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wbe660s firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< 6.70(ACGG.1)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex h series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version 1.10 through 1.10 Patch 1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:nwa50ax firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex h series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "product:wac500 firmware",
+        "product:wax300h firmware",
+        "product:wbe660s firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01333,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 132,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-6764",
+      "description": "\n\n\n\n\n\n\n\n\n\n\n\nA format string vulnerability in a function of the IPSec VPN feature in Zyxel ATP series firmware versions from 4.32 through 5.37 Patch 1, USG FLEX series firmware versions from 4.50 through 5.37 Patch 1, USG FLEX 50(W) series firmware versions from 4.16 through 5.37 Patch 1, and USG20(W)-VPN series firmware versions from 4.16 through 5.37 Patch 1 could allow an attacker to achieve unauthorized remote code execution by sending a sequence of specially crafted payloads containing an invalid pointer; however, such an attack would require detailed knowledge of an affected device\u2019s memory layout and configuration.\n\n\n\n",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version 4.32 through 5.37 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version 4.50 through 5.37 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version 4.16 through 5.37 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version 4.16 through 5.37 Patch 1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00889,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-134"
+        ],
+        "cpe_count": 84,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-11253",
+      "description": "A post-authentication command injection vulnerability in the \"DNSServer\u201d parameter of the diagnostic function in the Zyxel VMG8825-T50K firmware version V5.50(ABOM.8.5)C0 and earlier could allow an authenticated attacker with administrator privileges to execute operating system (OS) commands on a vulnerable device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg8825-t50k firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= V5.50(ABOM.8.5)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vmg8825-t50k firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01112,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 12,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-11494",
+      "description": "**UNSUPPORTED WHEN ASSIGNED** The improper authentication vulnerability in the Zyxel P-6101C ADSL modem firmware version P-6101CSA6AP_20140331 could allow an unauthenticated attacker to read some device information via a crafted HTTP HEAD method.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "p-6101c firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "P-6101CSA6AP_20140331"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:p-6101c firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00676,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-11667",
+      "description": "A directory traversal vulnerability in the web management interface of Zyxel ATP series firmware versions V5.00 through V5.38, USG FLEX series firmware\u00a0versions V5.00 through V5.38,\u00a0USG FLEX 50(W) series firmware\u00a0versions V5.10 through V5.38, and\u00a0USG20(W)-VPN series firmware\u00a0versions V5.10 through V5.38 could allow an attacker to download or upload files via a crafted URL.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.00 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.00 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.10 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.10 through V5.38"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.02954,
+      "kev": {
+        "cveID": "CVE-2024-11667",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls Path Traversal Vulnerability",
+        "dateAdded": "2024-12-03",
+        "shortDescription": "Multiple Zyxel firewalls contain a path traversal vulnerability in the web management interface that could allow an attacker to download or upload files via a crafted URL.",
+        "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+        "dueDate": "2024-12-24",
+        "knownRansomwareCampaignUse": "Known"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 21,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-12009",
+      "description": "A post-authentication command injection vulnerability in the \"ZyEE\" function of the Zyxel EX5601-T1 firmware version V5.70(ACDZ.3.6)C0 and earlier could allow an authenticated attacker with administrator privileges to execute operating system (OS) commands on a vulnerable device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "ex5601-t1 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<=  V5.70(ACDZ.3.6)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ex5601-t1 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01112,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 76,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-12010",
+      "description": "A post-authentication command injection vulnerability in the \u201dzyUtilMailSend\u201d function of the Zyxel\u00a0AX7501-B1 firmware version\u00a0V5.17(ABPC.5.3)C0 and earlier could allow an authenticated attacker with administrator privileges to execute operating system (OS) commands on a vulnerable device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "ax7501-b1 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= \u00a0V5.17(ABPC.5.3)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ax7501-b1 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01112,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 84,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-12398",
+      "description": "An improper privilege management vulnerability in the web management interface of the Zyxel WBE530 firmware versions through 7.00(ACLE.3) and\u00a0WBE660S firmware versions through 6.70(ACGG.2) could allow an authenticated user with limited privileges to escalate their privileges to that of an administrator, enabling them to upload configuration files to a vulnerable device.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "wbe530 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 7.00(ACLE.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wbe660s firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 6.70(ACGG.2)"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:wbe530 firmware",
+        "product:wbe660s firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00532,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 46,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-29972",
+      "description": "** UNSUPPORTED WHEN ASSIGNED **\nThe command injection vulnerability in the CGI program \"remote_help-cgi\" in Zyxel NAS326 firmware versions before V5.21(AAZF.17)C0 and NAS542 firmware versions before\u00a0V5.21(ABAG.14)C0\u00a0could allow an unauthenticated attacker to execute some operating system (OS) commands by sending a crafted HTTP POST request.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(AAZF.17)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(ABAG.14)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.90437,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2024-29973",
+      "description": "** UNSUPPORTED WHEN ASSIGNED **\nThe command injection vulnerability in the \u201csetCookie\u201d parameter in Zyxel NAS326 firmware versions before V5.21(AAZF.17)C0 and NAS542 firmware versions before\u00a0V5.21(ABAG.14)C0 could allow an unauthenticated attacker to execute some operating system (OS) commands by sending a crafted HTTP POST request.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(AAZF.17)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(ABAG.14)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.87165,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2024-29974",
+      "description": "** UNSUPPORTED WHEN ASSIGNED **\nThe remote code execution vulnerability in the CGI program \u201cfile_upload-cgi\u201d in Zyxel NAS326 firmware versions before\u00a0V5.21(AAZF.17)C0 and NAS542 firmware versions before V5.21(ABAG.14)C0 could allow an unauthenticated attacker to execute arbitrary code by uploading a crafted configuration file to a vulnerable device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(AAZF.17)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(ABAG.14)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.22784,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-434"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2024-40890",
+      "description": "**UNSUPPORTED WHEN ASSIGNED**\nA post-authentication command injection vulnerability in the CGI program of the legacy DSL CPE Zyxel VMG4325-B10A firmware version 1.00(AAFR.4)C0_20170615 could allow an authenticated attacker to execute operating system (OS) commands on an affected device by sending a crafted HTTP POST request.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg4325-b10a firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(AAFR.4)C0_20170615"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:vmg4325-b10a firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.21561,
+      "kev": {
+        "cveID": "CVE-2024-40890",
+        "vendorProject": "Zyxel",
+        "product": "DSL CPE Devices",
+        "vulnerabilityName": "Zyxel DSL CPE OS Command Injection Vulnerability",
+        "dateAdded": "2025-02-11",
+        "shortDescription": "Multiple Zyxel DSL CPE devices contain a post-authentication command injection vulnerability in the CGI program that could allow an authenticated attacker to execute OS commands via a crafted HTTP request.",
+        "requiredAction": "The impacted product could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization if a current mitigation is unavailable.",
+        "dueDate": "2025-03-04",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 28,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-40891",
+      "description": "**UNSUPPORTED WHEN ASSIGNED**\nA post-authentication command injection vulnerability in the management commands of the legacy DSL CPE Zyxel VMG4325-B10A firmware version\u00a01.00(AAFR.4)C0_20170615 could allow an authenticated attacker to execute operating system (OS) commands\u00a0on an affected device via Telnet.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg4325-b10a firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(AAFR.4)C0_20170615"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:vmg4325-b10a firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.23645,
+      "kev": {
+        "cveID": "CVE-2024-40891",
+        "vendorProject": "Zyxel",
+        "product": "DSL CPE Devices",
+        "vulnerabilityName": "Zyxel DSL CPE OS Command Injection Vulnerability",
+        "dateAdded": "2025-02-11",
+        "shortDescription": "Multiple Zyxel DSL CPE devices contain a post-authentication command injection vulnerability in the management commands that could allow an authenticated attacker to execute OS commands via Telnet.",
+        "requiredAction": "The impacted product could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization if a current mitigation is unavailable.",
+        "dueDate": "2025-03-04",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 28,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-42057",
+      "description": "A command injection vulnerability in the IPSec VPN feature of Zyxel ATP series firmware versions from V4.32 through V5.38, USG FLEX series firmware versions from V4.50 through V5.38, USG FLEX 50(W) series firmware versions from V4.16 through V5.38, and USG20(W)-VPN series firmware versions from V4.16 through V5.38 could allow an unauthenticated attacker to execute some OS commands on an affected device by sending a crafted username to the vulnerable device. Note that this attack could be successful only if the device was configured in User-Based-PSK authentication mode and a valid user with a long username exceeding 28 characters exists.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.32 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.50 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.16 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.16 through V5.38"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01331,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 19,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-42058",
+      "description": "A null pointer dereference vulnerability in Zyxel ATP series firmware versions from V4.32 through V5.38, USG FLEX series firmware versions from V4.50 through V5.38, USG FLEX 50(W) series firmware versions from V5.20 through V5.38, and USG20(W)-VPN series firmware versions from V5.20 through V5.38 could allow an unauthenticated attacker to cause DoS conditions by sending crafted packets to a vulnerable device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.32 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.50 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.20 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.20 through V5.38"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00621,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-476"
+        ],
+        "cpe_count": 19,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-42059",
+      "description": "A post-authentication command injection vulnerability in Zyxel ATP series firmware versions from V5.00 through V5.38, USG FLEX series firmware versions from V5.00 through V5.38, USG FLEX 50(W) series firmware versions from V5.00 through V5.38, and USG20(W)-VPN series firmware versions from V5.00 through V5.38 could allow an authenticated attacker with administrator privileges to execute some OS commands on an affected device by uploading a crafted compressed language file via FTP.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.00 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.00 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.00 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.00 through V5.38"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01339,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 18,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-42060",
+      "description": "A post-authentication command injection vulnerability in Zyxel ATP series firmware versions from V4.32 through V5.38, USG FLEX series firmware versions from V4.50 through V5.38, USG FLEX 50(W) series firmware versions from V4.16 through V5.38, and USG20(W)-VPN series firmware versions from V4.16 through V5.38 could allow an authenticated attacker with administrator privileges to execute some OS commands on an affected device by uploading a crafted internal user agreement file to the vulnerable device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.32 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.50 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.16 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.16 through V5.38"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01339,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 19,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-5412",
+      "description": "A buffer overflow vulnerability in the library \"libclinkc\" of the Zyxel VMG8825-T50K firmware version 5.50(ABOM.8)C0 could allow an unauthenticated attacker to cause denial of service (DoS) conditions by sending a crafted HTTP request to a vulnerable device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg8825-t50k firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.50(ABOM.8)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vmg8825-t50k firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00662,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 100,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-6342",
+      "description": "**UNSUPPORTED WHEN ASSIGNED** A command injection vulnerability in the export-cgi program of Zyxel NAS326 firmware versions through V5.21(AAZF.18)C0 and NAS542 firmware versions through V5.21(ABAG.15)C0 could allow an unauthenticated attacker to execute some operating system (OS) commands by sending a crafted HTTP POST request.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= V5.21(AAZF.18)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= V5.21(ABAG.15)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nas326 firmware",
+        "product:nas542 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.02064,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 6,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-7203",
+      "description": "A post-authentication command injection vulnerability in Zyxel ATP series firmware versions from V4.60 through V5.38 and USG FLEX series firmware versions from V4.60 through V5.38 could allow an authenticated attacker with administrator privileges to execute some operating system (OS) commands on an affected device by executing a crafted CLI command.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.60 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V4.60 through V5.38"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01339,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 16,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-7261",
+      "description": "The improper neutralization of special elements in the parameter \"host\" in the CGI program of Zyxel NWA1123ACv3 firmware version 6.70(ABVT.4) and earlier, WAC500 firmware version 6.70(ABVS.4) \n\nand earlier, WAX655E firmware version 7.00(ACDO.1) and earlier, WBE530 firmware version 7.00(ACLE.1) \n\nand earlier, and\u00a0USG LITE 60AX firmware version\u00a0V2.00(ACIP.2) could allow an unauthenticated attacker to execute OS commands by sending a crafted cookie to a vulnerable device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nwa1123acv3 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 6.70(ABVT.4)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wac500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 6.70(ABVS.4)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wax655e firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 7.00(ACDO.1)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "wbe530 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 7.00(ACLE.1)"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg lite 60ax firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V2.00(ACIP.2)"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nwa1123acv3 firmware",
+        "product:usg lite 60ax firmware",
+        "product:wac500 firmware",
+        "product:wax655e firmware",
+        "product:wbe530 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.115,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 58,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-8234",
+      "description": "** UNSUPPORTED WHEN ASSIGNED ** A command injection vulnerability in the functions formSysCmd(), formUpgradeCert(), and formDelcert() in the Zyxel NWA1100-N firmware version 1.00(AACE.1)C0 could allow an unauthenticated attacker to execute some OS commands to access system files on an affected device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nwa1100-n firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.00(AACE.1)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nwa1100-n firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.04392,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-8748",
+      "description": "A buffer overflow vulnerability in the packet parser of the third-party library \"libclinkc\" in Zyxel VMG8825-T50K firmware versions through V5.50(ABOM.8.4)C0 could allow an attacker to cause a temporary denial of service (DoS) condition against the web management interface by sending a crafted HTTP POST request to a vulnerable device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg8825-t50k firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= V5.50(ABOM.8.4)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vmg8825-t50k firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0052,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 130,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-9200",
+      "description": "A post-authentication command injection vulnerability in the \"host\" parameter of the diagnostic function in Zyxel VMG4005-B50A firmware versions through V5.15(ABQA.2.2)C0 could allow an authenticated attacker with administrator privileges to execute operating system (OS) commands on a vulnerable device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg4005-b50a firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= V5.15(ABQA.2.2)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vmg4005-b50a firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01167,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 12,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-0890",
+      "description": "**UNSUPPORTED WHEN ASSIGNED**\nInsecure default credentials for the Telnet function in the legacy DSL CPE Zyxel VMG4325-B10A firmware version 1.00(AAFR.4)C0_20170615 could allow an attacker to log in to the management interface if the administrators have the option to change the default credentials but fail to do so.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg4325-b10a firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(AAFR.4)C0_20170615"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vmg4325-b10a firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.14462,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287",
+          "CWE-522"
+        ],
+        "cpe_count": 30,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-11730",
+      "description": "A post\u2011authentication command injection vulnerability in the Dynamic DNS (DDNS) configuration CLI command in Zyxel ATP series firmware versions from V5.35 through V5.41, USG FLEX series firmware versions from V5.35 through V5.41, USG FLEX 50(W) series firmware versions from V5.35 through V5.41, and USG20(W)-VPN series firmware versions from V5.35 through V5.41 could allow an authenticated attacker with administrator privileges to execute operating system (OS) commands on an affected device by supplying a specially crafted string as an argument to the CLI command.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V5.35 through V5.41"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V5.35 through V5.41"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V5.35 through V5.41"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V5.35 through V5.41"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01425,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-13942",
+      "description": "A command injection vulnerability in the UPnP function of the Zyxel EX3510-B0 firmware versions through 5.17(ABUP.15.1)C0 could allow a remote attacker to execute operating system (OS) commands on an affected device by sending specially crafted UPnP SOAP requests.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "ex3510-b0 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.17(ABUP.15.1)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ex3510-b0 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01152,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 38,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-13943",
+      "description": "A post-authentication command injection vulnerability in the log file download function of the Zyxel EX3301-T0 firmware versions through\u00a05.50(ABVY.7)C0 could allow an authenticated attacker to execute operating system (OS) commands on an affected device.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "ex3301-t0 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.50(ABVY.7)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ex3301-t0 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01519,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 106,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-1731",
+      "description": "An incorrect permission assignment vulnerability in the PostgreSQL commands of the Zyxel USG FLEX H series uOS firmware versions from V1.20 through V1.31 could allow an authenticated local attacker with low privileges to gain access to the Linux shell and escalate their privileges by crafting malicious scripts or modifying system configurations with administrator-level access through a stolen token. Modifying the system configuration is only possible if the administrator has not logged out and the token remains valid.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg flex h series uos firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "from V1.20 through V1.31"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:usg flex h series uos firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0097,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-732"
+        ],
+        "cpe_count": 9,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2025-6265",
+      "description": "A path traversal vulnerability in the file_upload-cgi CGI program of Zyxel NWA50AX PRO firmware version 7.10(ACGE.2) and earlier could allow an authenticated attacker with administrator privileges to access specific directories and delete files, such as the configuration file, on the affected device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nwa50ax pro firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 7.10(ACGE.2)"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nwa50ax pro firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00644,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 46,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-7673",
+      "description": "A buffer overflow vulnerability in the URL parser of the zhttpd web server in Zyxel VMG8825-T50K firmware versions prior to V5.50(ABOM.5)C0 could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and potentially execute arbitrary code by sending a specially crafted HTTP request.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg8825-t50k firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.50(ABOM.5)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vmg8825-t50k firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.007,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 52,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-8078",
+      "description": "A post-authentication command injection vulnerability in Zyxel ATP series firmware versions from V4.32 through V5.40, USG FLEX series firmware versions from V4.50 through V5.40, USG FLEX 50(W) series firmware versions from V4.16 through V5.40, and USG20(W)-VPN series firmware versions from V4.16 through V5.40 could allow an authenticated attacker with administrator privileges to execute operating system (OS) commands on the affected device by passing a crafted string as an argument to a CLI command.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V4.32 through V5.40"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "version from V4.50 through V5.40"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V4.16 through V5.40"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V4.16 through V5.40"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01498,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 19,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-8693",
+      "description": "A post-authentication command injection vulnerability in the \"priv\" parameter of Zyxel DX3300-T0 firmware version 5.50(ABVY.6.3)C0 and earlier could allow an authenticated attacker to execute operating system (OS) commands on an affected device.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "dx3300-t0 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.50(ABVY.6.3)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dx3300-t0 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01046,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 112,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-9133",
+      "description": "A missing authorization vulnerability in Zyxel ATP series firmware versions from V4.32 through V5.40, USG FLEX series firmware versions from V4.50 through V5.40, USG FLEX 50(W) series firmware versions from V4.16 through V5.40, and USG20(W)-VPN series firmware versions from V4.16 through V5.40 could allow a semi-authenticated attacker\u2014who has completed only the first stage of the two-factor authentication (2FA) process\u2014to view and download the system configuration from an affected device.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V4.32 through V5.40"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V4.50 through V5.40"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V4.16 through V5.40"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions from V4.16 through V5.40"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0718,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 19,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107441",
+      "description": "An out-of-bounds write vulnerability in the CGI program of Zyxel GS1900-24E firmware versions through 2.90(AAHK.2)C0 could allow an unauthenticated adjacent attacker  to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24e firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHK.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-8 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHH.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-8hp firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHI.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-10hp firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAZI.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-16 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHJ.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHL.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24ep firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTO.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-hpv2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTP.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-48 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHN.2)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-48hpv2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTQ.2)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:gs1900-10hp firmware",
+        "product:gs1900-16 firmware",
+        "product:gs1900-24 firmware",
+        "product:gs1900-24e firmware",
+        "product:gs1900-24ep firmware",
+        "product:gs1900-48 firmware",
+        "product:gs1900-48hpv2 firmware",
+        "product:gs1900-8 firmware",
+        "product:gs1900-8hp firmware",
+        "product:gs1900-hpv2 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00978,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-109102",
+      "description": "A buffer overflow vulnerability in the logon CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow an unauthenticated attacker on the LAN to overwrite a return address and enable the debug function.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "gs1200-5v3 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(ACPS.4)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1200-8v3 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(ACPT.4)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1200-5hpv3 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(ACPU.4)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1200-8hpv3 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(ACPV.4)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1200-10v3 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(ACPW.4)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:gs1200-10v3 firmware",
+        "product:gs1200-5hpv3 firmware",
+        "product:gs1200-5v3 firmware",
+        "product:gs1200-8hpv3 firmware",
+        "product:gs1200-8v3 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00359,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-124634",
+      "description": "A buffer overflow vulnerability in the ZDP attribute processing function of Zyxel GS1900-8 switch firmware versions through 2.90(AAHH.3)C0 could allow an adjacent, LAN-based attacker to escalate privileges and potentially execute arbitrary commands on an affected device.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-8 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHH.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-8hp firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHI.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-10hp firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAZI.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-16 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHJ.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHL.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24e firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHK.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24ep firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTO.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24hpv2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTP.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-48 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHN.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-48hpv2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTQ.3)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:gs1900-10hp firmware",
+        "product:gs1900-16 firmware",
+        "product:gs1900-24 firmware",
+        "product:gs1900-24e firmware",
+        "product:gs1900-24ep firmware",
+        "product:gs1900-24hpv2 firmware",
+        "product:gs1900-48 firmware",
+        "product:gs1900-48hpv2 firmware",
+        "product:gs1900-8 firmware",
+        "product:gs1900-8hp firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00757,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-12487",
+      "description": "An incorrect authorization vulnerability in the SNMP parameter of Zyxel EE5301-00 customized firmware version 5.63(ACLD.2)b3_D0 could allow an unauthenticated attacker to cause a denial-of-service (DoS) condition on an affected device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "ee5301-00 customized firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.63(ACLD.2)b3_D0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ee5301-00 customized firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00343,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-14818",
+      "description": "A path traversal vulnerability in the CLI command used to execute configuration files in Zyxel ATP series firmware versions from V4.32 through V5.42 Patch 1, USG FLEX series firmware versions from V4.50 through V5.42 Patch 1, USG FLEX 50(W) series firmware versions from V4.16 through V5.42 Patch 1, and USG20(W)-VPN series firmware versions from V4.16 through V5.42 Patch 1 could allow an authenticated attacker with administrator privileges to execute a crafted malicious configuration file on an affected device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "from V4.32 through V5.42 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "from V4.50 through V5.42 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "from V4.16 through V5.42 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "from V4.16 through V5.42 Patch 1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:atp series firmware",
+        "product:usg flex 50(w) series firmware",
+        "product:usg flex series firmware",
+        "product:usg20(w)-vpn series firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00359,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-1459",
+      "description": "A post-authentication command injection vulnerability in the TR-369 certificate download CGI program of the Zyxel\u00a0VMG3625-T50B firmware versions through\u00a05.50(ABPM.9.7)C0 could allow an authenticated attacker with administrator privileges to execute operating system (OS) commands on an affected device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg3625-t50b firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.50(ABPM.9.7)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vmg3625-t50b firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01048,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 12,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-1460",
+      "description": "A post-authentication command injection vulnerability in the \u201cDomainName\u201d parameter of the DHCP configuration file in Zyxel DX3301-T0 and EX3301-T0 firmware versions through 5.50(ABVY.7.1)C0 could allow an authenticated attacker with administrator privileges to execute OS commands on an affected device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "dx3301-t0 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.50(ABVY.7.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "ex3301-t0 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.50(ABVY.7.1)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dx3301-t0 firmware",
+        "product:ex3301-t0 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01303,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 90,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-6837",
+      "description": "A post-authentication command injection vulnerability in the \"export-cgi\" CGI program in Zyxel WAX650S firmware versions through 7.10(ABRM.4)C0 could allow an authenticated attacker with administrator privileges to execute OS commands on an affected device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "wax650s firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 7.10(ABRM.4)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:wax650s firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01197,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-6952",
+      "description": "A post-authentication command injection vulnerability in the \"LogServer\" field of the syslog component in Zyxel AX7501-B1 firmware versions through\u00a05.17(ABPC.7.2)C0 could allow an authenticated attacker with administrator privileges to execute OS commands on an affected device.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "ax7501-b1 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.17(ABPC.7.2)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ax7501-b1 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.02252,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-76955",
+      "description": "A buffer overflow vulnerability in the zdp_wtp binary in Zyxel NWA110AX firmware versions through 7.12(ABTG.0)C0 could allow a LAN-based attacker to escalate privileges on an affected device.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nwa110ax firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 7.12(ABTG.0)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nwa110ax firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00252,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-79614",
+      "description": "An out-of-bounds write vulnerability in \u201clibclinkc.so\u201d in Zyxel DX3301-T0/EX3301-T0 firmware versions through 5.50(ABVY.8.3)C0 could allow an unauthenticated attacker to elevate privileges and potentially execute arbitrary commands by sending a crafted HTTP request. WAN access is disabled by default on these devices.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "dx3301-t0 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.50(ABVY.8.3)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "ex3301-t0 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.50(ABVY.8.3)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dx3301-t0 firmware",
+        "product:ex3301-t0 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-7256",
+      "description": "** UNSUPPORTED WHEN ASSIGNED ** A command injection vulnerability in the CGI program of Zyxel WRE6505 v2 firmware version V1.00(ABDV.3)C0 could allow an adjacent attacker on the LAN to execute operating system (OS) commands on a vulnerable device by sending a crafted HTTP request.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "wre6505 v2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V1.00(ABDV.3)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:wre6505 v2 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01056,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-7273",
+      "description": "A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through\u00a02.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-48hpv2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTQ.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-8 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHH.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-8hp firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHI.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-10hp firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAZI.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-16 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHJ.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHL.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24e firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHK.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24ep firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTO.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24hpv2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTP.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-48 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHN.1)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:gs1900-10hp firmware",
+        "product:gs1900-16 firmware",
+        "product:gs1900-24 firmware",
+        "product:gs1900-24e firmware",
+        "product:gs1900-24ep firmware",
+        "product:gs1900-24hpv2 firmware",
+        "product:gs1900-48 firmware",
+        "product:gs1900-48hpv2 firmware",
+        "product:gs1900-8 firmware",
+        "product:gs1900-8hp firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": true,
+      "probability_score": 0.0148,
+      "kev": {
+        "cveID": "CVE-2026-7273",
+        "vendorProject": "Zyxel",
+        "product": "GS1900 Series Switches",
+        "vulnerabilityName": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
+        "dateAdded": "2026-09-21",
+        "shortDescription": "Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-09-24",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-121"
+        ],
+        "cpe_count": 20,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-7287",
+      "description": "** UNSUPPORTED WHEN ASSIGNED ** A buffer overflow vulnerability in the formWep(), formWlAc(), formPasswordSetup(), formUpgradeCert(), and formDelcert() functions of the \u201cwebs\u201d binary in Zyxel NWA1100-N customized firmware version 1.00(AACE.1)C0 could allow an attacker to trigger a denial-of-service (DoS) condition by sending a crafted HTTP request to a vulnerable device.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nwa1100-n firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.00(AACE.1)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nwa1100-n firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00322,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-86676",
+      "description": "A post-authentication command injection vulnerability in the \u201cDescription\u201d parameter of a CGI program  in Zyxel DX3300-T0 firmware versions through 5.50(ABVY.8.3)C0 could allow an authenticated attacker with administrator privileges to execute OS commands by sending a crafted HTTP request.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "dx3300-t0 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 5.50(ABVY.8.3)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dx3300-t0 firmware",
+        "vendor:zyxel"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01326,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    }
+  ]
+}

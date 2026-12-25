@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:02:11+00:00",
+  "generated_at": "2026-12-25T19:11:00+00:00",
   "vendor": "microsoft",
   "count": 8247,
   "items": [
@@ -334276,8 +334276,10 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
+        "product:routeros-tftp",
         "product:wds",
-        "vendor:microsoft"
+        "vendor:microsoft",
+        "vendor:mikrotik"
       ],
       "active_threat": false,
       "probability_score": 0.05397,

@@ -1,0 +1,4321 @@
+{
+  "generated_at": "2026-12-25T19:11:00+00:00",
+  "vendor": "acronis",
+  "count": 80,
+  "items": [
+    {
+      "cve_id": "CVE-2022-0483",
+      "description": "Local privilege escalation due to insecure folder permissions. The following products are affected: Acronis VSS Doctor (Windows) before build 53",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis vss doctor",
+          "versions": [
+            {
+              "lessThan": "53",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis vss doctor",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00204,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 4.6,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427",
+          "CWE-732"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-24113",
+      "description": "Local privilege escalation due to excessive permissions assigned to child processes. The following products are affected: Acronis Cyber Protect 15 (Windows) before build 28035, Acronis Agent (Windows) before build 27147, Acronis Cyber Protect Home Office (Windows) before build 39612, Acronis True Image 2021 (Windows) before build 39287",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "lessThan": "28035",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis agent",
+          "versions": [
+            {
+              "lessThan": "27147",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "lessThan": "39612",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image 2021",
+          "versions": [
+            {
+              "lessThan": "39287",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis agent",
+        "product:acronis cyber protect 15",
+        "product:acronis cyber protect home office",
+        "product:acronis true image 2021",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00216,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 4.6,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-250",
+          "CWE-276"
+        ],
+        "cpe_count": 12,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-24114",
+      "description": "Local privilege escalation due to race condition on application startup. The following products are affected: Acronis Cyber Protect Home Office (macOS) before build 39605, Acronis True Image 2021 (macOS) before build 39287",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "lessThan": "39605",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image 2021",
+          "versions": [
+            {
+              "lessThan": "39287",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect home office",
+        "product:acronis true image 2021",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00159,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 4.4,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-362"
+        ],
+        "cpe_count": 7,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-24115",
+      "description": "Local privilege escalation due to unrestricted loading of unsigned libraries. The following products are affected: Acronis Cyber Protect Home Office (macOS) before build 39605, Acronis True Image 2021 (macOS) before build 39287",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "lessThan": "39605",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image 2021",
+          "versions": [
+            {
+              "lessThan": "39287",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect home office",
+        "product:acronis true image 2021",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00165,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 4.6,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 7,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30695",
+      "description": "Local privilege escalation due to excessive permissions assigned to child processes. The following products are affected: Acronis Snap Deploy (Windows) before build 3640",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis snap deploy",
+          "versions": [
+            {
+              "lessThan": "3640",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis snap deploy",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00197,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 4.6,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-250",
+          "CWE-269"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30696",
+      "description": "Local privilege escalation due to a DLL hijacking vulnerability. The following products are affected: Acronis Snap Deploy (Windows) before build 3640",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis snap deploy",
+          "versions": [
+            {
+              "lessThan": "3640",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis snap deploy",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00246,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 4.4,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30697",
+      "description": "Local privilege escalation due to insecure folder permissions. The following products are affected: Acronis Snap Deploy (Windows) before build 3640",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis snap deploy",
+          "versions": [
+            {
+              "lessThan": "3640",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis snap deploy",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00226,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 4.6,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30990",
+      "description": "Sensitive information disclosure due to insecure folder permissions. The following products are affected: Acronis Cyber Protect 15 (Linux) before build 29240, Acronis Agent (Linux) before build 28037",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "lessThan": "29240",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis agent",
+          "versions": [
+            {
+              "lessThan": "28037",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis agent",
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0092,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 5.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-200",
+          "CWE-732"
+        ],
+        "cpe_count": 9,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30993",
+      "description": "Cleartext transmission of sensitive information. The following products are affected: Acronis Cyber Protect 15 (Linux, Windows) before build 29240",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "lessThan": "29240",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "lessThan": "29240",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00602,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 5.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-319"
+        ],
+        "cpe_count": 7,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30994",
+      "description": "Cleartext transmission of sensitive information. The following products are affected: Acronis Cyber Protect 15 (Windows) before build 29240",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "lessThan": "29240",
+              "status": "affected",
+              "version": "unspecified",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00602,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 5.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-319"
+        ],
+        "cpe_count": 7,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30995",
+      "description": "Sensitive information disclosure due to improper authentication. The following products are affected: Acronis Cyber Protect 15 (Windows, Linux) before build 29486, Acronis Cyber Backup 12.5 (Windows, Linux) before build 16545.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "29486",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber backup 12.5",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "16545",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:acronis cyber backup 12.5",
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.03265,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 21,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-3405",
+      "description": "Code execution and sensitive information disclosure due to excessive privileges assigned to Acronis Agent. The following products are affected: Acronis Cyber Protect 15 (Windows, Linux) before build 29486, Acronis Cyber Backup 12.5 (Windows, Linux) before build 16545.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "29486",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber backup 12.5",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "16545",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:acronis cyber backup 12.5",
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.05325,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 21,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2022-44732",
+      "description": "Local privilege escalation due to insecure folder permissions. The following products are affected: Acronis Cyber Protect Home Office (Windows) before build 39900.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "39900",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect home office",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00168,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269",
+          "CWE-732"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-44733",
+      "description": "Local privilege escalation due to insecure folder permissions. The following products are affected: Acronis Cyber Protect Home Office (Windows) before build 39900.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "39900",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect home office",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00209,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269",
+          "CWE-732"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-45449",
+      "description": "Sensitive information disclosure due to excessive privileges assigned to Acronis Agent. The following products are affected: Acronis Cyber Protect 15 (Windows, Linux) before build 30984.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "30984",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00371,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-200"
+        ],
+        "cpe_count": 8,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-45451",
+      "description": "Local privilege escalation due to insecure driver communication port permissions. The following products are affected: Acronis Cyber Protect Home Office (Windows) before build 40173, Acronis Agent (Windows) before build 30600, Acronis Cyber Protect 15 (Windows) before build 30984.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40173",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "30600",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "30984",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis agent",
+        "product:acronis cyber protect 15",
+        "product:acronis cyber protect home office",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00512,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 8,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2022-45452",
+      "description": "Local privilege escalation due to insecure folder permissions. The following products are affected: Acronis Agent (Windows) before build 30430, Acronis Cyber Protect 15 (Windows) before build 30984.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "30430",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "30984",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis agent",
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00157,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269",
+          "CWE-276"
+        ],
+        "cpe_count": 8,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-46869",
+      "description": "Local privilege escalation during installation due to improper soft link handling. The following products are affected: Acronis Cyber Protect Home Office (Windows) before build 40278, Acronis True Image OEM (Windows) before build 42575.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40278",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42575",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect home office",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00236,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-610",
+          "CWE-59"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-4418",
+      "description": "Local privilege escalation due to unrestricted loading of unsigned libraries. The following products are affected: Acronis Cyber Protect Home Office (Windows) before build 40208.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40208",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect home office",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00121,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-41743",
+      "description": "Local privilege escalation due to insecure driver communication port permissions. The following products are affected: Acronis Cyber Protect Home Office (Windows) before build 40278, Acronis Cyber Protect Cloud Agent (Windows) before build 31637, Acronis Cyber Protect 15 (Windows) before build 35979, Acronis True Image OEM (Windows) before build 42575.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40278",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "31637",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "35979",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42575",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "product:acronis cyber protect cloud agent",
+        "product:acronis cyber protect home office",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00372,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 13,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2023-41744",
+      "description": "Local privilege escalation due to unrestricted loading of unsigned libraries. The following products are affected: Acronis Agent (macOS) before build 30600, Acronis Cyber Protect 15 (macOS) before build 35979.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "30600",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "35979",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis agent",
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00137,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 8,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-41746",
+      "description": "Remote command execution due to improper input validation. The following products are affected: Acronis Cloud Manager (Windows) before build 6.2.23089.203.",
+      "cvss_score": 8.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cloud manager",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "6.2.23089.203",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cloud manager",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01287,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-41748",
+      "description": "Remote command execution due to improper input validation. The following products are affected: Acronis Cloud Manager (Windows) before build 6.2.23089.203.",
+      "cvss_score": 8.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cloud manager",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "6.2.23089.203",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cloud manager",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01287,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-44206",
+      "description": "Sensitive information disclosure and manipulation due to improper authorization. The following products are affected: Acronis Cyber Protect 15 (Linux, Windows) before build 35979.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:A/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "35979",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01027,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 9,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-44208",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect Home Office (Windows) before build 40713, Acronis True Image OEM (Windows) before build 42575.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40713",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42575",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect home office",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00367,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-44210",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 29258, Acronis Cyber Protect 17 (Linux, macOS, Windows) before build 41186.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "29258",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41186",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00362,
+      "nvd": {
+        "cvss_v3_score": 5.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2023-44211",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 31637, Acronis Cyber Protect 16 (Linux, Windows) before build 37391.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "31637",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "37391",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00346,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-44212",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Agent (Linux, macOS, Windows) before build 31477.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "31477",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0036,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 4,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2023-45244",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 35895, Acronis Cyber Protect 16 (Linux, macOS, Windows) before build 37391.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "35895",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "37391",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0024,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-45246",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 36343, Acronis Cyber Protect 16 (Linux, macOS, Windows) before build 39169.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "36343",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39169",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0024,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-45247",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 36497, Acronis Cyber Protect 16 (Linux, macOS, Windows) before build 39169.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "36497",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39169",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0024,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-45249",
+      "description": "Remote command execution due to use of default passwords. The following products are affected: Acronis Cyber Infrastructure (ACI) before build 5.0.1-61, Acronis Cyber Infrastructure (ACI) before build 5.1.1-71, Acronis Cyber Infrastructure (ACI) before build 5.2.1-69, Acronis Cyber Infrastructure (ACI) before build 5.3.1-53, Acronis Cyber Infrastructure (ACI) before build 5.4.4-132.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber infrastructure",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "5.0.1-61",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber infrastructure",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "5.1.1-71",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber infrastructure",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "5.2.1-69",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber infrastructure",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "5.3.1-53",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber infrastructure",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "5.4.4-132",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:acronis cyber infrastructure",
+        "vendor:acronis"
+      ],
+      "active_threat": true,
+      "probability_score": 0.53535,
+      "kev": {
+        "cveID": "CVE-2023-45249",
+        "vendorProject": "Acronis",
+        "product": "Cyber Infrastructure (ACI)",
+        "vulnerabilityName": "Acronis Cyber Infrastructure (ACI) Insecure Default Password Vulnerability",
+        "dateAdded": "2024-07-29",
+        "shortDescription": "Acronis Cyber Infrastructure (ACI) allows an unauthenticated user to execute commands remotely due to the use of default passwords.",
+        "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+        "dueDate": "2024-08-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1393"
+        ],
+        "cpe_count": 5,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2023-48677",
+      "description": "Local privilege escalation due to DLL hijacking vulnerability. The following products are affected: Acronis Cyber Protect Home Office (Windows) before build 40901, Acronis Cyber Protect Cloud Agent (Windows) before build 39378, Acronis Cyber Protect 16 (Windows) before build 39938, Acronis True Image OEM (Windows) before build 42575.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect home office",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40901",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39378",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39938",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42575",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "product:acronis cyber protect cloud agent",
+        "product:acronis cyber protect home office",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00277,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-48683",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 37758, Acronis Cyber Protect 16 (Linux, macOS, Windows) before build 39169.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "37758",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39169",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00159,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-48684",
+      "description": "Sensitive information disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 37758, Acronis Cyber Protect 17 (Linux, macOS, Windows) before build 41186.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "37758",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41186",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0016,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-34010",
+      "description": "Local privilege escalation due to unquoted search path vulnerability. The following products are affected: Acronis Cyber Protect Cloud Agent (Windows) before build 37758, Acronis Cyber Protect 16 (Windows) before build 38690, Acronis True Image (Windows) before build 42386, Acronis True Image OEM (Windows) before build 42575.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "37758",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "38690",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42386",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42575",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "product:acronis cyber protect cloud agent",
+        "product:acronis true image",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00201,
+      "nvd": {
+        "cvss_v3_score": 8.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-428"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-34013",
+      "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis True Image (macOS) before build 41396, Acronis True Image OEM (macOS) before build 42571.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis true image",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41396",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42571",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis true image",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00635,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-49389",
+      "description": "Local privilege escalation due to insecure folder permissions. The following products are affected: Acronis Cyber Files (Windows) before build 9.0.0x24.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber files",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "9.0.0x24",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber files",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00138,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-276"
+        ],
+        "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-49390",
+      "description": "Local privilege escalation due to DLL hijacking vulnerability. The following products are affected: Acronis Cyber Files (Windows) before build 9.0.0x24.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber files",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "9.0.0x24",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber files",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00164,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-55543",
+      "description": "Local privilege escalation due to DLL hijacking vulnerability. The following products are affected: Acronis Cyber Protect 16 (Windows) before build 39169.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39169",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00165,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 5,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-8767",
+      "description": "Sensitive data disclosure and manipulation due to unnecessary privileges assignment. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 619, Acronis Backup extension for Plesk (Linux) before build 555, Acronis Backup plugin for DirectAdmin (Linux) before build 147.",
+      "cvss_score": 9.9,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "619",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis backup extension for plesk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "555",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for directadmin",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "147",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup extension for plesk",
+        "product:acronis backup plugin for cpanel & whm",
+        "product:acronis backup plugin for directadmin",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0048,
+      "nvd": {
+        "cvss_v3_score": 9.9,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-250"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-11178",
+      "description": "Local privilege escalation due to DLL hijacking vulnerability. The following products are affected: Acronis True Image (Windows) before build 42386, Acronis True Image for Western Digital (Windows) before build 42636, Acronis True Image for SanDisk (Windows) before build 42679, Acronis True Image OEM (Windows) before build 42575.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis true image",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42386",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image for western digital",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42636",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image for sandisk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42679",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42575",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis true image",
+        "product:acronis true image for sandisk",
+        "product:acronis true image for western digital",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00191,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-11792",
+      "description": "Local privilege escalation due to DLL hijacking vulnerability. The following products are affected: Acronis Cyber Protect Cloud Agent (Windows) before build 41124.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41124",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00128,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-30410",
+      "description": "Sensitive data disclosure and manipulation due to missing authentication. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 39870, Acronis Cyber Protect 16 (Linux, macOS, Windows) before build 39938, Acronis Cyber Protect 15 (Linux, macOS, Windows) before build 41800.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39870",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39938",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41800",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "product:acronis cyber protect 16",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00776,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-306"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-30411",
+      "description": "Sensitive data disclosure and manipulation due to improper authentication. The following products are affected: Acronis Cyber Protect 16 (Linux, Windows) before build 39938, Acronis Cyber Protect 15 (Linux, Windows) before build 41800.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39938",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41800",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "product:acronis cyber protect 16",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00759,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1390"
+        ],
+        "cpe_count": 13,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-30412",
+      "description": "Sensitive data disclosure and manipulation due to improper authentication. The following products are affected: Acronis Cyber Protect 16 (Linux, Windows) before build 39938, Acronis Cyber Protect 15 (Linux, Windows) before build 41800.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39938",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41800",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "product:acronis cyber protect 16",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00678,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1390"
+        ],
+        "cpe_count": 13,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-30414",
+      "description": "Local privilege escalation due to improper authentication. The following products are affected: Acronis Cyber Protect Cloud Agent (Windows) before build 42569, Acronis Cyber Protect 17 (Windows) before build 42587.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42569",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42587",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00212,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1390"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-30415",
+      "description": "Denial of service due to improper handling of malformed input. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 40077, Acronis Cyber Protect 17 (Linux, macOS, Windows) before build 41186.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40077",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41186",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00391,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1286"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-30416",
+      "description": "Sensitive data disclosure and manipulation due to missing authorization. The following products are affected: Acronis Cyber Protect 16 (Linux, Windows) before build 39938, Acronis Cyber Protect 15 (Linux, Windows) before build 41800.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39938",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 15",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41800",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 15",
+        "product:acronis cyber protect 16",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 13,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-48961",
+      "description": "Local privilege escalation due to insecure folder permissions. The following products are affected: Acronis Cyber Protect 16 (Windows) before build 39938.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 16",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "39938",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 16",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00143,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-732"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-48963",
+      "description": "Local privilege escalation due to improper soft link handling. The following products are affected: Acronis Cyber Protect Cloud Agent (Linux, macOS, Windows) before build 40296.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40296",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00165,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-610"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-7779",
+      "description": "Local privilege escalation due to insecure XPC service configuration. The following products are affected: Acronis True Image (macOS) before build 42389, Acronis True Image for SanDisk (macOS) before build 42198, Acronis True Image for Western Digital (macOS) before build 42197, Acronis True Image OEM (macOS) before build 42571.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis true image",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42389",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image for sandisk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42198",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image for western digital",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42197",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42571",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis true image",
+        "product:acronis true image for sandisk",
+        "product:acronis true image for western digital",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00133,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-9578",
+      "description": "Local privilege escalation due to insecure folder permissions. The following products are affected: Acronis Cyber Protect Cloud Agent (Windows) before build 40734.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "40734",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00144,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-732"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152070",
+      "description": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1039",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:acronis backup plugin for cpanel & whm",
+        "vendor:acronis"
+      ],
+      "active_threat": true,
+      "probability_score": 0.01,
+      "kev": {
+        "cveID": "CVE-2026-152070",
+        "vendorProject": "Acronis",
+        "product": "Acronis Backup",
+        "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 7,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152072",
+      "description": "Sensitive information disclosure due to insecure folder permissions. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1039",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup plugin for cpanel & whm",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00314,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-276"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152073",
+      "description": "Arbitrary file read due to improper symbolic link handling. The following products are affected: Acronis Backup extension for Plesk (Linux) before build 1.8.13.666.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup extension for plesk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.8.13.666",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup extension for plesk",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00382,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-61"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152074",
+      "description": "Local privilege escalation due to improper symbolic link handling. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1039",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup plugin for cpanel & whm",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00378,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-61"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152076",
+      "description": "Sensitive information disclosure due to improper authorization in the file download endpoint. The following products are affected: Acronis Backup extension for Plesk (Linux) before build 1.8.13.666.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup extension for plesk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.8.13.666",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup extension for plesk",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00292,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152077",
+      "description": "Stored cross-site scripting (XSS) in the File Manager. The following products are affected: Acronis Backup extension for Plesk (Linux) before build 1.8.13.666.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup extension for plesk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.8.13.666",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup extension for plesk",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00637,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152078",
+      "description": "Arbitrary file modification due to improper symbolic link handling. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1039",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup plugin for cpanel & whm",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00398,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-61"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152079",
+      "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1039",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:acronis backup plugin for cpanel & whm",
+        "vendor:acronis"
+      ],
+      "active_threat": true,
+      "probability_score": 0.03462,
+      "kev": {
+        "cveID": "CVE-2026-152079",
+        "vendorProject": "Acronis",
+        "product": "Acronis Backup",
+        "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 7,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152080",
+      "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup extension for Plesk (Linux) before build 1.8.13.666.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup extension for plesk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.8.13.666",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup extension for plesk",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.009,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155513",
+      "description": "Local privilege escalation due to missing authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1040.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1040",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis backup plugin for cpanel & whm",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00206,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-28710",
+      "description": "Sensitive information disclosure and manipulation due to improper authentication. The following products are affected: Acronis Cyber Protect 17 (Linux, Windows) before build 41186.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41186",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00465,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1390"
+        ],
+        "cpe_count": 3,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-28713",
+      "description": "Default credentials set for local privileged user in Virtual Appliance. The following products are affected: Acronis Cyber Protect Cloud Agent (VMware) before build 36943, Acronis Cyber Protect 17 (VMware) before build 41186.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "36943",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41186",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "product:acronis cyber protect cloud agent",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00206,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1392"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-28721",
+      "description": "Local privilege escalation due to improper soft link handling. The following products are affected: Acronis Cyber Protect 17 (Windows) before build 41186.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41186",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00162,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-610"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-28722",
+      "description": "Local privilege escalation due to improper soft link handling. The following products are affected: Acronis Cyber Protect 17 (Windows) before build 41186.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41186",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00162,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-610"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-28727",
+      "description": "Local privilege escalation due to insecure Unix socket permissions. The following products are affected: Acronis Cyber Protect 17 (macOS) before build 41186, Acronis Cyber Protect Cloud Agent (macOS) before build 41124, Acronis True Image (macOS) before build 42902.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41186",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "41124",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42902",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "product:acronis cyber protect cloud agent",
+        "product:acronis true image",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00119,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-276"
+        ],
+        "cpe_count": 3,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-33092",
+      "description": "Local privilege escalation due to improper handling of environment variables. The following products are affected: Acronis True Image OEM (macOS) before build 42571, Acronis True Image (macOS) before build 42902.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis true image oem",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42571",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis true image",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42902",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis true image",
+        "product:acronis true image oem",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00187,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-15"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-41220",
+      "description": "Local privilege escalation due to improper input validation. The following products are affected: Acronis DeviceLock DLP (Windows) before build 9.0.93212, Acronis Cyber Protect Cloud Agent (Windows) before build 42183.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis devicelock dlp",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "9.0.93212",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42183",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect cloud agent",
+        "product:acronis devicelock dlp",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00124,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-41952",
+      "description": "Local privilege escalation due to improper input validation. The following products are affected: Acronis DeviceLock DLP (Windows) before build 9.0.93212, Acronis Cyber Protect Cloud Agent (Windows) before build 42183.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis devicelock dlp",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "9.0.93212",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect cloud agent",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42183",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect cloud agent",
+        "product:acronis devicelock dlp",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00124,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-123"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-42061",
+      "description": "Local privilege escalation due to excessive permissions assigned to child processes. The following products are affected: Acronis DeviceLock DLP (Windows) before build 9.0.15051.93227.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis devicelock dlp",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "9.0.15051.93227",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis devicelock dlp",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00106,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-250"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-44609",
+      "description": "Local privilege escalation due to EXE hijacking vulnerability. The following products are affected: Acronis DeviceLock DLP (Windows) before build 9.0.15051.93227.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis devicelock dlp",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "9.0.15051.93227",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis devicelock dlp",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00106,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-44682",
+      "description": "Local privilege escalation due to DLL hijacking vulnerability. The following products are affected: Acronis DeviceLock DLP (Windows) before build 9.0.15051.93227.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis devicelock dlp",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "9.0.15051.93227",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis devicelock dlp",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00115,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-50033",
+      "description": "Local privilege escalation due to DLL hijacking vulnerability. The following products are affected: Acronis DeviceLock DLP (Windows) before build 9.0.15051.93227.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis devicelock dlp",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "9.0.15051.93227",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis devicelock dlp",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00115,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-87095",
+      "description": "Sensitive information disclosure and manipulation due to improper authorization checks. The following products are affected: Acronis Cyber Infrastructure (ACI) before build 6.0.1-112, Acronis Cyber Infrastructure (ACI) before build 6.1.1-64, Acronis Cyber Infrastructure (ACI) before build 6.2.1-71.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber infrastructure",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "6.0.1-112",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber infrastructure",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "6.1.1-64",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber infrastructure",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "6.2.1-71",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber infrastructure",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00315,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-87102",
+      "description": "Sensitive information disclosure and manipulation due to improper token validation. The following products are affected: Acronis Cyber Protect 17 (Linux, Windows) before build 42587.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42587",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00224,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-87103",
+      "description": "Sensitive information disclosure and manipulation due to improper token validation. The following products are affected: Acronis Cyber Protect 17 (Linux, Windows) before build 42587.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis cyber protect 17",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "42587",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:acronis cyber protect 17",
+        "vendor:acronis"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00224,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-87886",
+      "description": "Local privilege escalation due to insecure file permissions. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1021, Acronis Backup extension for Plesk (Linux) before build 1.8.11.638, Acronis Backup plugin for DirectAdmin (Linux) before build 1.2.3.238.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1021",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis backup extension for plesk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.8.11.638",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for directadmin",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.2.3.238",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:acronis backup extension for plesk",
+        "product:acronis backup plugin for cpanel & whm",
+        "product:acronis backup plugin for directadmin",
+        "vendor:acronis"
+      ],
+      "active_threat": true,
+      "probability_score": 0.00295,
+      "kev": {
+        "cveID": "CVE-2026-87886",
+        "vendorProject": "Acronis",
+        "product": "Backup",
+        "vulnerabilityName": "Acronis Backup Incorrect Default Permissions Vulnerability",
+        "dateAdded": "2026-09-16",
+        "shortDescription": "Acronis Backup plugin for cPanel & WHM and extension for Plesk contains an incorrect default permissions vulnerability that could allow for privilege escalation.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-09-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-276"
+        ],
+        "cpe_count": 7,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-87887",
+      "description": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1031",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "1.9.4",
+              "status": "affected",
+              "lessThanOrEqual": "1.9.4.1022",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis backup extension for plesk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.8.12.659",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "matched_terms": [
+        "product:acronis backup extension for plesk",
+        "product:acronis backup plugin for cpanel & whm",
+        "vendor:acronis"
+      ],
+      "active_threat": true,
+      "probability_score": 0.04853,
+      "kev": {
+        "cveID": "CVE-2026-87887",
+        "vendorProject": "Acronis",
+        "product": "Acronis Backup",
+        "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+        "dateAdded": "2026-12-03",
+        "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-17",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 8,
+        "reference_count": 2
+      }
+    }
+  ]
+}
