@@ -34,14 +34,14 @@ vendors:
 products:
   - log4j           # Log4Shell - CVE-2021-44228 and related
   - chrome          # Google Chrome browser
-  - firefox       # Mozilla Firefox
-   - openssl       # Heartbleed and many others
-   - exchange      # Microsoft Exchange (ProxyLogon, etc.)
-   - jenkins       # CI/CD server
-   - kubernetes    # K8s
-   - docker
-   - fortinet
-   - office365
+  - firefox         # Mozilla Firefox
+  - openssl         # Heartbleed and many others
+  - exchange        # Microsoft Exchange (ProxyLogon, etc.)
+  - jenkins         # CI/CD server
+  - kubernetes      # K8s
+  - docker
+  - fortinet
+  - office365
 
 # ============================================================================
 # EXCLUSIONS - Filter out noise (optional)
