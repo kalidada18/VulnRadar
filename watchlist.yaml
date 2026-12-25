@@ -17,16 +17,81 @@
 # VENDORS - Organizations that publish software
 # ============================================================================
 vendors:
-  # --- Uncomment and customize for your stack ---
-  - microsoft       # Windows, Office, Azure, Exchange, etc.
-  - apache          # httpd, Tomcat, Struts, Log4j, Kafka, etc.
-  - google          # Chrome, Android, GCP, etc.
-  - apple           # macOS, iOS, Safari, etc.
-  - linux           # Linux kernel
-  - cisco           # IOS, ASA, WebEx
-  - vmware          # ESXi, vCenter, Horizon
-  # - fortinet      # FortiGate, FortiOS
-  # - paloaltonetworks  # Firewalls, GlobalProtect
+  # --- Core platforms ---
+  - microsoft         # Windows, Office, Azure, Exchange, etc.
+  - apache            # httpd, Tomcat, Struts, Log4j, Kafka, etc.
+  - google            # Chrome, Android, GCP, etc.
+  - apple             # macOS, iOS, Safari, etc.
+  - linux             # Linux kernel
+  - cisco             # IOS, ASA, WebEx
+  - vmware            # ESXi, vCenter, Horizon
+
+  # --- Network & perimeter security ---
+  - fortinet          # FortiGate, FortiOS, FortiManager, FortiClient
+  - palo alto networks  # PAN-OS, GlobalProtect, Cortex
+  - checkpoint        # Check Point firewalls, VPN
+  - sonicwall         # SonicWall firewalls, SMA
+  - juniper           # Junos, SRX, Junos Space
+  - f5                # BIG-IP, NGINX Plus
+  - citrix            # NetScaler, XenApp, Workspace
+  - netscaler         # Citrix NetScaler ADC / Gateway
+  - zyxel             # Zyxel firewalls, VPN routers
+  - watchguard        # Firebox, AuthPoint
+  - barracuda         # Barracuda ESG, WAF, Email Security
+  - fortra            # FileCatalyst, GoAnywhere, MOVEit
+  - haproxy           # HAProxy load balancer
+  - mikrotik          # RouterOS, WinBox
+  - d-link            # D-Link routers, NAS
+  - tp-link           # TP-Link routers, Omada
+  - ubiquiti          # UniFi, UISP, EdgeRouter
+
+  # --- Endpoint, identity & access ---
+  - ivanti            # Ivanti Connect Secure, EPMM, EPM
+  - beyondtrust       # PAM, Remote Support
+  - manageengine      # ADManager, ServiceDesk, Endpoint Central
+  - crowdstrike       # Falcon sensor, platform
+  - sophos            # Sophos Firewall, Intercept X
+  - trend micro       # Apex One, Deep Security
+  - eset              # ESET endpoint security
+  - ping identity     # PingFederate, PingAccess
+  - n-able            # N-central, Take Control
+  - connectwise       # Automate, ScreenConnect
+  - acronis           # Cyber Protect, Backup
+  - solarwinds        # Orion, Web Help Desk
+  - servicenow        # ServiceNow platform
+  - progress          # MOVEit, LoadMaster, WhatsUp Gold
+  - zohocorp          # ManageEngine, Zoho apps
+
+  # --- Backup, storage & virtualisation ---
+  - veeam             # Veeam Backup & Replication
+  - commvault         # Commvault Backup
+  - qnap              # QNAP NAS, QTS
+  - synology          # Synology DSM
+  - docker            # Docker Engine, Docker Desktop
+  - moby              # Moby container runtime
+  - minio             # MinIO object storage
+
+  # --- Application, web & mail platforms ---
+  - atlassian         # Jira, Confluence, Bitbucket
+  - gitlab            # GitLab CE/EE
+  - jetbrains         # TeamCity, IntelliJ, PyCharm
+  - jfrog             # Artifactory, Xray
+  - drupal            # Drupal CMS
+  - wordpress         # WordPress core & plugins
+  - joomla            # Joomla CMS
+  - roundcube         # Roundcube webmail
+  - zimbra            # Zimbra Collaboration
+  - mdaemon           # MDaemon mail server
+  - papercut          # PaperCut MF / NG
+  - crushftp          # CrushFTP file server
+  - wazuh             # Wazuh SIEM / HIDS
+  - zabbix            # Zabbix monitoring
+  - cacti             # Cacti network monitoring
+  - splunk            # Splunk Enterprise
+  - elastic           # Elasticsearch, Kibana
+  - mitel             # MiCollab, MiVoice
+  - qualcomm          # Snapdragon, mobile chipsets
+  - arista            # Arista EOS switches
 
 # ============================================================================
 # PRODUCTS - Specific software/libraries (more precise than vendors)
