@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-12-25T15:27:03+00:00",
+  "total_count": 28837,
+  "vendor_count": 17,
+  "vendors": {
+    "_other": {
+      "file": "vendors/_other.json",
+      "count": 1284
+    },
+    "apache_software_foundation": {
+      "file": "vendors/apache_software_foundation.json",
+      "count": 1823
+    },
+    "apple": {
+      "file": "vendors/apple.json",
+      "count": 1575
+    },
+    "cisco": {
+      "file": "vendors/cisco.json",
+      "count": 603
+    },
+    "fortinet": {
+      "file": "vendors/fortinet.json",
+      "count": 51
+    },
+    "google": {
+      "file": "vendors/google.json",
+      "count": 4773
+    },
+    "google_cloud": {
+      "file": "vendors/google_cloud.json",
+      "count": 68
+    },
+    "ibm": {
+      "file": "vendors/ibm.json",
+      "count": 118
+    },
+    "isc": {
+      "file": "vendors/isc.json",
+      "count": 64
+    },
+    "jahlives": {
+      "file": "vendors/jahlives.json",
+      "count": 61
+    },
+    "jenkins_project": {
+      "file": "vendors/jenkins_project.json",
+      "count": 272
+    },
+    "linux": {
+      "file": "vendors/linux.json",
+      "count": 8140
+    },
+    "microsoft": {
+      "file": "vendors/microsoft.json",
+      "count": 8247
+    },
+    "mozilla": {
+      "file": "vendors/mozilla.json",
+      "count": 1278
+    },
+    "openssl": {
+      "file": "vendors/openssl.json",
+      "count": 72
+    },
+    "red_hat": {
+      "file": "vendors/red_hat.json",
+      "count": 294
+    },
+    "vmware": {
+      "file": "vendors/vmware.json",
+      "count": 114
+    }
+  }
+}
