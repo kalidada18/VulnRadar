@@ -24,7 +24,7 @@ from typing import Any, Dict, List
 
 
 def load_radar_data(path: Path) -> List[Dict[str, Any]]:
-    """Load radar data from JSON file."""
+    """Load radar data from a JSON file or a vendor-split data directory."""
     if not path.exists():
         return []
 
@@ -32,10 +32,24 @@ def load_radar_data(path: Path) -> List[Dict[str, Any]]:
         data = json.load(f)
 
     if isinstance(data, dict) and "items" in data:
-        return data["items"]
+        items = data["items"]
     elif isinstance(data, list):
-        return data
-    return []
+        items = data
+    else:
+        items = []
+
+    # Vendor-split runs write radar_data.json as a stub; load the real items
+    # from radar_index.json + vendor files instead of reporting zeros.
+    if not items:
+        index_path = path.parent / "radar_index.json"
+        if index_path.exists():
+            with open(index_path, "r", encoding="utf-8") as f:
+                index = json.load(f)
+            for meta in (index.get("vendors") or {}).values():
+                vendor_file = path.parent / str(meta.get("file") or "")
+                if vendor_file.is_file():
+                    items.extend(load_radar_data(vendor_file))
+    return items
 
 
 def calculate_metrics(items: List[Dict[str, Any]]) -> Dict[str, Any]:
