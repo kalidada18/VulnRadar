@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T22:48:20+00:00",
-  "total_count": 35364,
+  "generated_at": "2026-12-26T02:58:02+00:00",
+  "total_count": 35370,
   "vendor_count": 50,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 1959
+      "count": 1961
     },
     "abb": {
       "file": "vendors/abb.json",
@@ -41,7 +41,7 @@
     },
     "d_link": {
       "file": "vendors/d_link.json",
-      "count": 599
+      "count": 601
     },
     "drupal": {
       "file": "vendors/drupal.json",
@@ -93,7 +93,7 @@
     },
     "jetbrains": {
       "file": "vendors/jetbrains.json",
-      "count": 258
+      "count": 260
     },
     "joomla_project": {
       "file": "vendors/joomla_project.json",
