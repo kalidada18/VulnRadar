@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "drupal",
   "count": 146,
   "items": [
@@ -5171,7 +5171,7 @@
         "vendor:drupal"
       ],
       "active_threat": true,
-      "probability_score": 0.77298,
+      "probability_score": 0.93866,
       "kev": {
         "cveID": "CVE-2026-132165",
         "vendorProject": "Drupal",
@@ -5237,7 +5237,7 @@
         "vendor:drupal"
       ],
       "active_threat": true,
-      "probability_score": 0.55343,
+      "probability_score": 0.65115,
       "kev": {
         "cveID": "CVE-2026-136716",
         "vendorProject": "Drupal",
@@ -5720,7 +5720,7 @@
         "vendor:drupal"
       ],
       "active_threat": true,
-      "probability_score": 0.11303,
+      "probability_score": 0.23955,
       "kev": {
         "cveID": "CVE-2026-154269",
         "vendorProject": "Drupal",

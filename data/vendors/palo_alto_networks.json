@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "palo_alto_networks",
   "count": 62,
   "items": [
@@ -893,7 +893,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": true,
-      "probability_score": 0.99836,
+      "probability_score": 0.99835,
       "kev": {
         "cveID": "CVE-2024-0012",
         "vendorProject": "Palo Alto Networks",
@@ -2822,7 +2822,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": true,
-      "probability_score": 0.93767,
+      "probability_score": 0.93751,
       "kev": {
         "cveID": "CVE-2024-9474",
         "vendorProject": "Palo Alto Networks",
@@ -3261,7 +3261,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": true,
-      "probability_score": 0.99146,
+      "probability_score": 0.9936,
       "kev": {
         "cveID": "CVE-2025-0108",
         "vendorProject": "Palo Alto Networks",
@@ -4342,7 +4342,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00459,
+      "probability_score": 0.00455,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -5168,7 +5168,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": true,
-      "probability_score": 0.96119,
+      "probability_score": 0.96449,
       "kev": {
         "cveID": "CVE-2026-0257",
         "vendorProject": "Palo Alto Networks",
@@ -5891,7 +5891,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00958,
+      "probability_score": 0.0111,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -6271,7 +6271,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00444,
+      "probability_score": 0.00541,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -6452,7 +6452,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": true,
-      "probability_score": 0.02365,
+      "probability_score": 0.02937,
       "kev": {
         "cveID": "CVE-2026-0322",
         "vendorProject": "Palo Alto Networks",
@@ -6679,7 +6679,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": true,
-      "probability_score": 0.04342,
+      "probability_score": 0.05104,
       "kev": {
         "cveID": "CVE-2026-0342",
         "vendorProject": "Palo Alto Networks",

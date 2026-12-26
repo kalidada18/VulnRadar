@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "arista_networks",
   "count": 96,
   "items": [
@@ -4153,7 +4153,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00576,
+      "probability_score": 0.0727,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4223,7 +4223,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.01303,
+      "probability_score": 0.0224,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -4443,7 +4443,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00324,
+      "probability_score": 0.00302,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -4626,7 +4626,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00443,
+      "probability_score": 0.05622,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4669,7 +4669,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.005,
+      "probability_score": 0.05899,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -4712,7 +4712,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00515,
+      "probability_score": 0.00945,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -4755,7 +4755,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.01426,
+      "probability_score": 0.017,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -4816,7 +4816,7 @@
         "vendor:arista networks"
       ],
       "active_threat": true,
-      "probability_score": 0.0176,
+      "probability_score": 0.01762,
       "kev": {
         "cveID": "CVE-2026-16812",
         "vendorProject": "Arista",
@@ -6055,7 +6055,7 @@
         "vendor:arista networks"
       ],
       "active_threat": true,
-      "probability_score": 0.008,
+      "probability_score": 0.00943,
       "kev": {
         "cveID": "CVE-2026-7473",
         "vendorProject": "Arista",

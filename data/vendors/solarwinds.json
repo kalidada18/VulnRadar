@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "solarwinds",
   "count": 135,
   "items": [
@@ -457,7 +457,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00439,
+      "probability_score": 0.00455,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -3486,7 +3486,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00235,
+      "probability_score": 0.0024,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -4178,7 +4178,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.01278,
+      "probability_score": 0.01279,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -4221,7 +4221,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00943,
+      "probability_score": 0.01429,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -4264,7 +4264,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00878,
+      "probability_score": 0.01083,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -4307,7 +4307,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00878,
+      "probability_score": 0.01083,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -4436,7 +4436,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00691,
+      "probability_score": 0.00849,
       "nvd": {
         "cvss_v3_score": 7.7,
         "cvss_v3_severity": "HIGH",
@@ -5529,7 +5529,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.01627,
+      "probability_score": 0.01956,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -5615,7 +5615,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00739,
+      "probability_score": 0.00914,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -5658,7 +5658,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00739,
+      "probability_score": 0.00914,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -5701,7 +5701,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00914,
+      "probability_score": 0.01089,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -5744,7 +5744,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.01182,
+      "probability_score": 0.0141,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -5787,7 +5787,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.01182,
+      "probability_score": 0.01411,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -5830,7 +5830,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00862,
+      "probability_score": 0.01018,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",

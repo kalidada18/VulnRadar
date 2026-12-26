@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "zyxel",
   "count": 94,
   "items": [
@@ -1686,7 +1686,7 @@
         "vendor:zyxel"
       ],
       "active_threat": false,
-      "probability_score": 0.57778,
+      "probability_score": 0.55096,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -5035,7 +5035,7 @@
         "vendor:zyxel"
       ],
       "active_threat": false,
-      "probability_score": 0.00978,
+      "probability_score": 0.0103,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5120,7 +5120,7 @@
         "vendor:zyxel"
       ],
       "active_threat": false,
-      "probability_score": 0.00359,
+      "probability_score": 0.00502,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",

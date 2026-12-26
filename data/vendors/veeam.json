@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "veeam",
   "count": 108,
   "items": [
@@ -823,7 +823,7 @@
         "vendor:veeam"
       ],
       "active_threat": true,
-      "probability_score": 0.97834,
+      "probability_score": 0.97938,
       "kev": {
         "cveID": "CVE-2024-40711",
         "vendorProject": "Veeam",
@@ -2504,7 +2504,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00967,
+      "probability_score": 0.01227,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2719,7 +2719,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00226,
+      "probability_score": 0.00289,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2762,7 +2762,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00215,
+      "probability_score": 0.00274,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2805,7 +2805,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00239,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2848,7 +2848,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00142,
+      "probability_score": 0.00178,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2891,7 +2891,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00227,
+      "probability_score": 0.00298,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2934,7 +2934,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.002,
+      "probability_score": 0.00262,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2977,7 +2977,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00202,
+      "probability_score": 0.00272,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -3063,7 +3063,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.002,
+      "probability_score": 0.00262,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -3155,7 +3155,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00888,
+      "probability_score": 0.01088,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -3198,7 +3198,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00531,
+      "probability_score": 0.00648,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -3241,7 +3241,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00635,
+      "probability_score": 0.00827,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -3290,7 +3290,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00646,
+      "probability_score": 0.0084,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -3333,7 +3333,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00251,
+      "probability_score": 0.00321,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -3376,7 +3376,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00534,
+      "probability_score": 0.00695,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -3593,7 +3593,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00519,
+      "probability_score": 0.00778,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -4549,7 +4549,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00809,
+      "probability_score": 0.01026,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4598,7 +4598,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00687,
+      "probability_score": 0.00894,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4647,7 +4647,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00483,
+      "probability_score": 0.00628,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4696,7 +4696,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00649,
+      "probability_score": 0.00823,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4745,7 +4745,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00584,
+      "probability_score": 0.00759,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4794,7 +4794,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00668,
+      "probability_score": 0.00869,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4843,7 +4843,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00694,
+      "probability_score": 0.00903,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4892,7 +4892,7 @@
         "vendor:veeam"
       ],
       "active_threat": false,
-      "probability_score": 0.00595,
+      "probability_score": 0.00755,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,

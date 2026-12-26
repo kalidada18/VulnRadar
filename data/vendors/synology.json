@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "synology",
   "count": 85,
   "items": [
@@ -999,7 +999,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.01464,
+      "probability_score": 0.01713,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -1220,7 +1220,7 @@
         "vendor:synology"
       ],
       "active_threat": true,
-      "probability_score": 0.03069,
+      "probability_score": 0.0327,
       "kev": {
         "cveID": "CVE-2024-10441",
         "vendorProject": "Synology",
@@ -1772,7 +1772,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.01444,
+      "probability_score": 0.01916,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1858,7 +1858,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.01547,
+      "probability_score": 0.0181,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2446,7 +2446,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00811,
+      "probability_score": 0.00925,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -2923,7 +2923,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.01637,
+      "probability_score": 0.01867,
       "nvd": {
         "cvss_v3_score": 10.0,
         "cvss_v3_severity": "CRITICAL",
@@ -3076,7 +3076,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00647,
+      "probability_score": 0.00841,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -3332,7 +3332,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00693,
+      "probability_score": 0.00902,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -3564,7 +3564,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00779,
+      "probability_score": 0.01013,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -3686,7 +3686,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00886,
+      "probability_score": 0.01153,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -3753,7 +3753,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00886,
+      "probability_score": 0.01153,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -3820,7 +3820,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00886,
+      "probability_score": 0.01153,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -3887,7 +3887,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00916,
+      "probability_score": 0.01158,
       "nvd": {
         "cvss_v3_score": 8.7,
         "cvss_v3_severity": "HIGH",
@@ -3954,7 +3954,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00604,
+      "probability_score": 0.00786,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",

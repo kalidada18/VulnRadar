@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "juniper_networks",
   "count": 304,
   "items": [
@@ -25407,7 +25407,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00411,
+      "probability_score": 0.00543,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -26126,7 +26126,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": true,
-      "probability_score": 0.01822,
+      "probability_score": 0.01904,
       "kev": {
         "cveID": "CVE-2026-103406",
         "vendorProject": "Hewlett Packard Enterprise (HPE)",
@@ -26327,7 +26327,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00509,
+      "probability_score": 0.00643,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",

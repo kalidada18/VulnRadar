@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:59+00:00",
+  "generated_at": "2026-12-26T16:18:57+00:00",
   "vendor": "acronis",
   "count": 80,
   "items": [
@@ -2989,7 +2989,7 @@
         "vendor:acronis"
       ],
       "active_threat": true,
-      "probability_score": 0.01,
+      "probability_score": 0.00916,
       "kev": {
         "cveID": "CVE-2026-152070",
         "vendorProject": "Acronis",
@@ -3301,7 +3301,7 @@
         "vendor:acronis"
       ],
       "active_threat": true,
-      "probability_score": 0.03462,
+      "probability_score": 0.03171,
       "kev": {
         "cveID": "CVE-2026-152079",
         "vendorProject": "Acronis",
@@ -3398,7 +3398,7 @@
         "vendor:acronis"
       ],
       "active_threat": false,
-      "probability_score": 0.00206,
+      "probability_score": 0.0025,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4214,7 +4214,7 @@
         "vendor:acronis"
       ],
       "active_threat": true,
-      "probability_score": 0.00295,
+      "probability_score": 0.00329,
       "kev": {
         "cveID": "CVE-2026-87886",
         "vendorProject": "Acronis",
