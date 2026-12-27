@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T00:39:54+00:00",
+  "generated_at": "2026-12-27T07:05:10+00:00",
   "vendor": "_other",
-  "count": 1961,
+  "count": 1962,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -93859,6 +93859,75 @@
         ],
         "cpe_count": 6,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-78120",
+      "description": "In HAProxy through 3.4.2, an out-of-bounds write occurs because sample converters advance the sample's data pointer (smp->data.u.str.area) without decrementing the recorded buffer capacity (smp->data.u.str.size), leaving stale metadata that overstates the true residual allocation. When such a shifted sample is consumed as a larger binary stick-table key, smp_to_stkey() trusts the inflated capacity and skips duplication before zero-padding, producing a remotely triggerable heap out-of-bounds write. This can lead to a Denial of Service (DoS) attack vector for servers with this possible configuration. This affects eth.data/eth.src/ip.data in 3.4.x only (and does not affect any HAProxy Enterprise versions); bytes() in 3.0 through 3.4.x (3.0 through 3.3 for HAProxy Enterprise); and ltrim() across all supported versions (2.6 through 3.3 for HAProxy Enterprise)",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:H",
+      "affected": [
+        {
+          "vendor": "haproxy",
+          "product": "haproxy",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.4.2",
+              "status": "affected",
+              "version": "2.6",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.3",
+              "status": "affected",
+              "version": "2.6",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "aloha appliance",
+          "versions": [
+            {
+              "lessThanOrEqual": "18",
+              "status": "affected",
+              "version": "14.5",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:aloha appliance",
+        "product:haproxy",
+        "product:haproxy enterprise",
+        "vendor:haproxy"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00367,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1284"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
