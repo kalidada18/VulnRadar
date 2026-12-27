@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:05:10+00:00",
+  "generated_at": "2026-12-27T14:30:34+00:00",
   "vendor": "_other",
   "count": 1962,
   "items": [
@@ -12541,7 +12541,7 @@
         "vendor:trend micro"
       ],
       "active_threat": false,
-      "probability_score": 0.01233,
+      "probability_score": 0.0127,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -53243,7 +53243,7 @@
         "vendor:mikrotik"
       ],
       "active_threat": false,
-      "probability_score": 0.01194,
+      "probability_score": 0.01242,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -65253,7 +65253,7 @@
         "vendor:manageengine"
       ],
       "active_threat": false,
-      "probability_score": 0.01375,
+      "probability_score": 0.01399,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -65296,7 +65296,7 @@
         "vendor:manageengine"
       ],
       "active_threat": false,
-      "probability_score": 0.01375,
+      "probability_score": 0.01399,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -66326,7 +66326,7 @@
         "vendor:n-able"
       ],
       "active_threat": false,
-      "probability_score": 0.33388,
+      "probability_score": 0.34393,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -73138,7 +73138,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.22101,
+      "probability_score": 0.23539,
       "kev": {
         "cveID": "CVE-2025-23209",
         "vendorProject": "Craft CMS",
@@ -73990,7 +73990,7 @@
         "vendor:docker"
       ],
       "active_threat": false,
-      "probability_score": 0.18745,
+      "probability_score": 0.19105,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,

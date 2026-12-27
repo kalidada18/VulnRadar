@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:05:10+00:00",
+  "generated_at": "2026-12-27T14:30:34+00:00",
   "vendor": "drupal",
   "count": 146,
   "items": [
@@ -3184,7 +3184,7 @@
         "vendor:drupal"
       ],
       "active_threat": false,
-      "probability_score": 0.00189,
+      "probability_score": 0.00193,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",

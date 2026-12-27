@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:05:10+00:00",
+  "generated_at": "2026-12-27T14:30:34+00:00",
   "vendor": "microsoft",
   "count": 8247,
   "items": [
@@ -24823,7 +24823,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.0237,
+      "probability_score": 0.0239,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -68236,7 +68236,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02359,
+      "probability_score": 0.02379,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -80321,7 +80321,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01278,
+      "probability_score": 0.01288,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -94571,7 +94571,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02043,
+      "probability_score": 0.0206,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -130232,7 +130232,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02657,
+      "probability_score": 0.02679,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -136288,7 +136288,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00695,
+      "probability_score": 0.00701,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -150262,7 +150262,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.03,
+      "probability_score": 0.02975,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -181425,7 +181425,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00871,
+      "probability_score": 0.00879,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -505524,7 +505524,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01196,
+      "probability_score": 0.01206,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -785932,7 +785932,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01034,
+      "probability_score": 0.01063,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -834974,7 +834974,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02957,
+      "probability_score": 0.03037,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -851447,7 +851447,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00454,
+      "probability_score": 0.00443,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -851529,7 +851529,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00546,
+      "probability_score": 0.00534,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -851611,7 +851611,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00546,
+      "probability_score": 0.00534,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -851693,7 +851693,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00546,
+      "probability_score": 0.00534,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -851775,7 +851775,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00277,
+      "probability_score": 0.0027,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -854038,7 +854038,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00586,
+      "probability_score": 0.00534,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -854137,7 +854137,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.0175,
+      "probability_score": 0.01612,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -854193,7 +854193,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01156,
+      "probability_score": 0.00875,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -860022,7 +860022,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00564,
+      "probability_score": 0.00551,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -860091,7 +860091,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00453,
+      "probability_score": 0.00443,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -860173,7 +860173,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00469,
+      "probability_score": 0.00458,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -860242,7 +860242,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00503,
+      "probability_score": 0.00491,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -860337,7 +860337,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00469,
+      "probability_score": 0.00458,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -860419,7 +860419,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00469,
+      "probability_score": 0.00458,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -860553,7 +860553,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00673,
+      "probability_score": 0.00682,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -860687,7 +860687,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00687,
+      "probability_score": 0.00701,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -886822,7 +886822,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00271,
+      "probability_score": 0.00274,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -887129,7 +887129,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00292,
+      "probability_score": 0.00294,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -892819,7 +892819,7 @@
         "vendor:microsoft"
       ],
       "active_threat": true,
-      "probability_score": 0.79429,
+      "probability_score": 0.73811,
       "kev": {
         "cveID": "CVE-2026-21509",
         "vendorProject": "Microsoft",
@@ -906930,7 +906930,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00365,
+      "probability_score": 0.00368,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -908236,7 +908236,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00663,
+      "probability_score": 0.00653,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -930079,7 +930079,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01012,
+      "probability_score": 0.00997,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -932598,7 +932598,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00932,
+      "probability_score": 0.00918,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -932639,7 +932639,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00996,
+      "probability_score": 0.00981,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -934820,7 +934820,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00801,
+      "probability_score": 0.00789,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -934862,7 +934862,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00778,
+      "probability_score": 0.00766,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
