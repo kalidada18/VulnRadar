@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T23:45:47+00:00",
-  "total_count": 35371,
+  "generated_at": "2026-12-28T06:05:31+00:00",
+  "total_count": 35384,
   "vendor_count": 50,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 1962
+      "count": 1971
     },
     "abb": {
       "file": "vendors/abb.json",
@@ -17,7 +17,7 @@
     },
     "apache_software_foundation": {
       "file": "vendors/apache_software_foundation.json",
-      "count": 1823
+      "count": 1826
     },
     "apple": {
       "file": "vendors/apple.json",
@@ -41,7 +41,7 @@
     },
     "d_link": {
       "file": "vendors/d_link.json",
-      "count": 601
+      "count": 602
     },
     "drupal": {
       "file": "vendors/drupal.json",
