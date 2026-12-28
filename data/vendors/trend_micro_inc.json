@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:05:31+00:00",
+  "generated_at": "2026-12-28T16:24:04+00:00",
   "vendor": "trend_micro_inc",
   "count": 145,
   "items": [
@@ -82,7 +82,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00368,
+      "probability_score": 0.00388,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -131,7 +131,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00368,
+      "probability_score": 0.00388,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -180,7 +180,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00172,
+      "probability_score": 0.00182,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -229,7 +229,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00368,
+      "probability_score": 0.00388,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -278,7 +278,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00609,
+      "probability_score": 0.00642,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -327,7 +327,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00913,
+      "probability_score": 0.00962,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

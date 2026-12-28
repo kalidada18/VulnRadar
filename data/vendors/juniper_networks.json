@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:05:31+00:00",
+  "generated_at": "2026-12-28T16:24:04+00:00",
   "vendor": "juniper_networks",
   "count": 304,
   "items": [
@@ -13476,7 +13476,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.01559,
+      "probability_score": 0.01617,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -14948,7 +14948,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.0049,
+      "probability_score": 0.00494,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",

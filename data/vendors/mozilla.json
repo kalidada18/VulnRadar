@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:05:31+00:00",
+  "generated_at": "2026-12-28T16:24:04+00:00",
   "vendor": "mozilla",
   "count": 1278,
   "items": [
@@ -64057,7 +64057,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00299,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",

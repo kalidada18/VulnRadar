@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:05:31+00:00",
+  "generated_at": "2026-12-28T16:24:04+00:00",
   "vendor": "red_hat",
   "count": 294,
   "items": [
@@ -935,7 +935,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00695,
+      "probability_score": 0.00715,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -57975,7 +57975,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00785,
+      "probability_score": 0.00843,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -63858,7 +63858,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00436,
+      "probability_score": 0.00433,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -68859,7 +68859,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00785,
+      "probability_score": 0.00778,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",

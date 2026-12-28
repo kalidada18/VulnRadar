@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:05:31+00:00",
+  "generated_at": "2026-12-28T16:24:04+00:00",
   "vendor": "qualcomm_inc",
   "count": 863,
   "items": [
@@ -224394,7 +224394,7 @@
         "vendor:qualcomm, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00114,
+      "probability_score": 0.00115,
       "nvd": {
         "cvss_v3_score": 8.4,
         "cvss_v3_severity": "HIGH",
@@ -293485,7 +293485,7 @@
         "vendor:qualcomm, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00263,
+      "probability_score": 0.00265,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -305138,7 +305138,7 @@
         "vendor:qualcomm, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00103,
+      "probability_score": 0.00104,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -306124,7 +306124,7 @@
         "vendor:qualcomm, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00103,
+      "probability_score": 0.00104,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -308746,7 +308746,7 @@
         "vendor:qualcomm, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00075,
+      "probability_score": 0.00076,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -377297,7 +377297,7 @@
         "vendor:qualcomm, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00063,
+      "probability_score": 0.0009,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
