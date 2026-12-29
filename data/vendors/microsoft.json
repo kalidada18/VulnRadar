@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:24:04+00:00",
+  "generated_at": "2026-12-29T01:02:44+00:00",
   "vendor": "microsoft",
   "count": 8247,
   "items": [
@@ -626015,7 +626015,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12 Insiders 3",
               "versionType": "custom",
               "status": "affected"
@@ -640790,7 +640790,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -659351,7 +659351,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -659479,7 +659479,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -683348,7 +683348,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -683586,7 +683586,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -684036,7 +684036,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -684154,7 +684154,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -684250,7 +684250,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -684358,7 +684358,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -684586,7 +684586,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -684695,7 +684695,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -684803,7 +684803,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -707015,7 +707015,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -707142,7 +707142,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -707224,7 +707224,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.0",
               "versionType": "custom",
               "status": "affected"
@@ -835831,7 +835831,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -836009,7 +836009,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -836206,7 +836206,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -836337,7 +836337,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -845120,7 +845120,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -846125,7 +846125,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -846218,7 +846218,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -846290,7 +846290,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -846534,7 +846534,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -846750,7 +846750,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -846914,7 +846914,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -847009,7 +847009,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -847068,7 +847068,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -847136,7 +847136,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -847229,7 +847229,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -847324,7 +847324,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -847419,7 +847419,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -849916,7 +849916,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -850102,7 +850102,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -850197,7 +850197,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -850293,7 +850293,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -850388,7 +850388,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -850791,7 +850791,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -850886,7 +850886,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -850981,7 +850981,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -851076,7 +851076,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -851147,7 +851147,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -860001,7 +860001,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -860071,7 +860071,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -860152,7 +860152,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -860222,7 +860222,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -860315,7 +860315,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -860398,7 +860398,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -861004,7 +861004,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -861799,7 +861799,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -861892,7 +861892,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -861987,7 +861987,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -862058,7 +862058,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -1250747,7 +1250747,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12 Insiders 3",
               "versionType": "custom",
               "status": "affected"
@@ -1344763,7 +1344763,7 @@
     },
     {
       "cve_id": "CVE-2026-83797",
-      "description": "Out-of-bounds read in Windows Partition Management Driver allows an unauthorized attacker to execute code over a network.",
+      "description": "Out-of-bounds read in Windows Partition Management Driver allows an unauthorized attacker to elevate privileges over a network.",
       "cvss_score": 8.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1498130,7 +1498130,7 @@
     },
     {
       "cve_id": "CVE-2026-96995",
-      "description": "Stack-based buffer overflow in Microsoft Office Word allows an authorized attacker to elevate privileges locally.",
+      "description": "Stack-based buffer overflow in Microsoft Office Word allows an authorized attacker to execute code locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1506606,7 +1506606,7 @@
     },
     {
       "cve_id": "CVE-2026-97805",
-      "description": "Out-of-bounds read in Windows Partition Management Driver allows an unauthorized attacker to execute code over a network.",
+      "description": "Out-of-bounds read in Windows Partition Management Driver allows an unauthorized attacker to elevate privileges over a network.",
       "cvss_score": 9.8,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
