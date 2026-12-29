@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-29T01:02:49+00:00`
+Generated: `2026-12-29T08:13:15+00:00`
 
 ## Executive Summary
 
@@ -41,8 +41,8 @@ Top critical items:
 - Total items: **35393**
 - Watchlist hits: **35066**
 - CISA KEVs: **950**
-- Exploit Intel (PoC): **1134**
-- Exploit Intel + Watchlist (CRITICAL): **809**
+- Exploit Intel (PoC): **1137**
+- Exploit Intel + Watchlist (CRITICAL): **810**
 
 ## Top Findings (max 200)
 
@@ -253,6 +253,15 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 29 | [CVE-2026-160616](https://www.cve.org/CVERecord?id=CVE-2026-160616) | 🆕 New |
+| Dec 29 | [CVE-2026-160617](https://www.cve.org/CVERecord?id=CVE-2026-160617) | 🆕 New |
+| Dec 29 | [CVE-2026-160619](https://www.cve.org/CVERecord?id=CVE-2026-160619) | 🆕 New |
+| Dec 29 | [CVE-2026-160620](https://www.cve.org/CVERecord?id=CVE-2026-160620) | 🆕 New |
+| Dec 29 | [CVE-2026-160621](https://www.cve.org/CVERecord?id=CVE-2026-160621) | 🆕 New |
+| Dec 29 | [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | 🔴 In CISA KEV |
+| Dec 29 | [CVE-2026-155261](https://www.cve.org/CVERecord?id=CVE-2026-155261) | 🔴 In CISA KEV |
+| Dec 29 | [CVE-2026-158185](https://www.cve.org/CVERecord?id=CVE-2026-158185) | 🆕 New |
+| Dec 29 | [CVE-2026-158422](https://www.cve.org/CVERecord?id=CVE-2026-158422) | 🆕 New |
 | Dec 28 | [CVE-2026-55800](https://www.cve.org/CVERecord?id=CVE-2026-55800) | 🆕 New |
 | Dec 28 | [CVE-2026-55801](https://www.cve.org/CVERecord?id=CVE-2026-55801) | 🆕 New |
 | Dec 28 | [CVE-2026-55802](https://www.cve.org/CVERecord?id=CVE-2026-55802) | 🆕 New |
@@ -294,13 +303,4 @@ Top critical items:
 | Dec 25 | [CVE-2022-0995](https://www.cve.org/CVERecord?id=CVE-2022-0995) | 🔴 In CISA KEV |
 | Dec 25 | [CVE-2022-22706](https://www.cve.org/CVERecord?id=CVE-2022-22706) | 🔴 In CISA KEV |
 | Dec 25 | [CVE-2022-22947](https://www.cve.org/CVERecord?id=CVE-2022-22947) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-22948](https://www.cve.org/CVERecord?id=CVE-2022-22948) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-22954](https://www.cve.org/CVERecord?id=CVE-2022-22954) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-22960](https://www.cve.org/CVERecord?id=CVE-2022-22960) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-22963](https://www.cve.org/CVERecord?id=CVE-2022-22963) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-22965](https://www.cve.org/CVERecord?id=CVE-2022-22965) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-23176](https://www.cve.org/CVERecord?id=CVE-2022-23176) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-23227](https://www.cve.org/CVERecord?id=CVE-2022-23227) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-23748](https://www.cve.org/CVERecord?id=CVE-2022-23748) | 🔴 In CISA KEV |
-| Dec 25 | [CVE-2022-24682](https://www.cve.org/CVERecord?id=CVE-2022-24682) | 🔴 In CISA KEV |
-| ... | | _and 35478 more_ |
+| ... | | _and 35487 more_ |
