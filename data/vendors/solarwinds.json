@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:20:34+00:00",
+  "generated_at": "2026-12-29T17:13:04+00:00",
   "vendor": "solarwinds",
   "count": 135,
   "items": [
@@ -3404,7 +3404,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00387,
+      "probability_score": 0.0039,
       "nvd": {
         "cvss_v3_score": 4.8,
         "cvss_v3_severity": "MEDIUM",
@@ -3486,7 +3486,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.0024,
+      "probability_score": 0.00242,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -3620,7 +3620,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": true,
-      "probability_score": 0.73562,
+      "probability_score": 0.7542,
       "kev": {
         "cveID": "CVE-2025-40536",
         "vendorProject": "SolarWinds",
@@ -3672,7 +3672,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.00581,
+      "probability_score": 0.00635,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -4001,7 +4001,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": true,
-      "probability_score": 0.84181,
+      "probability_score": 0.85449,
       "kev": {
         "cveID": "CVE-2025-40551",
         "vendorProject": "SolarWinds",
@@ -4053,7 +4053,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.51716,
+      "probability_score": 0.55534,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -4094,7 +4094,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.7059,
+      "probability_score": 0.73235,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -4135,7 +4135,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.61398,
+      "probability_score": 0.64832,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",

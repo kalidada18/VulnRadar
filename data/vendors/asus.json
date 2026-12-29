@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:20:34+00:00",
+  "generated_at": "2026-12-29T17:13:04+00:00",
   "vendor": "asus",
   "count": 115,
   "items": [
@@ -2744,7 +2744,7 @@
         "vendor:asus"
       ],
       "active_threat": false,
-      "probability_score": 0.01146,
+      "probability_score": 0.01155,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",

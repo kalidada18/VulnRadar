@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:20:34+00:00",
+  "generated_at": "2026-12-29T17:13:04+00:00",
   "vendor": "hewlett_packard_enterprise_hpe",
   "count": 540,
   "items": [
@@ -1398,7 +1398,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01811,
+      "probability_score": 0.01799,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1451,7 +1451,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01811,
+      "probability_score": 0.01799,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1504,7 +1504,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01811,
+      "probability_score": 0.01799,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1557,7 +1557,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01811,
+      "probability_score": 0.01799,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1610,7 +1610,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01382,
+      "probability_score": 0.01433,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1663,7 +1663,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01382,
+      "probability_score": 0.01433,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1712,7 +1712,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01137,
+      "probability_score": 0.0118,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1761,7 +1761,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01137,
+      "probability_score": 0.0118,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1810,7 +1810,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01137,
+      "probability_score": 0.0118,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1859,7 +1859,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01137,
+      "probability_score": 0.0118,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1908,7 +1908,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01137,
+      "probability_score": 0.0118,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1961,7 +1961,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01662,
+      "probability_score": 0.01651,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2014,7 +2014,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01662,
+      "probability_score": 0.01651,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2067,7 +2067,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01662,
+      "probability_score": 0.01651,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2120,7 +2120,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01662,
+      "probability_score": 0.01651,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2173,7 +2173,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2226,7 +2226,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2279,7 +2279,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2332,7 +2332,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2385,7 +2385,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2438,7 +2438,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2491,7 +2491,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2544,7 +2544,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2597,7 +2597,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01522,
+      "probability_score": 0.01512,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -2650,7 +2650,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00787,
+      "probability_score": 0.00816,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -2703,7 +2703,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00787,
+      "probability_score": 0.00816,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -13959,7 +13959,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00283,
+      "probability_score": 0.00268,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -14031,7 +14031,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00577,
+      "probability_score": 0.00589,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14085,7 +14085,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.0064,
+      "probability_score": 0.00654,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14133,7 +14133,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00995,
+      "probability_score": 0.01017,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14187,7 +14187,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00341,
+      "probability_score": 0.00349,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -14241,7 +14241,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00341,
+      "probability_score": 0.00349,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -14296,7 +14296,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00419,
+      "probability_score": 0.00429,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -14368,7 +14368,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00556,
+      "probability_score": 0.00568,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -14512,7 +14512,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01053,
+      "probability_score": 0.01076,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14584,7 +14584,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01053,
+      "probability_score": 0.01076,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14656,7 +14656,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00366,
+      "probability_score": 0.00374,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14728,7 +14728,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00366,
+      "probability_score": 0.00374,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14800,7 +14800,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00366,
+      "probability_score": 0.00374,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14872,7 +14872,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00366,
+      "probability_score": 0.00374,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -14944,7 +14944,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00366,
+      "probability_score": 0.00374,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -15016,7 +15016,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.0032,
+      "probability_score": 0.00327,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -15088,7 +15088,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.0032,
+      "probability_score": 0.00327,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -15160,7 +15160,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.0032,
+      "probability_score": 0.00327,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -15232,7 +15232,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.0032,
+      "probability_score": 0.00327,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -15304,7 +15304,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.0032,
+      "probability_score": 0.00327,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -15376,7 +15376,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00934,
+      "probability_score": 0.00955,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -15448,7 +15448,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00912,
+      "probability_score": 0.00932,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -15520,7 +15520,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00912,
+      "probability_score": 0.00932,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -15592,7 +15592,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00912,
+      "probability_score": 0.00932,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -15664,7 +15664,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00912,
+      "probability_score": 0.00932,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -15736,7 +15736,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00912,
+      "probability_score": 0.00932,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -15808,7 +15808,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.01274,
+      "probability_score": 0.01302,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -15880,7 +15880,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00829,
+      "probability_score": 0.00848,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",

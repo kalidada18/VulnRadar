@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:20:34+00:00",
+  "generated_at": "2026-12-29T17:13:04+00:00",
   "vendor": "drupal",
   "count": 146,
   "items": [
@@ -1906,7 +1906,7 @@
         "vendor:drupal"
       ],
       "active_threat": false,
-      "probability_score": 0.00162,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -1955,7 +1955,7 @@
         "vendor:drupal"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00167,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -2010,7 +2010,7 @@
         "vendor:drupal"
       ],
       "active_threat": false,
-      "probability_score": 0.00312,
+      "probability_score": 0.00335,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -3633,7 +3633,7 @@
         "vendor:drupal"
       ],
       "active_threat": false,
-      "probability_score": 0.00313,
+      "probability_score": 0.00333,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

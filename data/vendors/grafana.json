@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:20:34+00:00",
+  "generated_at": "2026-12-29T17:13:04+00:00",
   "vendor": "grafana",
   "count": 51,
   "items": [
@@ -974,7 +974,7 @@
         "vendor:grafana"
       ],
       "active_threat": false,
-      "probability_score": 0.18057,
+      "probability_score": 0.17566,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",

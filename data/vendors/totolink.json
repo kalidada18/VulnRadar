@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:20:34+00:00",
+  "generated_at": "2026-12-29T17:13:04+00:00",
   "vendor": "totolink",
   "count": 435,
   "items": [
@@ -3178,7 +3178,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.01118,
+      "probability_score": 0.01221,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5368,7 +5368,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.00805,
+      "probability_score": 0.00821,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5410,7 +5410,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.00805,
+      "probability_score": 0.00821,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -7736,7 +7736,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.01151,
+      "probability_score": 0.01171,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -7778,7 +7778,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.01098,
+      "probability_score": 0.01117,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",

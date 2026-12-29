@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:20:34+00:00",
+  "generated_at": "2026-12-29T17:13:04+00:00",
   "vendor": "aws",
   "count": 156,
   "items": [
@@ -31,7 +31,7 @@
         "vendor:aws"
       ],
       "active_threat": false,
-      "probability_score": 0.00616,
+      "probability_score": 0.0063,
       "nvd": {
         "cvss_v3_score": 6.8,
         "cvss_v3_severity": "MEDIUM",
