@@ -48,10 +48,25 @@ vendors:
   # --- Endpoint, identity & access ---
   - ivanti            # Ivanti Connect Secure, EPMM, EPM
   - beyondtrust       # PAM, Remote Support
+  - cyberark          # CyberArk PAS, Password Vault, Identity Security Platform
+  - delinea           # Delinea Secret Server, Thycotic (PAM)
+  - okta              # Okta Verify, SSO / identity platform
+  - sailpoint         # SailPoint IdentityIQ / IdentityNow
+  - oneidentity       # OneLogin, ForgeRock, NetIQ Access Manager
   - crowdstrike       # Falcon sensor, platform
+  - sentinelone       # SentinelOne Singularity (XDR/EDR)
+  - mcafee            # McAfee / Trellix endpoint products
+  - trellix           # Trellix ePO, Helix, FireEye
+  - carbon black      # VMware/Carbon Black Defense
   - sophos            # Sophos Firewall, Intercept X
   - trend micro       # Apex One, Deep Security
   - eset              # ESET endpoint security
+  - f-secure          # F-Secure / WithSecure Elements
+  - kaspersky         # Kaspersky Endpoint Security
+  - bitdefender       # Bitdefender GravityZone
+  - zscaler           # Zscaler Internet/Private Access (ZIA/ZPA)
+  - netskope          # Netskope SSE / CASB
+  - menlo security    # Menlo Security Isolation Platform
   - ping identity     # PingFederate, PingAccess
   - n-able            # N-central, Take Control
   - connectwise       # Automate, ScreenConnect
@@ -59,6 +74,101 @@ vendors:
   - solarwinds        # Orion, Web Help Desk
   - servicenow        # ServiceNow platform
   - progress          # MOVEit, LoadMaster, WhatsUp Gold
+  - manageengine      # ManageEngine ADManager, ServiceDesk, Desktop Central
+  - atera             # Atera RMM
+
+  # --- SIEM, SOC, threat intel & vulnerability management ---
+  - logrhythm            # LogRhythm SIEM
+  - sumo logic           # Sumo Logic cloud SIEM
+  - devo                 # Devo data platform / SIEM
+  - exabeam              # Exabeam SIEM / UEBA
+  - securonix            # Securonix SIEM
+  - greylog              # Graylog log management
+  - opensearch           # OpenSearch / OpenSearch Dashboards
+  - graylog2 project     # Graylog (NVD vendor name variant)
+  - tenable              # Tenable Nessus, Tenable.io
+  - qualys               # Qualys VMDR, WAS
+  - rapid7               # Rapid7 Metasploit, InsightVM/InsightIDR
+  - greenbone            # Greenbone/OpenVAS vulnerability scanner
+  - openvas              # OpenVAS scanner
+  - ossim                # AT&T Cybersecurity / USM Anywhere (AlienVault OSSIM)
+  - contrast             # Contrast Security AppSec
+  - veracode             # Veracode SAST/DAST
+  - sonarsource          # SonarQube
+  - synopsys             # Synopsys Coverity, Black Duck
+  - whitesource          # Mend WhiteSource (SCA)
+  - mend                 # Mend.io (WhiteSource, Dependency-Check)
+  - snyk                 # Snyk SCA / container scanning
+  - checkmarx            # Checkmarx SAST
+  - micro focus          # Micro Focus (now OpenText) Fortify, Enterprise Console
+  - opentext             # OpenText (Fortify, Exceed)
+  - bitsight             # Bitsight security ratings / attack surface
+  - recorded future      # Recorded Future threat intelligence
+  - fireeye              # FireEye / Mandiant products (also via 'trellix')
+  - anomali              # Anomali threat platform
+  - threatconnect        # ThreatConnect TI platform
+  - domaintools          # DomainTools DNS / threat intel
+  - yara                 # YARA rules engine
+  - atomic red team      # Atomic Red Team
+  - caldera              # MITRE CALDERA emulation
+  - thehive              # TheHive incident response / CASE
+  - cortex               # TheHive Project Cortex (analyzers)
+  - velociraptor         # Velociraptor DFIR / EDR
+  - timesketch           # Timesketch forensics
+  - plaso                # Plaso / log2timeline
+  - volatility           # Volatility memory forensics
+  - wireshark            # Wireshark packet analysis
+  - tcpdump              # tcpdump
+  - nmap                 # Nmap / Zenmap
+  - masscan              # Masscan
+  - sqlmap               # sqlmap
+  - burpsuite            # PortSwigger Burp Suite
+  - portswigger          # PortSwigger (Burp Suite vendor)
+  - owasp zap            # OWASP ZAP
+  - zaproxy              # OWASP ZAP (project name)
+  - nikto                # Nikto web scanner
+  - nuclei               # Nuclei template scanner
+  - projectdiscovery     # ProjectDiscovery tools (nuclei, httpx, etc.)
+  - amass                # OWASP Amass
+  - bloodhound           # BloodHound AD attack path analysis
+  - impacket             # Impacket toolkit
+  - metasploit           # Metasploit Framework (also via 'rapid7')
+  - cobalt strike        # Cobalt Strike (adversary emulation)
+  - sliver               # Sliver C2 framework
+  - havoc                # Havoc C2 framework
+  - hashcat              # Hashcat
+  - john the ripper      # John the Ripper
+  - mimikatz             # Mimikatz (detection keyword, not a real vendor)
+  - responder            # Responder LLMNR/NBT-NS poisoning tool
+  - netexec              # NetExec (formerly CrackMapExec)
+  - crackmapexec         # CrackMapExec legacy keyword
+  - evilginx             # Evilginx phishing framework keyword
+  # NOTE: entries like 'mimikatz', 'cobalt strike' are attacker-tool keywords —
+  # they rarely match NVD vendor fields but can help KEV / PatchThis matching.
+
+  # --- Identity providers / SSO (extra aliases) ---
+  - keycloak            # Keycloak SSO / IAM
+  - authentik           # Authentik IAM
+  - authelia            # Authelia SSO / 2FA gateway
+  - apereo              # Apereo CAS, OpenOlat
+  - shibboleth          # Shibboleth IdP
+  - freeipa             # FreeIPA identity management
+  - sssd                # SSSD (Linux identity provider)
+  - ldap account manager # LDAP Account Manager
+  - gitea               # Gitea forge
+  - forgejo             # Forgejo fork of Gitea
+
+  # --- OT / ICS & industrial ---
+  - siemens             # SIMATIC, SCALANCE, Teamcenter
+  - rockwell automation # ControlLogix, FactoryTalk, MicroLogix
+  - schneider electric  # Modicon PLCs, EcoStruxure, IGSS
+  - abb                 # ABB Ability, control systems
+  - honeywell           # Forge, building & process control
+  - ge digital          # GE Digital, CIMPLICITY, Proficy
+  - emerson             # DeltaV, Plantweb
+  - yokogawa            # CENTUM VP distributed control
+  - triconex            # Schneider/Triconex safety controllers
+  - moxa                # Moxa industrial switches, TN-5900
 
   # --- Backup, storage & virtualisation ---
   - veeam             # Veeam Backup & Replication
@@ -68,6 +178,37 @@ vendors:
   - docker            # Docker Engine, Docker Desktop
   - moby              # Moby container runtime
   - minio             # MinIO object storage
+
+  # --- Cloud, SaaS & collaboration ---
+  - amazon web services # AWS console, SDKs, CodeCommit, etc.
+  - aws                 # AWS alias
+  - azure               # Microsoft Azure services (covered by 'microsoft' too)
+  - salesforce          # Salesforce platform, Tableau
+  - zoom                # Zoom Workplace / Meetings client
+  - slack               # Slack desktop clients
+  - dropbox             # Dropbox desktop app
+  - github              # GitHub Enterprise Server
+  - hashicorp           # Terraform, Vault, Consul
+  - cloudflare          # Cloudflare Gateway / WARP
+  - fastly              # Fastly compute products
+  - nutanix             # Nutanix AHV / Prism
+  - oracle              # Oracle DB, WebLogic, EBS, PeopleSoft, Fusion
+  - sap                 # SAP NetWeaver, S/4HANA, BusinessObjects
+  - ibm                 # QRadar, MQ, Db2, WebSphere
+  - red hat             # RHEL, OpenShift, Ansible
+  - canonical           # Ubuntu, Landscape
+  - suse                # SLES, Rancher
+  - dell                # Dell EMC, OpenManage, SupportAssist
+  - hpe                 # HPE OneView, iLO, Aruba
+  - lenovo              # Lenovo firmware, Vantage
+  - supermicro          # Supermicro BMC/IPMI firmware
+  - asus                # ASUS routers, firmware
+  - netgear             # Netgear routers, NMS
+  - draytek             # DrayTek routers/Vigor
+  - sangfor             # Sangfor aNG/aES appliances
+  - ruijie              # Ruijie Networks RGOS
+  - totolink            # TOTOLINK routers
+  - tenda               # Tenda routers
 
   # --- Application, web & mail platforms ---
   - atlassian         # Jira, Confluence, Bitbucket
@@ -95,16 +236,75 @@ vendors:
 # PRODUCTS - Specific software/libraries (more precise than vendors)
 # ============================================================================
 products:
+  # --- Browsers & crypto libs ---
   - log4j           # Log4Shell - CVE-2021-44228 and related
   - chrome          # Google Chrome browser
   - firefox         # Mozilla Firefox
   - openssl         # Heartbleed and many others
+  - nghttp2         # HTTP/2 library used widely
+  - curl            # libcurl / curl CLI
+  - wget            # GNU Wget
+
+  # --- Microsoft estate ---
   - exchange        # Microsoft Exchange (ProxyLogon, etc.)
+  - defender        # Defender for Endpoint / Identity
+  - sharepoint      # SharePoint on-prem
+  - onedrive        # OneDrive sync client
+  - teams           # Microsoft Teams
+  - office365
+  - entra           # Entra ID aliases
+  - intune          # Endpoint Manager
+
+  # --- Security appliances & tools ---
+  - fortinet
+  - pan-os          # Palo Alto Networks OS
+  - globalprotect   # PAN client
+  - netscaler       # Citrix ADC/Gateway
+  - esxi            # VMware hypervisor
+  - vcenter         # VMware management
+  - carbon black
+  - crowdstrike falcon
+  - sentinelone
+  - zscaler
+  - okta
+  - cyberark
+  - delinea secret server
+  - tenable nessus
+  - qualys
+  - rapid7
+  - splunk
+  - wazuh
+  - keycloak
+  - kibana
+  - elasticsearch
+  - opensearch
+  - grafana         # Grafana dashboards/alerting
+  - gitlab
+  - confluence
+  - jira
+  - teamcity
+  - artifactory
+
+  # --- DevOps / infra ---
   - jenkins         # CI/CD server
   - kubernetes      # K8s
   - docker
-  - fortinet
-  - office365
+  - terraform
+  - vault           # HashiCorp Vault
+  - ansible
+  - openssh
+  - sudo            # sudo/sudoers
+  - samba
+  - nginx
+  - apache httpd
+  - tomcat
+  - struts
+  - weblogic
+  - rails
+  - django
+  - laravel
+  - wordpress plugin
+  - drupal module
 
 # ============================================================================
 # EXCLUSIONS - Filter out noise (optional)
