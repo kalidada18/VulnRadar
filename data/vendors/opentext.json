@@ -1,0 +1,3638 @@
+{
+  "generated_at": "2026-12-29T13:20:34+00:00",
+  "vendor": "opentext",
+  "count": 71,
+  "items": [
+    {
+      "cve_id": "CVE-2022-26323",
+      "description": "Incorrect Use of Privileged APIs vulnerability in OpenText\u2122 Operations Bridge Manager, OpenText\u2122 Operations Bridge Suite (Containerized), OpenText\u2122 UCMDB ( Classic and Containerized) allows Privilege Escalation.\u00a0\n\nThe vulnerability could allow\u00a0authenticated attackers\u00a0to elevate user privileges.\u00a0This issue affects Operations Bridge Manager: through 2021.05; Operations Bridge Suite (Containerized): through 2021.05; UCMDB ( Classic and Containerized): through 2021.05.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/S:N/AU:N/R:U/V:C/RE:M/U:Amber",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "operations bridge manager",
+          "versions": [
+            {
+              "lessThanOrEqual": "2021.05",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext\u2122",
+          "product": "operations bridge suite (containerized)",
+          "versions": [
+            {
+              "lessThanOrEqual": "2021.05",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext\u2122",
+          "product": "ucmdb ( classic and containerized)",
+          "versions": [
+            {
+              "lessThanOrEqual": "2021.05",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:operations bridge manager",
+        "product:operations bridge suite (containerized)",
+        "product:ucmdb ( classic and containerized)",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00346,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-648"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-26324",
+      "description": "Possible XSS in iManager URL for access Component has been discovered in\nOpenText\u2122 iManager 3.2.6.0000.",
+      "cvss_score": 7.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "imanager",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.2.6.0000",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "rpm, exe"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:imanager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00303,
+      "nvd": {
+        "cvss_v3_score": 5.4,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2023-24466",
+      "description": "Possible XML External Entity Injection\n\n\n in iManager GET parameter has been discovered in\nOpenText\u2122 iManager 3.2.6.0200.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "imanager",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.2.6.0200",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "rpm, exe"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:imanager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00535,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-611"
+        ],
+        "cpe_count": 4,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2023-24467",
+      "description": "Possible Command Injection\n\n\n in iManager GET parameter has been discovered in\nOpenText\u2122 iManager 3.2.6.0000.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "imanager",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.2.6.0200",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "rpm, exe"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:imanager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01106,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77",
+          "CWE-78"
+        ],
+        "cpe_count": 4,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2023-32268",
+      "description": "\nExposure of Proxy Administrator Credentials\n\nAn authenticated administrator equivalent Filr user can access the credentials of proxy administrators.\n\n",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "filr",
+          "versions": [
+            {
+              "lessThanOrEqual": "23.2",
+              "status": "affected",
+              "version": "5.x",
+              "versionType": "rpm"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:filr",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0084,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-522"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-38534",
+      "description": "Improper authentication vulnerability in\u00a0OpenText\u2122\u00a0Exceed Turbo X affecting versions 12.5.0 and 12.5.1. The vulnerability could allow disclosure of restricted information in unauthenticated RPC.\u00a0",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "exceed turbo x",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.5.0"
+            },
+            {
+              "status": "affected",
+              "version": "12.5.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:exceed turbo x",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00498,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-4501",
+      "description": "User authentication with username and password credentials is ineffective in OpenText (Micro Focus) Visual COBOL, COBOL Server, Enterprise Developer, and Enterprise Server (including product variants such as Enterprise Test Server), versions 7.0 patch updates 19 and 20, 8.0 patch updates 8 and 9, and 9.0 patch update 1, when LDAP-based authentication is used with certain configurations. When the vulnerability is active, authentication succeeds with any valid username, regardless of whether the password is correct; it may also succeed with an invalid username (and any password). This allows an attacker with access to the product to impersonate any user.\n\nMitigations: The issue is corrected in the upcoming patch update for each affected product. Product overlays and workaround instructions are available through OpenText Support. The vulnerable configurations are believed to be uncommon.\n\nAdministrators can test for the vulnerability in their installations by attempting to sign on to a Visual COBOL or Enterprise Server component such as ESCWA using a valid username and incorrect password.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "visual cobol, cobol server, enterprise developer, enterprise server",
+          "versions": [
+            {
+              "lessThan": "7.0.21",
+              "status": "affected",
+              "version": "7.0.19",
+              "versionType": "patch update"
+            },
+            {
+              "lessThan": "8.0.10",
+              "status": "affected",
+              "version": "8.0.8",
+              "versionType": "patch update"
+            },
+            {
+              "lessThan": "9.0.2",
+              "status": "affected",
+              "version": "9.0.1",
+              "versionType": "patch update"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:visual cobol, cobol server, enterprise developer, enterprise server",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00758,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-253",
+          "CWE-287",
+          "CWE-305",
+          "CWE-358"
+        ],
+        "cpe_count": 25,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-4550",
+      "description": "Improper Input Validation, Files or Directories Accessible to External Parties vulnerability in OpenText AppBuilder on Windows, Linux allows Probe System Files.\n\nAn unauthenticated or authenticated user can abuse a page of AppBuilder to read arbitrary files on the server on which it is hosted. \n\n\nThis issue affects AppBuilder: from 21.2 before 23.2.\n\n",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "appbuilder",
+          "versions": [
+            {
+              "status": "unaffected",
+              "version": "23.2"
+            },
+            {
+              "lessThan": "23.2",
+              "status": "affected",
+              "version": "21.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:appbuilder",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00468,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-552"
+        ],
+        "cpe_count": 3,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-4551",
+      "description": "Improper Input Validation vulnerability in OpenText AppBuilder on Windows, Linux allows OS Command Injection.\n\nThe AppBuilder's Scheduler functionality that facilitates creation of scheduled tasks is vulnerable to command injection. This allows authenticated users to inject arbitrary operating system commands into the executing process.\n\n\nThis issue affects AppBuilder: from 21.2 before 23.2.\n\n",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "appbuilder",
+          "versions": [
+            {
+              "status": "unaffected",
+              "version": "23.2"
+            },
+            {
+              "lessThan": "23.2",
+              "status": "affected",
+              "version": "21.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:appbuilder",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01025,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 3,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-4964",
+      "description": "Potential open redirect vulnerability\nin opentext Service Management Automation X\n(SMAX)  versions 2020.05, 2020.08,\n2020.11, 2021.02, 2021.05, 2021.08, 2021.11, 2022.05, 2022.11 and opentext Asset\nManagement X (AMX) versions 2021.08, 2021.11, 2022.05, 2022.11. The\nvulnerability could allow attackers to redirect a user to\nmalicious websites.\n\n\n\n\n\n\n\n",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:L",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "service management automation x (smax)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2020.05"
+            },
+            {
+              "status": "affected",
+              "version": "2020.08"
+            },
+            {
+              "status": "affected",
+              "version": "2020.11"
+            },
+            {
+              "status": "affected",
+              "version": "2021.02"
+            },
+            {
+              "status": "affected",
+              "version": "2021.05"
+            },
+            {
+              "status": "affected",
+              "version": "2021.08"
+            },
+            {
+              "status": "affected",
+              "version": "2021.11"
+            },
+            {
+              "status": "affected",
+              "version": "2022.05"
+            },
+            {
+              "status": "affected",
+              "version": "2022.11"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "asset management x (amx)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2021.08"
+            },
+            {
+              "status": "affected",
+              "version": "2021.11"
+            },
+            {
+              "status": "affected",
+              "version": "2022.05"
+            },
+            {
+              "status": "affected",
+              "version": "2022.11"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:asset management x (amx)",
+        "product:service management automation x (smax)",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00344,
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-601"
+        ],
+        "cpe_count": 13,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-5913",
+      "description": "Incorrect Privilege Assignment vulnerability in opentext Fortify ScanCentral DAST. The\u00a0vulnerability could be exploited to gain elevated privileges.This issue affects Fortify ScanCentral DAST versions 21.1, 21.2, 21.2.1, 22.1, 22.1.1, 22.2, 23.1.\n\n",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "fortify scancentral dast",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "21.1"
+            },
+            {
+              "status": "affected",
+              "version": "21.2"
+            },
+            {
+              "status": "affected",
+              "version": "21.2.1"
+            },
+            {
+              "status": "affected",
+              "version": "22.1"
+            },
+            {
+              "status": "affected",
+              "version": "22.1.1"
+            },
+            {
+              "status": "affected",
+              "version": "22.2"
+            },
+            {
+              "status": "affected",
+              "version": "23.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fortify scancentral dast",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00681,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-266"
+        ],
+        "cpe_count": 7,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-6123",
+      "description": "Improper Neutralization vulnerability affects OpenText ALM Octane\u00a0version 16.2.100 and above.\u00a0The vulnerability could result in a remote code execution attack.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "alm octane.",
+          "versions": [
+            {
+              "lessThan": "*",
+              "status": "affected",
+              "version": "16.2.100",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:alm octane.",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00512,
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79",
+          "CWE-707"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2023-6400",
+      "description": "Incorrect Authorization vulnerability in OpenText\u2122 ZENworks Configuration Management (ZCM) allows Unauthorized Use of Device Resources.This issue affects ZENworks Configuration Management (ZCM) versions: 2020 update 3, 23.3, and 23.4.\n\n",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "zenworks configuration management (zcm)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2020 update 3"
+            },
+            {
+              "status": "affected",
+              "version": "23.3"
+            },
+            {
+              "status": "affected",
+              "version": "23.4"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:zenworks configuration management (zcm)",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0023,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-0622",
+      "description": "Local privilege escalation vulnerability\u00a0affects OpenText Operations Agent product versions 12.15 and 12.20-12.25 when installed on Non-Windows platforms. The vulnerability\u00a0could allow local privilege escalation.\u00a0\n",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "operations agent",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.15"
+            },
+            {
+              "status": "affected",
+              "version": "12.20"
+            },
+            {
+              "status": "affected",
+              "version": "12.21"
+            },
+            {
+              "status": "affected",
+              "version": "12.22"
+            },
+            {
+              "status": "affected",
+              "version": "12.23"
+            },
+            {
+              "status": "affected",
+              "version": "12.24"
+            },
+            {
+              "status": "affected",
+              "version": "12.25"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:operations agent",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00148,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-10864",
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in OpenText Advanced Authentication.\u00a0This issue affects Advanced Authentication versions before 6.5",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:L/SC:L/SI:L/SA:N/U:Green",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "advance authentication",
+          "versions": [
+            {
+              "lessThan": "<",
+              "status": "affected",
+              "version": "6.5",
+              "versionType": "rpm"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:advance authentication",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00315,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-10865",
+      "description": "Improper Input validation leads to XSS or Cross-site Scripting vulnerability in OpenText Advanced Authentication. This issue affects Advanced Authentication versions before 6.5.",
+      "cvss_score": 9.4,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/S:N/AU:N/U:Amber",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "advance authentication",
+          "versions": [
+            {
+              "lessThan": "<",
+              "status": "affected",
+              "version": "6.5",
+              "versionType": "rpm"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:advance authentication",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00439,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-10923",
+      "description": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in OpenText\u2122 ALM Octane Management allows Stored XSS.\u00a0The vulnerability could result in a remote code execution attack. \n\nThis issue affects ALM Octane Management: from 16.2.100 through 24.4.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/S:N/AU:N/R:A/V:C/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "alm octane management",
+          "versions": [
+            {
+              "lessThanOrEqual": "24.4",
+              "status": "affected",
+              "version": "16.2.100",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:alm octane management",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-11604",
+      "description": "Insertion of Sensitive Information into Log File vulnerability in the SCIM Driver module in OpenText IDM Driver and Extensions on Windows, Linux, 64 bit allows authenticated local users to obtain sensitive information via access to log files. This issue affects IDM SCIM Driver: 1.0.0.0000 through 1.0.1.0300 and 1.1.0.0000.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/S:P/AU:N/R:U/V:C/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "idm driver and extensions",
+          "versions": [
+            {
+              "lessThanOrEqual": "1.0.1.0300",
+              "status": "affected",
+              "version": "1.0.0.0000",
+              "versionType": "rpm, zip"
+            },
+            {
+              "status": "affected",
+              "version": "1.1.0.0000",
+              "versionType": "rpm, zip"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:idm driver and extensions",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00129,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-532"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-12111",
+      "description": "In a specific scenario a LDAP user can abuse the authentication process using injection attack in OpenText\u00a0Privileged Access Manager that allows authentication bypass.\u00a0This issue affects Privileged Access Manager version 23.3(4.4); 24.3(4.5)",
+      "cvss_score": 8.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "privileged access manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "23.3(4.4); 24.3(4.5)"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:privileged access manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.004,
+      "nvd": {
+        "cvss_v3_score": 8.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-12530",
+      "description": "Uncontrolled Search Path Element vulnerability in OpenText Secure Content Manager on Windows allows DLL Side-Loading.This issue affects Secure Content Manager: 23.4.\n\nEnd-users can potentially exploit the vulnerability to execute malicious code in the trusted context of the thick-client application.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "secure content manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "23.4",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:secure content manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00189,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-12799",
+      "description": "Insufficiently Protected Credentials\nvulnerability in OpenText Identity Manager Advanced Edition on Windows, Linux,\n64 bit allows Privilege Abuse. This vulnerability could allow an\nauthenticated user to obtain higher privileged user\u2019s sensitive information via\ncrafted payload.\n\nThis issue affects Identity Manager Advanced\nEdition: from 4.8.0.0 through 4.8.7.0102, 4.9.0.0.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/S:P/AU:Y/R:U/V:C/RE:H/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "identity manager advanced edition",
+          "versions": [
+            {
+              "lessThanOrEqual": "4.8.7.0102",
+              "status": "affected",
+              "version": "4.8.0.0",
+              "versionType": "rpm, exe"
+            },
+            {
+              "status": "affected",
+              "version": "4.9.0.0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:identity manager advanced edition",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00404,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-522"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-1147",
+      "description": "Weak access control in OpenText PVCS Version Manager allows potential bypassing of authentication and download of files.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "pvcs version manager",
+          "versions": [
+            {
+              "lessThan": "8.6.3.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:pvcs version manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00697,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2024-1148",
+      "description": "Weak access control in OpenText PVCS Version Manager allows potential bypassing of authentication and uploading of files.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "pvcs version manager",
+          "versions": [
+            {
+              "lessThan": "8.6.3.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:pvcs version manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00697,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2024-1470",
+      "description": "Authorization Bypass Through User-Controlled Key vulnerability in NetIQ (OpenText) Client Login Extension on Windows allows Privilege Escalation, Code Injection.This issue \n\nonly \n\naffects NetIQ Client Login Extension: 4.6.\n\n",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:L/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "netiq client login extension",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.6"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:netiq client login extension",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0019,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-1811",
+      "description": "A potential vulnerability has been identified in OpenText ArcSight Platform. The vulnerability could be remotely exploited.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "arcsight platform",
+          "versions": [
+            {
+              "lessThan": "23.2.1",
+              "status": "affected",
+              "version": "23.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "23.3.1",
+              "status": "affected",
+              "version": "23.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "24.1.1",
+              "status": "affected",
+              "version": "24.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arcsight platform",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00562,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-1973",
+      "description": "By leveraging the vulnerability, lower-privileged users of Content Manager can manipulate Content Manager clients to elevate privileges and perform unauthorized operations. ",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "secure content manager",
+          "versions": [
+            {
+              "lessThan": "<=23.4",
+              "status": "affected",
+              "version": "10.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:secure content manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00377,
+      "nvd": {
+        "cvss_v3_score": 8.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-2834",
+      "description": "A Stored Cross-Site Scripting (XSS) vulnerability has been identified in OpenText ArcSight Management Center and ArcSight Platform. The vulnerability could be remotely exploited.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "arcsight management center",
+          "versions": [
+            {
+              "lessThan": "3.2.2 P1",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.2.3 P1",
+              "status": "affected",
+              "version": "3.2.3",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "arcsight platform",
+          "versions": [
+            {
+              "lessThan": "23.3.2",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "24.1.2",
+              "status": "affected",
+              "version": "24.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arcsight management center",
+        "product:arcsight platform",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00499,
+      "nvd": {
+        "cvss_v3_score": 8.7,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-2835",
+      "description": "A Stored Cross-Site Scripting (XSS) vulnerability has been identified in OpenText ArcSight Enterprise Security Manager and ArcSight Platform. The vulnerability could be remotely exploited.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "arcsight enterprise security manager",
+          "versions": [
+            {
+              "lessThan": "7.6.6",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.7.1",
+              "status": "affected",
+              "version": "7.7.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "arcsight platform",
+          "versions": [
+            {
+              "lessThan": "24.1.3",
+              "status": "affected",
+              "version": "24.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arcsight enterprise security manager",
+        "product:arcsight platform",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00351,
+      "nvd": {
+        "cvss_v3_score": 8.7,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-3482",
+      "description": "A Stored Cross-Site Scripting (XSS) vulnerability has been identified in OpenText ArcSight Enterprise Security Manager and ArcSight Platform. The vulnerability could be remotely exploited.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "arcsight enterprise security manager",
+          "versions": [
+            {
+              "lessThan": "7.6.6",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.7.1",
+              "status": "affected",
+              "version": "7.7.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "arcsight platform",
+          "versions": [
+            {
+              "lessThan": "24.1.3",
+              "status": "affected",
+              "version": "24.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arcsight enterprise security manager",
+        "product:arcsight platform",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00351,
+      "nvd": {
+        "cvss_v3_score": 8.7,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-3483",
+      "description": "Remote Code\nExecution has been discovered in\nOpenText\u2122 iManager 3.2.6.0200.\u00a0The vulnerability can\ntrigger command injection and insecure deserialization issues.\n\n",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "imanager",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.2.6.0300",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "rpm, exe"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:imanager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00983,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77",
+          "CWE-434",
+          "CWE-502"
+        ],
+        "cpe_count": 4,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-3486",
+      "description": "XML External Entity injection vulnerability found\u00a0in OpenText\u2122 iManager 3.2.6.0200. This could lead to information disclosure and remote code execution.\n\n",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "imanager",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.2.6.0300",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "rpm, exe"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:imanager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00474,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-611"
+        ],
+        "cpe_count": 5,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-3967",
+      "description": "Remote Code\nExecution has been discovered in\nOpenText\u2122 iManager 3.2.6.0200.\u00a0The vulnerability can\ntrigger remote code execution unisng unsafe java object deserialization.\n\n",
+      "cvss_score": 7.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "imanager",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.2.6.0300",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "rpm, exe"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:imanager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00635,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "cpe_count": 5,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-3968",
+      "description": "Remote Code\nExecution has been discovered in\nOpenText\u2122 iManager 3.2.6.0200.\u00a0The vulnerability can\ntrigger remote code execution using custom file upload task.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "imanager",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.2.6.0300",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "rpm, exe"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:imanager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00672,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 5,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-3969",
+      "description": "XML External Entity injection vulnerability found\u00a0in OpenText\u2122 iManager 3.2.6.0200. This could lead to remote code execution by parsing untrusted XML payload\n\n",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "imanager",
+          "versions": [
+            {
+              "lessThanOrEqual": "3.2.6.0300",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "rpm, exe"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:imanager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.005,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-611"
+        ],
+        "cpe_count": 5,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-4188",
+      "description": "Unprotected Transport of Credentials vulnerability in OpenText\u2122 Documentum\u2122 Server could allow Credential Stuffing.This issue affects Documentum\u2122 Server: from 16.7 through 23.4.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/S:P/AU:N/R:A/V:C/RE:H/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "documentum\u2122 server",
+          "versions": [
+            {
+              "lessThanOrEqual": "23.4",
+              "status": "affected",
+              "version": "16.7",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:documentum\u2122 server",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00154,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-523"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-4190",
+      "description": "Stored Cross-Site Scripting (XSS) vulnerabilities have been identified in OpenText ArcSight Logger. The vulnerabilities could be remotely exploited.",
+      "cvss_score": 8.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "arcsight logger",
+          "versions": [
+            {
+              "lessThan": "7.3.0 P4",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arcsight logger",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00349,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-4554",
+      "description": "Improper Input Validation vulnerability in OpenText NetIQ Access Manager leads to Cross-Site Scripting (XSS) attack.\u00a0This issue affects Access Manager before 5.0.4.1 and 5.1.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "access manager",
+          "versions": [
+            {
+              "lessThan": "<",
+              "status": "affected",
+              "version": "5.0.4.1",
+              "versionType": "server"
+            },
+            {
+              "lessThan": "<",
+              "status": "affected",
+              "version": "5.1",
+              "versionType": "server"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:access manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 5.4,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-4555",
+      "description": "Improper Privilege Management vulnerability in OpenText NetIQ Access Manager allows user account impersonation in specific scenario.\u00a0This issue affects NetIQ Access Manager before 5.0.4.1 and before 5.1",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "netiq access manager",
+          "versions": [
+            {
+              "lessThan": "<",
+              "status": "affected",
+              "version": "5.0.4.1",
+              "versionType": "server"
+            },
+            {
+              "lessThan": "<",
+              "status": "affected",
+              "version": "5.1",
+              "versionType": "server"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:netiq access manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-266",
+          "CWE-269"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-5201",
+      "description": "Privilege Escalation\u00a0in OpenText Dimensions RM allows an authenticated user to escalate there privilege to the privilege of another user\u00a0via HTTP Request",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "dimensions rm",
+          "versions": [
+            {
+              "lessThan": "12.11.1.3",
+              "status": "affected",
+              "version": "12.11.1.1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "12.11.2.6",
+              "status": "affected",
+              "version": "12.11.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dimensions rm",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00373,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-5202",
+      "description": "Arbitrary File Read\u00a0in OpenText Dimensions RM allows\u00a0authenticated users\u00a0to read files stored on the server via webservices",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "dimensions rm",
+          "versions": [
+            {
+              "lessThan": "12.11.1.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "12.11.2.6",
+              "status": "affected",
+              "version": "12.11.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dimensions rm",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00355,
+      "nvd": {
+        "cvss_v3_score": 7.7,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-200"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-6361",
+      "description": "Improper Neutralization vulnerability (XSS) has been discovered in OpenText\u2122 ALM Octane. The vulnerability affects all version prior to version 23.4.\u00a0The vulnerability could cause remote code execution attack.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/S:N/AU:N/R:A/V:C/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "alm octane.",
+          "versions": [
+            {
+              "lessThan": "23.4",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:alm octane.",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00242,
+      "nvd": {
+        "cvss_v3_score": 5.4,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-7050",
+      "description": "Improper Authentication vulnerability in OpenText OpenText Directory Services may allow Multi-factor Authentication Bypass in particular scenarios.This issue affects OpenText Directory Services: 24.2.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:N/VA:H/SC:H/SI:L/SA:N/S:N/AU:N/R:A/V:D/RE:M/U:Amber",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "opentext directory services",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "24.2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:opentext directory services",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-7085",
+      "description": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in OpenText\u2122 Solutions Business Manager (SBM) allows Stored XSS.\u00a0\n\nThe vulnerability could result in the exposure of private information to an unauthorized actor. \n\nThis issue affects Solutions Business Manager (SBM): through 12.2.1.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:L/SI:N/SA:N/S:N/AU:N/R:A/V:C/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "solutions business manager (sbm)",
+          "versions": [
+            {
+              "lessThanOrEqual": "12.2.1",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:solutions business manager (sbm)",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00409,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-7430",
+      "description": "Application Performance Management 9.60 patch versions before IP4 are affected.\u00a0This issue seems to be present throughout the application, as several endpoints or functionalities that are restricted to Admin users can be directly accessed by Regular users.\u00a0The authorization method of the application can be\u00a0bypassed allowing users to perform unauthorized actions\u00a0to their role. The application supports different levels of\u00a0access. The application performs authorization checks to\u00a0keep users from accessing functionality outside of their role such as create, verify, and/or repair.\u00a0\n\n\n\n\nThis\u00a0authorization method can be bypassed.\u00a0During VA testing, it was found that under the User\u00a0Reports inside the Applications menu, it is possible to\u00a0\u00a0create links and different reports. However, the creation\u00a0of custom links, Excel reports, and service reports are\u00a0restricted to admin users. Hence, it is possible for regular\u00a0users with the least privileges to directly access these\u00a0\n\npages and the application allows them to further use\u00a0these restricted functionalities.",
+      "cvss_score": 8.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:L/SI:L/SA:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "application performance management",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "APM 9.60",
+              "lessThan": "IP4",
+              "changes": [
+                {
+                  "at": "IP4",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:application performance management",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00503,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-7431",
+      "description": "In Application Performance Management versions before 9.60 IP4,\u00a0The application is vulnerable to cross-site scripting wherein\u00a0the application does not properly validate the input\u00a0parameters, allowing scripts to be injected and then executed\u00a0in the context of a user\u2019s browser. This can lead to the attacker stealing sensitive information, impersonating users,\u00a0or performing actions on their behalf.\u00a0\u00a0Also, the application may also be vulnerable to the below\u00a0attacks:\n\n\u2022 Link Injection \u2013 This occurs when an attacker inserts a malicious link into a webpage, often in a\u00a0way that makes it appear legitimate. When user\u00a0clicks on the link, they may be directed to a harmful\u00a0website or prompted to download malicious files.\n\n\n\n\u2022 Frame Injection \u2013 This attack involved embedding\u00a0a webpage within an invisible frame on another\u00a0site, User interacts with what appears to be a\u00a0legitimate site, but their actions are performed on\u00a0the malicious page, potentially leading to\u00a0unintended actions or data theft.",
+      "cvss_score": 8.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:L/VA:N/SC:L/SI:L/SA:H/S:P",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "application performance management",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "APM 9.60",
+              "lessThan": "IP4",
+              "changes": [
+                {
+                  "at": "IP4",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:application performance management",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00536,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2024-9841",
+      "description": "A Reflected Cross-Site Scripting (XSS) vulnerability has been identified in OpenText ArcSight Management Center and ArcSight Platform. The vulnerability could be remotely exploited.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:H/VA:L/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "arcsight management center",
+          "versions": [
+            {
+              "lessThan": "3.2.5 P1",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "arcsight platform",
+          "versions": [
+            {
+              "lessThan": "24.2.2",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arcsight management center",
+        "product:arcsight platform",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00253,
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 3,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-0884",
+      "description": "Unquoted Search Path or Element vulnerability in OpenText\u2122 Service Manager.\u00a0\n\nThe vulnerability could allow a user to gain SYSTEM privileges through Privilege Escalation.\n\nThis issue affects Service Manager: 9.70, 9.71, 9.72.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/S:P/AU:N/R:A/V:C/RE:M/U:Green",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "service manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.70"
+            },
+            {
+              "status": "affected",
+              "version": "9.71"
+            },
+            {
+              "status": "affected",
+              "version": "9.72"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:service manager",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00159,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-428"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-10248",
+      "description": "XSS Vulnerability in OpenText Filr Appliance versions upto 25.1.2\u00a0could allow an authenticated user to upload a malicious file and exercise Stored XSS attack.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:L/AU:N/R:A/V:D/RE:M",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "filr",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "25.1.2",
+              "changes": [
+                {
+                  "at": "25.4",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "Server"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:filr",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00321,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-13478",
+      "description": "Cache misconfiguration vulnerability in OpenText Identity Manager on Windows, Linux allows remote authenticated users to obtain another user's session data via insecure application cache handling. This issue affects Identity Manager: 25.2(v4.10.1).",
+      "cvss_score": 8.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "identity manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "25.2(v4.10.1)"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:identity manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00314,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-522"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2025-13672",
+      "description": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in OpenText\u2122 Web Site Management Server allows Reflected XSS. The vulnerability could allow\u00a0injecting malicious JavaScript inside URL parameters that was then rendered with the preview of the page, so that malicious scripts could be executed on the client side.\n\nThis issue affects Web Site Management Server: 16.7.0, 16.7.1.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:P/VC:H/VI:L/VA:N/SC:H/SI:N/SA:N/S:P/AU:N/R:U/V:D/RE:H/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "web site management server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "16.7.0"
+            },
+            {
+              "status": "affected",
+              "version": "16.7.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:web site management server",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00229,
+      "nvd": {
+        "cvss_v3_score": 5.4,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 2,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2025-15579",
+      "description": "Deserialization of Untrusted Data vulnerability in OpenText\u2122 Directory Services allows Object Injection.\u00a0\n\nThe vulnerability could lead to remote code execution, denial of service, or privilege escalation.\n\nThis issue affects Directory Services: before 24.4.16, from 25.1 before 25.1.9, from 25.2 before 25.2.9, from 25.3 before 25.3.8, from 25.4 before 25.4.5, from 26.1 before 26.1.2.",
+      "cvss_score": 9.5,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/S:P/AU:Y/R:U/V:C/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "directory services",
+          "versions": [
+            {
+              "lessThan": "24.4.16",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "25.1.9",
+              "status": "affected",
+              "version": "25.1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "25.2.9",
+              "status": "affected",
+              "version": "25.2",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "25.3.8",
+              "status": "affected",
+              "version": "25.3",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "25.4.5",
+              "status": "affected",
+              "version": "25.4",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "26.1.2",
+              "status": "affected",
+              "version": "26.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:directory services",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00442,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-3274",
+      "description": "An improper session invalidation vulnerability in OpenText Advanced Authentication allows a previously authenticated session cookie to remain valid after the user logs out until the cookie's administrator-configured expiration time. Exploitation requires an attacker to obtain a valid session cookie through a prior successful attack. The attacker can then impersonate the affected user and perform operations permitted by that user's privileges until the cookie expires. All versions of Advanced Authentication 6.4 and 6.5 are affected. Advanced Authentication 6.6 is the first fixed release, and all 6.6 releases include the correction.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "advanced authentication",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.4",
+              "lessThan": "6.6",
+              "changes": [
+                {
+                  "at": "6.6",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:advanced authentication",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00639,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-613"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-3476",
+      "description": "Incorrect Authorization vulnerability in OpenText\u2122 Operations Bridge Manager. The vulnerability could\u00a0allows privilege escalation by authenticated users.This issue affects Operations Bridge Manager: 2023.05, 23.4, 24.2, 24.4.",
+      "cvss_score": 9.4,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/AU:Y/R:U/V:C/RE:H/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "operations bridge manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2023.05"
+            },
+            {
+              "status": "affected",
+              "version": "23.4"
+            },
+            {
+              "status": "affected",
+              "version": "24.2"
+            },
+            {
+              "status": "affected",
+              "version": "24.4"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:operations bridge manager",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00363,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-3478",
+      "description": "A Stored Cross-Site Scripting (XSS) vulnerability has been identified in OpenText Enterprise Security Manager. The vulnerability could be remotely exploited.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "opentext enterprise security manager",
+          "versions": [
+            {
+              "lessThan": "7.8.2",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:opentext enterprise security manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00352,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-5808",
+      "description": "Improper Input Validation vulnerability in OpenText Self Service Password Reset allows Authentication Bypass.This issue affects Self Service Password Reset from before 4.8 patch 3.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "self service password reset",
+          "versions": [
+            {
+              "lessThanOrEqual": "<",
+              "status": "affected",
+              "version": "4.8",
+              "versionType": "server"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:self service password reset",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00396,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1284"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-5809",
+      "description": "An improper privilege management vulnerability in an LDAP extension used with OpenText eDirectory could require a technical or proxy user to be granted write permission to the ACL when only permission to modify a specific LDAP attribute is intended. A user who possesses the proxy user's credentials could use the excessive ACL permission to modify access rights for objects within the affected container, potentially resulting in unauthorized elevation of privilege. The issue is addressed in OpenText eDirectory 25.2.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:P/VC:L/VI:H/VA:L/SC:L/SI:H/SA:L",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "edirectory",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "unspecified",
+              "lessThan": "25.2",
+              "changes": [
+                {
+                  "at": "25.2",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:edirectory",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00269,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-732"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-8054",
+      "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in OpenText\u2122 XM Fax allows Path Traversal.\u00a0\n\nThe vulnerability could allow an attacker to arbitrarily disclose content of files on the local filesystem.\u00a0This issue affects XM Fax: 24.2.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/S:N/AU:Y/R:A/V:D/RE:M/U:Amber",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "xm fax",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "24.2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xm fax",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00367,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-9120",
+      "description": "Improper Control of Generation of Code ('Code Injection') vulnerability in OpenText\u2122 Carbonite Safe Server Backup allows Code Injection.\u00a0\n\nThe vulnerability could be exploited through an open port, potentially allowing unauthorized access.\n\nThis issue affects Carbonite Safe Server Backup: through 6.8.3.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "carbonite safe server backup",
+          "versions": [
+            {
+              "lessThanOrEqual": "6.8.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:carbonite safe server backup",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00171,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-9208",
+      "description": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in OpenText\u2122 Web Site Management Server allows Stored XSS. The vulnerability could execute malicious scripts on the client side when the download query parameter is removed from the file URL, allowing attackers to compromise user sessions and data.\n\nThis issue affects Web Site Management Server: 16.7.X, 16.8, 16.8.1.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:N/SA:N/S:P/AU:N/R:U/V:D/RE:H/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "web site management server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "16.7.x"
+            },
+            {
+              "status": "affected",
+              "version": "16.8"
+            },
+            {
+              "status": "affected",
+              "version": "16.8.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:web site management server",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00229,
+      "nvd": {
+        "cvss_v3_score": 5.4,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-112256",
+      "description": "Acceptance of extraneous untrusted data with trusted data vulnerability in OpenText Advanced Authentication Server allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Advanced Authentication Server: from 6.4.0.0 through 6.4.3.8, from 6.5.0.0 through 6.5.0.10, and from 6.6.0.0 through 6.6.1.0.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:P/AU:Y/V:C/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "advanced authentication server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.4.0.0",
+              "lessThanOrEqual": "6.4.3.8",
+              "changes": [
+                {
+                  "at": "6.4.3.9",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.5.0.0",
+              "lessThanOrEqual": "6.5.0.10",
+              "changes": [
+                {
+                  "at": "6.5.0.11",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.6.0.0",
+              "lessThanOrEqual": "6.6.1.0",
+              "changes": [
+                {
+                  "at": "6.6.2.0",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:advanced authentication server",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00282,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-349"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-115818",
+      "description": "Missing Authorization vulnerability in the Permission Access Requests API in OpenText Identity Manager (IDM), IDM Advanced Edition, and IDM Standard Edition on Windows, Linux, and Containers allows remote authenticated users to bypass trustee/ACL restrictions and initiate provisioning workflows for unauthorized Provisioning Request Definitions (PRDs) via an unexpected entityType value in a request to /rest/access/requests/permissions/v2. This issue affects Identity Manager, IDM Advanced Edition, IDM Standard Edition: 4.9.0 before 4.10.2.0400.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "identity manager",
+          "versions": [
+            {
+              "changes": [
+                {
+                  "at": "4.10.2.0400",
+                  "status": "unaffected"
+                }
+              ],
+              "lessThan": "4.10.2.0400",
+              "status": "affected",
+              "version": "4.9.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "idm advanced edition",
+          "versions": [
+            {
+              "changes": [
+                {
+                  "at": "4.10.2.0400",
+                  "status": "unaffected"
+                }
+              ],
+              "lessThan": "4.10.2.0400",
+              "status": "affected",
+              "version": "4.9.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "idm standard edition",
+          "versions": [
+            {
+              "changes": [
+                {
+                  "at": "4.10.2.0400",
+                  "status": "unaffected"
+                }
+              ],
+              "lessThan": "4.10.2.0400",
+              "status": "affected",
+              "version": "4.9.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:identity manager",
+        "product:idm advanced edition",
+        "product:idm standard edition",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00613,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639",
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-11878",
+      "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in OpenText Access Manager allows Cross-Site Scripting (XSS).\n\nThis issue affects Access Manager: from 5.1 through 5.1.2.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:L/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "access manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.1",
+              "lessThanOrEqual": "5.1.2",
+              "versionType": "server"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:access manager",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00132,
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 3,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125924",
+      "description": "Unquoted search path or element vulnerability in OpenText Operations Agent OvEaAgt on Windows (installation module) allows Leveraging/Manipulating Configuration File Search Paths.\n\nThis vulnerability is associated with program file configure.sh and program routine configure.\n\n\n\nThis issue affects Operations Agent: from OA 12.30 before 12.31.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:H/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "operations agent",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "OA 12.30",
+              "lessThan": "OA 12.31",
+              "changes": [
+                {
+                  "at": "CHF_OA_251126",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:operations agent",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00278,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-428"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-12559",
+      "description": "A Stored Cross-Site Scripting (XSS) vulnerability has been identified in OpenText Vendor Invoice Management for SAP Solutions Capture Validation application. Under certain conditions, this issue could allow execution of unauthorized script content in a user's browser, potentially impacting confidentiality and integrity of information processed through the application.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:H/E:U/S:N/AU:N/R:U/V:D/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "vendor invoice management for sap solutions",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "VIM 7.6/20.4",
+              "lessThanOrEqual": "0009",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "VIM 23.4",
+              "lessThanOrEqual": "0004",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "VIM 25.4",
+              "lessThanOrEqual": "0001",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vendor invoice management for sap solutions",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00386,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-13202",
+      "description": "A vulnerability in OpenText Opentext Directory Services allows Input Data Manipulation.\n\nThis issue affects Opentext Directory Services: through 22.2.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "opentext directory services",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "22.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:opentext directory services",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00262,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-19134",
+      "description": "A vulnerability in OpenText OpenText Directory Services (OTDS) allows Black Box Reverse Engineering.\n\nThis issue affects OpenText Directory Services (OTDS): from 22.1 to 26.2",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "opentext directory services (otds)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "22.1",
+              "lessThanOrEqual": "26.2",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "26.2.5"
+            },
+            {
+              "status": "unaffected",
+              "version": "26.1.8"
+            },
+            {
+              "status": "unaffected",
+              "version": "25.4.11"
+            },
+            {
+              "status": "unaffected",
+              "version": "25.3.13"
+            },
+            {
+              "status": "unaffected",
+              "version": "25.2.11"
+            },
+            {
+              "status": "unaffected",
+              "version": "25.1.12"
+            },
+            {
+              "status": "unaffected",
+              "version": "24.4.22"
+            },
+            {
+              "status": "unaffected",
+              "version": "24.3.7"
+            },
+            {
+              "status": "unaffected",
+              "version": "24.2.8"
+            },
+            {
+              "status": "unaffected",
+              "version": "23.4.20"
+            },
+            {
+              "status": "unaffected",
+              "version": "23.3.11"
+            },
+            {
+              "status": "unaffected",
+              "version": "23.2.8"
+            },
+            {
+              "status": "unaffected",
+              "version": "23.1.10"
+            },
+            {
+              "status": "unaffected",
+              "version": "22.4.21"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:opentext directory services (otds)",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00299,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-203"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-2123",
+      "description": "A security audit identified a privilege escalation\nvulnerability in Operations Agent(<=OA 12.29) on Windows. Under specific conditions\nOperations Agent may run executables from specific writeable locations.Thanks to Manuel Rickli & Philippe Leiser of\nOneconsult AG for reporting this vulnerability",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "operations agent",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "OA 12.22",
+              "lessThanOrEqual": "OA 12.29",
+              "changes": [
+                {
+                  "at": "OA 12.30",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:operations agent",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00117,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-280"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-3266",
+      "description": "Missing Authorization vulnerability in OpenText\u2122 Filr allows Authentication Bypass.\u00a0The vulnerability could allow unauthenticated users to get XSRF token and do RPC with carefully crafted programs.\n\nThis issue affects Filr: through 25.1.2.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:H/VA:L/SC:L/SI:L/SA:L/S:P/AU:Y/R:I/V:D/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "filr",
+          "versions": [
+            {
+              "lessThanOrEqual": "25.1.2",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:filr",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00384,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-3278",
+      "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in OpenText\u2122 ZENworks Service Desk allows Cross-Site Scripting (XSS).\u00a0The vulnerability could allow an attacker to execute arbitrary JavaScript leading to unauthorized actions on behalf of the user.This issue affects ZENworks Service Desk: 25.2, 25.3.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:P/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/S:N/AU:Y/R:U/V:D/RE:M/U:Amber",
+      "affected": [
+        {
+          "vendor": "opentext\u2122",
+          "product": "zenworks service desk",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "25.2"
+            },
+            {
+              "status": "affected",
+              "version": "25.3"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:zenworks service desk",
+        "vendor:opentext\u2122"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00167,
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-3859",
+      "description": "XSS vulnerability in Vibe Versions <= 4.0.8.7 could allow an attacker to inject malicious JavaScript through crafted\nsearch input.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "vibe",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "4.0.8.7",
+              "changes": [
+                {
+                  "at": ">=4.0.8.8",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "rpm"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vibe",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00335,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-80"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-75120",
+      "description": "The OpenText\u2122 (EnCase SAFE Agents) component utilized by OpenText\u2122 Endpoint Investigator, OpenText\u2122 Endpoint Forensics & Response, OpenText\u2122 Information Assurance, and OpenText\u2122 Endpoint Security contains a security vulnerability on the Agents that could allow unauthorized or unauthenticated activity that establishes an unauthorized connection to a vulnerable Agent by bypassing intended security controls during session establishment",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "opentext",
+          "product": "endpoint investigator",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "26.1",
+              "changes": [
+                {
+                  "at": "SAFE 25.4.3",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "endpoint forensics & response",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "26.1",
+              "changes": [
+                {
+                  "at": "SAFE 25.4.3",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "information assurance",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "26.1",
+              "changes": [
+                {
+                  "at": "SAFE 25.4.3",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "opentext",
+          "product": "endpoint security",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "24.1",
+              "changes": [
+                {
+                  "at": "SAFE 25.1.2",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:endpoint forensics & response",
+        "product:endpoint investigator",
+        "product:endpoint security",
+        "product:information assurance",
+        "vendor:opentext"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00412,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-290"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    }
+  ]
+}

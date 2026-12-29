@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:13:11+00:00",
+  "generated_at": "2026-12-29T13:20:34+00:00",
   "vendor": "linux",
   "count": 8140,
   "items": [
@@ -75948,7 +75948,13 @@
       "priority_label": "",
       "matched_terms": [
         "product:kernel",
-        "vendor:linux"
+        "product:red hat enterprise linux 6",
+        "product:red hat enterprise linux 7",
+        "product:red hat enterprise linux 8",
+        "product:red hat enterprise linux 9",
+        "product:red hat enterprise linux 9.0 extended update support",
+        "vendor:linux",
+        "vendor:red hat"
       ],
       "active_threat": false,
       "probability_score": 0.0101,
