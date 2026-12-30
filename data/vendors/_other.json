@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T23:30:57+00:00",
+  "generated_at": "2026-12-30T06:05:52+00:00",
   "vendor": "_other",
-  "count": 3767,
+  "count": 3781,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -38951,6 +38951,67 @@
       }
     },
     {
+      "cve_id": "CVE-2026-160795",
+      "description": "SOPE through 5.12.14, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "alinto",
+          "product": "sope",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThanOrEqual": "5.12.14"
+            }
+          ]
+        },
+        {
+          "vendor": "alinto",
+          "product": "sogo",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThanOrEqual": "5.12.14"
+            }
+          ]
+        },
+        {
+          "vendor": "mailcow",
+          "product": "mailcow-dockerized",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "2026-12b"
+            },
+            {
+              "version": "2026-12b",
+              "status": "unaffected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mailcow-dockerized",
+        "vendor:mailcow"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-40871",
       "description": "mailcow: dockerized is an open source groupware/email suite based on docker. Versions prior to 2026-03b have a second-order SQL injection vulnerability in the quarantine_category field via the Mailcow API. The /api/v1/add/mailbox endpoint stores quarantine_category without validation or sanitization. This value is later used by quarantine_notify.py, which constructs SQL queries using unsafe % string formatting instead of parameterized queries. This results in a delayed (second-order) SQL injection when the quarantine notification job executes, allowing an attacker to inject arbitrary SQL. Using a UNION SELECT, sensitive data (e.g., admin credentials) can be exfiltrated and rendered inside quarantine notification emails. Version 2026-03b fixes the vulnerability.",
       "cvss_score": 7.2,
@@ -65209,7 +65270,7 @@
     },
     {
       "cve_id": "CVE-2026-129891",
-      "description": "IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl let an on-path attacker choose the installed public suffix list because update_self_from_url fetches it over cleartext HTTP with no integrity check.\n\nCalled with no argument, as the module's documentation shows, the updater fetches the list from the `http://` address in the URL constant and checks only that the request succeeded, with no signature or digest over the response. The lines that come back are written into the module's own source file as the built-in list.\n\nAn attacker on the network path when the updater runs chooses the suffix boundary the module reports to every caller on the host, and that answer persists in the installed module until it is reinstalled. Dropping one rule makes the hostname check in IO::Socket::SSL accept a wildcard certificate that spans the whole public suffix that rule named.",
+      "description": "IO::Socket::SSL::PublicSuffix versions before 2.100 for Perl let an on-path attacker choose the installed public suffix list because update_self_from_url fetches it over cleartext HTTP with no integrity check.\n\nCalled with no argument, as the module's documentation shows, the updater fetches the list from the `http://` address in the URL constant and checks only that the request succeeded, with no signature or digest over the response. The lines that come back are written into the module's own source file as the built-in list.\n\nAn attacker on the network path when the updater runs chooses the suffix boundary the module reports to every caller on the host, and that answer persists in the installed module until it is reinstalled. Dropping one rule makes the hostname check in IO::Socket::SSL accept a wildcard certificate that spans the whole public suffix that rule named.",
       "cvss_score": 7.5,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
@@ -65219,7 +65280,7 @@
           "product": "",
           "versions": [
             {
-              "lessThanOrEqual": "2.099",
+              "lessThan": "2.100",
               "status": "affected",
               "version": "0",
               "versionType": "custom"
@@ -65249,7 +65310,7 @@
     },
     {
       "cve_id": "CVE-2026-129892",
-      "description": "IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl allow code injection via a fetched list line that closes the built-in data heredoc when update_self_from_url rewrites the module's source.\n\nThe rewrite copies the module's source down to the built-in list's heredoc and appends each fetched line below it. Nothing checks that a line looks like a domain. A line that is not a comment loses only what follows a `//` and its trailing whitespace, so a line reading END_BUILTIN_DATA is appended as it stands and ends the data block in the rewritten file. Every fetched line after it is Perl.\n\nArbitrary Perl runs in every process that loads IO::Socket::SSL, which loads this module unconditionally, until the file is reinstalled. The attacker must control the fetched list, through the cleartext default URL or a caller-supplied one, and the updater must run with write access to the installed module.",
+      "description": "IO::Socket::SSL::PublicSuffix versions before 2.100 for Perl allow code injection via a fetched list line that closes the built-in data heredoc when update_self_from_url rewrites the module's source.\n\nThe rewrite copies the module's source down to the built-in list's heredoc and appends each fetched line below it. Nothing checks that a line looks like a domain. A line that is not a comment loses only what follows a `//` and its trailing whitespace, so a line reading END_BUILTIN_DATA is appended as it stands and ends the data block in the rewritten file. Every fetched line after it is Perl.\n\nArbitrary Perl runs in every process that loads IO::Socket::SSL, which loads this module unconditionally, until the file is reinstalled. The attacker must control the fetched list, through the cleartext default URL or a caller-supplied one, and the updater must run with write access to the installed module.",
       "cvss_score": 9.8,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -65259,7 +65320,7 @@
           "product": "",
           "versions": [
             {
-              "lessThanOrEqual": "2.099",
+              "lessThan": "2.100",
               "status": "affected",
               "version": "0",
               "versionType": "custom"
@@ -75319,6 +75380,50 @@
         ],
         "cpe_count": 0,
         "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-156984",
+      "description": "The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug \"profile\"s.\u00a0The logs profile shows the server\u2019s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs.",
+      "cvss_score": 9.6,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "rapid7",
+          "product": "velociraptor",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "0.77.6",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:velociraptor",
+        "vendor:rapid7"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00689,
+      "nvd": {
+        "cvss_v3_score": 9.6,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79",
+          "CWE-117"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -125899,7 +126004,7 @@
     {
       "cve_id": "CVE-2025-23209",
       "description": "Craft is a flexible, user-friendly CMS for creating custom digital experiences on the web and beyond. This is an remote code execution (RCE) vulnerability that affects Craft 4 and 5 installs where your security key has already been compromised. Anyone running an unpatched version of Craft with a compromised security key is affected. This vulnerability has been patched in Craft 5.5.8 and 4.13.8. Users who cannot update to a patched version, should rotate their security keys and ensure their privacy to help migitgate the issue.",
-      "cvss_score": 8.1,
+      "cvss_score": 8.0,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
       "affected": [
@@ -125908,7 +126013,7 @@
           "product": "cms",
           "versions": [
             {
-              "version": ">= 5.0.0-RC1, < 5.5.5",
+              "version": ">= 5.0.0-RC1, < 5.5.8",
               "status": "affected"
             },
             {
@@ -142219,6 +142324,180 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-89014",
+      "description": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the json_proc handler of the libseeds.so web-management library. The handler builds a cp shell command from the pid request field without quoting or validation and runs it through popen() before the requested operation is dispatched, and operation 552 of /cgi-bin/webproc.cgi is exempt from the session check. Remote unauthenticated attackers can send a single crafted request to execute arbitrary commands as root.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 805",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        },
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 905",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        },
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 962c",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vigorap 805",
+        "product:vigorap 905",
+        "product:vigorap 962c",
+        "vendor:draytek corporation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-89015",
+      "description": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an authentication bypass vulnerability in /cgi-bin/webproc.cgi. Operation 552 is on the pre-authentication exception list, and a request to it with an empty body returns a success code that the web wrapper treats as a successful login, issuing a valid session cookie and CSRF token without checking any password. Remote unauthenticated attackers can obtain an administrative session to read the device configuration and secrets and change settings.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 805",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        },
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 905",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        },
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 962c",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vigorap 805",
+        "product:vigorap 905",
+        "product:vigorap 962c",
+        "vendor:draytek corporation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-89016",
+      "description": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an OS command injection vulnerability in the TR-069 settings handler that allows attackers with a web-management session to execute arbitrary commands as root. The handler writes the ACS_Server_URL value into /etc/cwmp.conf through a sed shell command without quoting, and the input validator accepts shell metacharacters in values that begin with http://. Attackers can submit a crafted ACS server URL through operation 502 to run commands; the required session can be obtained without credentials through CVE-2026-89015.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 805",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        },
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 905",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        },
+        {
+          "vendor": "draytek corporation",
+          "product": "vigorap 962c",
+          "versions": [
+            {
+              "version": "5.1.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "5.1.2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vigorap 805",
+        "product:vigorap 905",
+        "product:vigorap 962c",
+        "vendor:draytek corporation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2025-11371",
@@ -183837,6 +184116,166 @@
       }
     },
     {
+      "cve_id": "CVE-2026-162062",
+      "description": "Krayin CRM before 2.2.9 contains a password reset poisoning vulnerability that allows unauthenticated attackers to hijack reset tokens by forging the HTTP Host header. Attackers can submit the admin forgot-password form with a victim's email so the reset link points to their host, capturing the token to take over accounts.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "2.2.9",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-162288",
+      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an authorization bypass vulnerability where the lead.create.after and contacts.person.create.after event listeners write an attacker-controlled email_id into emails.lead_id or emails.person_id without calling preventUnauthorizedMailAccess(), and the public web form endpoint fails to filter the email_id parameter from requests. Attackers, including unauthenticated users submitting published web forms, can link an attacker-owned lead or person record to a victim's email to become a co-owner, gaining unauthorized read, modify, and delete access to the email thread and its attachments through persistent database writes.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver",
+              "lessThan": "2.2.8"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-162289",
+      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an authorization bypass vulnerability where the EmailController's store() method passes request()->all() directly to EmailRepository::create(), allowing mass assignment of lead_id, person_id, and parent_id fields on the Email model without ownership verification. Attackers can submit a POST request to admin/mail/create with an attacker-owned person_id alongside victim-owned lead_id and parent_id values to bypass preventUnauthorizedMailAccess() checks and read other users' private emails, leads, and contact details through the EmailResource response.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver",
+              "lessThan": "2.2.8"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-162290",
+      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains a missing authorization vulnerability that allows scope-restricted users with mailbox access to read emails outside their data scope because EmailDataGrid::prepareQueryBuilder() fails to apply the bouncer()->getAuthorizedUserIds() filter applied elsewhere. Attackers can request the admin mail inbox endpoint as an AJAX JSON request or use CSV/XLS export to disclose the subjects and full reply bodies of every lead-linked and person-linked email across the installation, including those owned by other users.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver",
+              "lessThan": "2.2.8"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-162291",
+      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an authorization bypass vulnerability where the QuoteController's create(), store() and update() methods load leads from the request parameter lead_id without calling the preventUnauthorizedAccess() check applied elsewhere. Attackers with scope-restricted access can supply a victim's lead_id to read private deal pricing, contact details and billing information, and can attach unauthorized quotes to leads they are not permitted to access.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver",
+              "lessThan": "2.2.8"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-41452",
       "description": "Krayin CRM 2.2.4 contains a missing authentication vulnerability in the installer middleware that allows unauthenticated remote attackers to overwrite the primary administrator account by sending a crafted HTTP POST request with the X-Requested-With: XMLHttpRequest header to bypass the CanInstall middleware redirect check. Attackers can supply arbitrary name, email, and password values to the admin-config-setup endpoint, which performs an unauthenticated updateOrInsert targeting the hardcoded administrator user ID, enabling full administrative access to all CRM data.",
       "cvss_score": 9.3,
@@ -195103,7 +195542,7 @@
     },
     {
       "cve_id": "CVE-2026-155261",
-      "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+      "description": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5.",
       "cvss_score": 7.2,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
@@ -195113,10 +195552,30 @@
           "product": "rocket terminal emulator web edition (rte web)",
           "versions": [
             {
-              "version": "10.0.0",
+              "version": "10",
               "status": "affected",
-              "lessThan": "*",
+              "lessThan": "10.3.1.5",
               "versionType": "custom"
+            },
+            {
+              "version": "10.3.1.5",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "rocket software",
+          "product": "rocket web deployment manager (wdm)",
+          "versions": [
+            {
+              "version": "10",
+              "status": "affected",
+              "lessThan": "10.3.1.5",
+              "versionType": "custom"
+            },
+            {
+              "version": "10.3.1.5",
+              "status": "unaffected"
             }
           ]
         }
@@ -195617,6 +196076,134 @@
         "cpe_count": 0,
         "reference_count": 5
       }
+    },
+    {
+      "cve_id": "CVE-2026-161952",
+      "description": "Nebulynk before 0.8.6 contains a privilege escalation vulnerability that allows authenticated users with create_invites permission to assign any role through the unvalidated role_to_assign parameter. Attackers holding roles like platform:moderator can create and accept a platform:admin invitation to obtain administrator access and change the primary administrator's password.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "sapientorius",
+          "product": "nebulynk",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "0.8.6",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nebulynk",
+        "vendor:sapientorius"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-161953",
+      "description": "Nebulynk before 0.8.6 contains a missing authorization vulnerability in the channels service join method that allows authenticated users to join any existing channel without type, invitation, or account checks. Authenticated members or meeting guests who know a channel id can join private channels or direct messages over Socket.IO to read history and post messages.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "sapientorius",
+          "product": "nebulynk",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "0.8.6",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nebulynk",
+        "vendor:sapientorius"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-162058",
+      "description": "Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src/authentication.js that exposes the Feathers local strategy without the second-factor challenge enforced by POST /auth/login. Attackers knowing an account password can send credentials with strategy local to POST /authentication over REST or Socket.IO to obtain access tokens and change the account password.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "sapientorius",
+          "product": "nebulynk",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "0.8.6",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nebulynk",
+        "vendor:sapientorius"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-162153",
+      "description": "Nebulynk before 0.8.6 contains a sensitive information exposure vulnerability in the users service that allows authenticated members or meeting-link guests to filter queries on the protected password column. Attackers who know a user's id can send $gte filters on password and infer bcrypt hashes character by character from returned records or 404 responses, including the primary administrator's hash.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "sapientorius",
+          "product": "nebulynk",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "0.8.6",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nebulynk",
+        "vendor:sapientorius"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-17510",

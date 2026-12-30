@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T23:30:57+00:00",
-  "total_count": 48406,
+  "generated_at": "2026-12-30T06:05:52+00:00",
+  "total_count": 48424,
   "vendor_count": 76,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 3767
+      "count": 3781
     },
     "abb": {
       "file": "vendors/abb.json",
@@ -273,7 +273,7 @@
     },
     "tp_link_systems_inc": {
       "file": "vendors/tp_link_systems_inc.json",
-      "count": 148
+      "count": 152
     },
     "trend_micro_inc": {
       "file": "vendors/trend_micro_inc.json",

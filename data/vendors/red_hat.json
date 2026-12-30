@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:30:57+00:00",
+  "generated_at": "2026-12-30T06:05:52+00:00",
   "vendor": "red_hat",
   "count": 1103,
   "items": [
@@ -51374,11 +51374,6 @@
         {
           "vendor": "red hat",
           "product": "red hat openshift container platform 3.11",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat openshift container platform 4",
           "versions": null
         },
         {
@@ -155196,7 +155191,7 @@
       "affected": [
         {
           "vendor": "red hat",
-          "product": "red hat openshift distributed tracing 3.11.6",
+          "product": "red hat openshift distributed tracing 3.11",
           "versions": [
             {
               "version": "1797457780",
@@ -155219,7 +155214,7 @@
       "priority_label": "",
       "matched_terms": [
         "product:red hat openshift distributed tracing 3",
-        "product:red hat openshift distributed tracing 3.11.6",
+        "product:red hat openshift distributed tracing 3.11",
         "vendor:red hat"
       ],
       "active_threat": false,
