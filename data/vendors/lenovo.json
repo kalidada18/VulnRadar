@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "lenovo",
   "count": 127,
   "items": [
@@ -13277,7 +13277,7 @@
         "vendor:lenovo"
       ],
       "active_threat": false,
-      "probability_score": 0.00146,
+      "probability_score": 0.00149,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -13363,7 +13363,7 @@
         "vendor:lenovo"
       ],
       "active_threat": false,
-      "probability_score": 0.00146,
+      "probability_score": 0.0015,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -13406,7 +13406,7 @@
         "vendor:lenovo"
       ],
       "active_threat": false,
-      "probability_score": 0.00129,
+      "probability_score": 0.00132,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -15718,7 +15718,7 @@
         "vendor:lenovo"
       ],
       "active_threat": false,
-      "probability_score": 0.00463,
+      "probability_score": 0.00473,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -15878,7 +15878,7 @@
         "vendor:lenovo"
       ],
       "active_threat": false,
-      "probability_score": 0.00406,
+      "probability_score": 0.00415,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",

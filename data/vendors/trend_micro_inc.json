@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "trend_micro_inc",
   "count": 145,
   "items": [
@@ -3874,7 +3874,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.0016,
+      "probability_score": 0.00159,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -3930,7 +3930,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.0016,
+      "probability_score": 0.00159,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",

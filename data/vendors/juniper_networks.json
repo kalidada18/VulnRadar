@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "juniper_networks",
   "count": 304,
   "items": [
@@ -13274,7 +13274,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00299,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -15429,7 +15429,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00355,
+      "probability_score": 0.00377,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -15493,7 +15493,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00307,
+      "probability_score": 0.00326,
       "nvd": {
         "cvss_v3_score": 8.6,
         "cvss_v3_severity": "HIGH",
@@ -15536,7 +15536,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00382,
+      "probability_score": 0.00418,
       "nvd": {
         "cvss_v3_score": 8.4,
         "cvss_v3_severity": "HIGH",
@@ -15585,7 +15585,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00416,
+      "probability_score": 0.00454,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -15628,7 +15628,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00568,
+      "probability_score": 0.00587,
       "nvd": {
         "cvss_v3_score": 9.0,
         "cvss_v3_severity": "CRITICAL",
@@ -15812,7 +15812,7 @@
         "vendor:juniper networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00425,
+      "probability_score": 0.00464,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

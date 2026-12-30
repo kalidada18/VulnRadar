@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "schneider_electric",
   "count": 187,
   "items": [
@@ -3925,7 +3925,7 @@
         "vendor:schneider electric"
       ],
       "active_threat": false,
-      "probability_score": 0.00881,
+      "probability_score": 0.00917,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -3994,7 +3994,7 @@
         "vendor:schneider electric"
       ],
       "active_threat": false,
-      "probability_score": 0.00725,
+      "probability_score": 0.00755,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4063,7 +4063,7 @@
         "vendor:schneider electric"
       ],
       "active_threat": false,
-      "probability_score": 0.00403,
+      "probability_score": 0.0042,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4132,7 +4132,7 @@
         "vendor:schneider electric"
       ],
       "active_threat": false,
-      "probability_score": 0.00609,
+      "probability_score": 0.00634,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -7858,7 +7858,7 @@
         "vendor:schneider electric"
       ],
       "active_threat": false,
-      "probability_score": 0.00112,
+      "probability_score": 0.00116,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,

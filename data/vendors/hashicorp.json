@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "hashicorp",
   "count": 63,
   "items": [
@@ -3477,7 +3477,7 @@
         "vendor:hashicorp"
       ],
       "active_threat": false,
-      "probability_score": 0.00204,
+      "probability_score": 0.00219,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

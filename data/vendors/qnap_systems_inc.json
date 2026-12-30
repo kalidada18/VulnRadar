@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "qnap_systems_inc",
   "count": 156,
   "items": [
@@ -4311,7 +4311,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.01021,
+      "probability_score": 0.01042,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4404,7 +4404,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00438,
+      "probability_score": 0.00447,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4447,7 +4447,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00285,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4490,7 +4490,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.0046,
+      "probability_score": 0.0047,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -4576,7 +4576,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00285,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4619,7 +4619,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00285,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4662,7 +4662,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00285,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -4792,7 +4792,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00508,
+      "probability_score": 0.00518,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5007,7 +5007,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00437,
+      "probability_score": 0.00448,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -5335,7 +5335,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00285,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5378,7 +5378,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00285,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5464,7 +5464,7 @@
         "vendor:qnap systems inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00596,
+      "probability_score": 0.00608,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "solarwinds",
   "count": 135,
   "items": [
@@ -4477,7 +4477,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": false,
-      "probability_score": 0.0072,
+      "probability_score": 0.00732,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

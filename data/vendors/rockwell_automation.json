@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "rockwell_automation",
   "count": 232,
   "items": [
@@ -982,7 +982,7 @@
         "vendor:rockwell automation"
       ],
       "active_threat": false,
-      "probability_score": 0.13451,
+      "probability_score": 0.13981,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -7497,7 +7497,7 @@
         "vendor:rockwell automation"
       ],
       "active_threat": false,
-      "probability_score": 0.00352,
+      "probability_score": 0.00369,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,

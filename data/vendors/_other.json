@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "_other",
   "count": 3781,
   "items": [
@@ -1932,7 +1932,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99877,
+      "probability_score": 0.99997,
       "kev": {
         "cveID": "CVE-2022-35405",
         "vendorProject": "Zoho",
@@ -4928,7 +4928,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.87944,
+      "probability_score": 0.88326,
       "kev": {
         "cveID": "CVE-2025-29635",
         "vendorProject": "D-Link",
@@ -10817,7 +10817,7 @@
         "vendor:bitdefender"
       ],
       "active_threat": false,
-      "probability_score": 0.00178,
+      "probability_score": 0.00182,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -10858,7 +10858,7 @@
         "vendor:bitdefender"
       ],
       "active_threat": false,
-      "probability_score": 0.00118,
+      "probability_score": 0.00123,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -10900,7 +10900,7 @@
         "vendor:bitdefender"
       ],
       "active_threat": false,
-      "probability_score": 0.00118,
+      "probability_score": 0.00122,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -11344,7 +11344,7 @@
         "vendor:okta"
       ],
       "active_threat": false,
-      "probability_score": 0.00224,
+      "probability_score": 0.00229,
       "nvd": {
         "cvss_v3_score": 8.4,
         "cvss_v3_severity": "HIGH",
@@ -16122,7 +16122,7 @@
         "vendor:trend micro"
       ],
       "active_threat": false,
-      "probability_score": 0.00682,
+      "probability_score": 0.00705,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -21864,7 +21864,7 @@
         "vendor:goauthentik"
       ],
       "active_threat": false,
-      "probability_score": 0.00327,
+      "probability_score": 0.00332,
       "nvd": {
         "cvss_v3_score": 9.3,
         "cvss_v3_severity": "CRITICAL",
@@ -21913,7 +21913,7 @@
         "vendor:goauthentik"
       ],
       "active_threat": false,
-      "probability_score": 0.00182,
+      "probability_score": 0.00185,
       "nvd": {
         "cvss_v3_score": 8.5,
         "cvss_v3_severity": "HIGH",
@@ -21963,7 +21963,7 @@
         "vendor:goauthentik"
       ],
       "active_threat": false,
-      "probability_score": 0.00298,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -22012,7 +22012,7 @@
         "vendor:goauthentik"
       ],
       "active_threat": false,
-      "probability_score": 0.00405,
+      "probability_score": 0.00412,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -29923,7 +29923,7 @@
         "vendor:azure-rtos"
       ],
       "active_threat": false,
-      "probability_score": 0.00858,
+      "probability_score": 0.00908,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -31373,7 +31373,7 @@
         "vendor:cloudflare"
       ],
       "active_threat": false,
-      "probability_score": 0.00259,
+      "probability_score": 0.00266,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -31674,7 +31674,7 @@
         "vendor:cloudflare"
       ],
       "active_threat": false,
-      "probability_score": 0.00552,
+      "probability_score": 0.00582,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -31759,7 +31759,7 @@
         "vendor:cloudflare"
       ],
       "active_threat": false,
-      "probability_score": 0.0063,
+      "probability_score": 0.00675,
       "nvd": {
         "cvss_v3_score": 8.0,
         "cvss_v3_severity": "HIGH",
@@ -37642,7 +37642,7 @@
         "vendor:honeywell"
       ],
       "active_threat": false,
-      "probability_score": 0.00655,
+      "probability_score": 0.00646,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -39009,7 +39009,7 @@
         "vendor:mailcow"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00875
     },
     {
       "cve_id": "CVE-2026-40871",
@@ -40091,7 +40091,7 @@
         "vendor:miniorange"
       ],
       "active_threat": false,
-      "probability_score": 0.00694,
+      "probability_score": 0.00703,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -42949,7 +42949,7 @@
         "vendor:asustor"
       ],
       "active_threat": false,
-      "probability_score": 0.00195,
+      "probability_score": 0.00196,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -45971,7 +45971,7 @@
         "vendor:sap"
       ],
       "active_threat": false,
-      "probability_score": 0.01033,
+      "probability_score": 0.01057,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -46028,7 +46028,7 @@
         "vendor:sap"
       ],
       "active_threat": false,
-      "probability_score": 0.00505,
+      "probability_score": 0.00517,
       "nvd": {
         "cvss_v3_score": 6.1,
         "cvss_v3_severity": "MEDIUM",
@@ -46073,7 +46073,7 @@
         "vendor:sap"
       ],
       "active_threat": false,
-      "probability_score": 0.00955,
+      "probability_score": 0.00978,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -46126,7 +46126,7 @@
         "vendor:sap"
       ],
       "active_threat": false,
-      "probability_score": 0.00691,
+      "probability_score": 0.00708,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -46167,7 +46167,7 @@
         "vendor:sap"
       ],
       "active_threat": false,
-      "probability_score": 0.00683,
+      "probability_score": 0.007,
       "nvd": {
         "cvss_v3_score": 9.4,
         "cvss_v3_severity": "CRITICAL",
@@ -46210,7 +46210,7 @@
         "vendor:sap"
       ],
       "active_threat": false,
-      "probability_score": 0.01425,
+      "probability_score": 0.01435,
       "nvd": {
         "cvss_v3_score": 8.6,
         "cvss_v3_severity": "HIGH",
@@ -55647,7 +55647,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0116,
+      "probability_score": 0.0115,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -55919,7 +55919,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00993,
+      "probability_score": 0.00984,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -57722,7 +57722,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0092,
+      "probability_score": 0.00946,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -65295,7 +65295,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00141,
+      "probability_score": 0.00157,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -65335,7 +65335,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0044,
+      "probability_score": 0.00496,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -68683,7 +68683,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00286,
+      "probability_score": 0.00275,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -74561,7 +74561,7 @@
         "vendor:rapid7"
       ],
       "active_threat": false,
-      "probability_score": 0.01079,
+      "probability_score": 0.01091,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -74604,7 +74604,7 @@
         "vendor:rapid7"
       ],
       "active_threat": false,
-      "probability_score": 0.00777,
+      "probability_score": 0.00785,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -74647,7 +74647,7 @@
         "vendor:rapid7"
       ],
       "active_threat": false,
-      "probability_score": 0.01208,
+      "probability_score": 0.0126,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -78939,7 +78939,7 @@
         "vendor:amazon"
       ],
       "active_threat": false,
-      "probability_score": 0.00475,
+      "probability_score": 0.00504,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -80300,7 +80300,7 @@
         "vendor:amazon"
       ],
       "active_threat": false,
-      "probability_score": 0.01225,
+      "probability_score": 0.01464,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -84237,7 +84237,7 @@
         "vendor:papercut"
       ],
       "active_threat": false,
-      "probability_score": 0.01247,
+      "probability_score": 0.01479,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -84286,7 +84286,7 @@
         "vendor:papercut"
       ],
       "active_threat": false,
-      "probability_score": 0.00761,
+      "probability_score": 0.01004,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -88055,7 +88055,7 @@
         "vendor:moby"
       ],
       "active_threat": false,
-      "probability_score": 0.00591,
+      "probability_score": 0.00602,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -94013,7 +94013,7 @@
         "vendor:kanban for wordpress"
       ],
       "active_threat": false,
-      "probability_score": 0.0082,
+      "probability_score": 0.00831,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -97853,7 +97853,7 @@
         "vendor:bertha.ai"
       ],
       "active_threat": false,
-      "probability_score": 0.0063,
+      "probability_score": 0.00795,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -103031,7 +103031,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.01674,
+      "probability_score": 0.01686,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -103074,7 +103074,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.00925,
+      "probability_score": 0.00963,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -103129,7 +103129,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.01313,
+      "probability_score": 0.01366,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -103172,7 +103172,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.01066,
+      "probability_score": 0.0111,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -103258,7 +103258,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.01898,
+      "probability_score": 0.01975,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -103301,7 +103301,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.01679,
+      "probability_score": 0.01747,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -103344,7 +103344,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.02316,
+      "probability_score": 0.02333,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -103387,7 +103387,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.01119,
+      "probability_score": 0.01164,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -103473,7 +103473,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.00479,
+      "probability_score": 0.00483,
       "nvd": {
         "cvss_v3_score": 6.1,
         "cvss_v3_severity": "MEDIUM",
@@ -103516,7 +103516,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.02425,
+      "probability_score": 0.02443,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -103559,7 +103559,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.0122,
+      "probability_score": 0.01269,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -103602,7 +103602,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.02405,
+      "probability_score": 0.02423,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -103645,7 +103645,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.0104,
+      "probability_score": 0.01083,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -103731,7 +103731,7 @@
         "vendor:nagios"
       ],
       "active_threat": false,
-      "probability_score": 0.02405,
+      "probability_score": 0.02423,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -113175,7 +113175,7 @@
         "vendor:0xjacky"
       ],
       "active_threat": false,
-      "probability_score": 0.01342,
+      "probability_score": 0.01408,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -113216,7 +113216,7 @@
         "vendor:0xjacky"
       ],
       "active_threat": false,
-      "probability_score": 0.00353,
+      "probability_score": 0.00386,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -113258,7 +113258,7 @@
         "vendor:0xjacky"
       ],
       "active_threat": false,
-      "probability_score": 0.0101,
+      "probability_score": 0.0108,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -116104,7 +116104,7 @@
         "vendor:zoom communications inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00168,
+      "probability_score": 0.00172,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -129531,7 +129531,7 @@
         "vendor:docker"
       ],
       "active_threat": false,
-      "probability_score": 0.00115,
+      "probability_score": 0.0011,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -142381,7 +142381,7 @@
         "vendor:draytek corporation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.03084
     },
     {
       "cve_id": "CVE-2026-89015",
@@ -142439,7 +142439,7 @@
         "vendor:draytek corporation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0114
     },
     {
       "cve_id": "CVE-2026-89016",
@@ -142497,7 +142497,7 @@
         "vendor:draytek corporation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.02146
     },
     {
       "cve_id": "CVE-2025-11371",
@@ -142526,7 +142526,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.96344,
+      "probability_score": 0.9638,
       "kev": {
         "cveID": "CVE-2025-11371",
         "vendorProject": "Gladinet",
@@ -151405,7 +151405,7 @@
         "vendor:bestpractical"
       ],
       "active_threat": false,
-      "probability_score": 0.00407,
+      "probability_score": 0.00416,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -152932,7 +152932,7 @@
         "vendor:barracuda networks"
       ],
       "active_threat": false,
-      "probability_score": 0.26315,
+      "probability_score": 0.27492,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -156655,7 +156655,7 @@
         "vendor:es"
       ],
       "active_threat": false,
-      "probability_score": 0.00468,
+      "probability_score": 0.00489,
       "nvd": {
         "cvss_v3_score": 10.0,
         "cvss_v3_severity": "CRITICAL",
@@ -158178,7 +158178,7 @@
         "vendor:amd"
       ],
       "active_threat": false,
-      "probability_score": 0.00101,
+      "probability_score": 0.00104,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -158219,7 +158219,7 @@
         "vendor:amd"
       ],
       "active_threat": false,
-      "probability_score": 0.00101,
+      "probability_score": 0.00104,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -158260,7 +158260,7 @@
         "vendor:amd"
       ],
       "active_threat": false,
-      "probability_score": 0.00092,
+      "probability_score": 0.00094,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -164021,7 +164021,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.7808,
+      "probability_score": 0.78483,
       "kev": {
         "cveID": "CVE-2025-8110",
         "vendorProject": "Gogs",
@@ -164210,7 +164210,7 @@
         "vendor:spacelabs healthcare"
       ],
       "active_threat": false,
-      "probability_score": 0.00664,
+      "probability_score": 0.00675,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -177998,7 +177998,7 @@
         "vendor:zoom communications"
       ],
       "active_threat": false,
-      "probability_score": 0.00123,
+      "probability_score": 0.00125,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -178042,7 +178042,7 @@
         "vendor:zoom communications"
       ],
       "active_threat": false,
-      "probability_score": 0.00123,
+      "probability_score": 0.00126,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -184145,7 +184145,7 @@
         "vendor:krayin"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00699
     },
     {
       "cve_id": "CVE-2026-162288",
@@ -184177,7 +184177,7 @@
         "vendor:krayin"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00599
     },
     {
       "cve_id": "CVE-2026-162289",
@@ -184209,7 +184209,7 @@
         "vendor:krayin"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00646
     },
     {
       "cve_id": "CVE-2026-162290",
@@ -184241,7 +184241,7 @@
         "vendor:krayin"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00547
     },
     {
       "cve_id": "CVE-2026-162291",
@@ -184273,7 +184273,7 @@
         "vendor:krayin"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00416
     },
     {
       "cve_id": "CVE-2026-41452",
@@ -186660,7 +186660,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.08812,
+      "probability_score": 0.09362,
       "kev": {
         "cveID": "CVE-2026-139968",
         "vendorProject": "Six Apart",
@@ -195587,7 +195587,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01396,
+      "probability_score": 0.01601,
       "kev": {
         "cveID": "CVE-2026-155261",
         "vendorProject": "Rocket Software",
@@ -196052,7 +196052,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02955,
+      "probability_score": 0.06258,
       "kev": {
         "cveID": "CVE-2026-161211",
         "vendorProject": "Validator",
@@ -196107,7 +196107,7 @@
         "vendor:sapientorius"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00947
     },
     {
       "cve_id": "CVE-2026-161953",
@@ -196139,7 +196139,7 @@
         "vendor:sapientorius"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00506
     },
     {
       "cve_id": "CVE-2026-162058",
@@ -196171,7 +196171,7 @@
         "vendor:sapientorius"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00708
     },
     {
       "cve_id": "CVE-2026-162153",
@@ -196203,7 +196203,7 @@
         "vendor:sapientorius"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00535
     },
     {
       "cve_id": "CVE-2026-17510",
@@ -198164,7 +198164,7 @@
         "vendor:bpg"
       ],
       "active_threat": false,
-      "probability_score": 0.00483,
+      "probability_score": 0.00479,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -198549,7 +198549,7 @@
         "vendor:vda-linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00457,
+      "probability_score": 0.00498,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -200229,7 +200229,7 @@
         "vendor:profelis information and consulting trade and industry limited company"
       ],
       "active_threat": false,
-      "probability_score": 0.01255,
+      "probability_score": 0.0133,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -204008,7 +204008,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00685,
+      "probability_score": 0.02113,
       "kev": {
         "cveID": "CVE-2026-52728",
         "vendorProject": "pluginsGLPI",
@@ -232236,7 +232236,7 @@
         "vendor:advantech"
       ],
       "active_threat": false,
-      "probability_score": 0.00382,
+      "probability_score": 0.0039,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",

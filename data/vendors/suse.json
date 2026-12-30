@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:52+00:00",
+  "generated_at": "2026-12-30T14:09:31+00:00",
   "vendor": "suse",
   "count": 104,
   "items": [
@@ -3765,7 +3765,7 @@
         "vendor:suse"
       ],
       "active_threat": false,
-      "probability_score": 0.00383,
+      "probability_score": 0.00392,
       "nvd": {
         "cvss_v3_score": 8.4,
         "cvss_v3_severity": "HIGH",
@@ -3918,7 +3918,7 @@
         "vendor:suse"
       ],
       "active_threat": false,
-      "probability_score": 0.00405,
+      "probability_score": 0.00414,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
