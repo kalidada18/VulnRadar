@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "ubiquiti_inc",
   "count": 127,
   "items": [
@@ -838,7 +838,7 @@
         "vendor:ubiquiti inc"
       ],
       "active_threat": false,
-      "probability_score": 0.00514,
+      "probability_score": 0.00527,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -947,7 +947,7 @@
         "vendor:ubiquiti inc"
       ],
       "active_threat": false,
-      "probability_score": 0.01155,
+      "probability_score": 0.01184,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -2386,7 +2386,7 @@
         "vendor:ubiquiti inc"
       ],
       "active_threat": false,
-      "probability_score": 0.00524,
+      "probability_score": 0.00641,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -2572,7 +2572,7 @@
         "vendor:ubiquiti inc"
       ],
       "active_threat": false,
-      "probability_score": 0.00517,
+      "probability_score": 0.00546,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -2771,7 +2771,7 @@
         "vendor:ubiquiti inc"
       ],
       "active_threat": false,
-      "probability_score": 0.00663,
+      "probability_score": 0.00948,
       "nvd": {
         "cvss_v3_score": 9.0,
         "cvss_v3_severity": "CRITICAL",

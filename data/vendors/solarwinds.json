@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "solarwinds",
   "count": 135,
   "items": [
@@ -4001,7 +4001,7 @@
         "vendor:solarwinds"
       ],
       "active_threat": true,
-      "probability_score": 0.85449,
+      "probability_score": 0.85726,
       "kev": {
         "cveID": "CVE-2025-40551",
         "vendorProject": "SolarWinds",

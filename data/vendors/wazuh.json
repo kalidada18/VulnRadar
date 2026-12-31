@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "wazuh",
   "count": 61,
   "items": [
@@ -377,7 +377,7 @@
         "vendor:wazuh"
       ],
       "active_threat": true,
-      "probability_score": 0.96321,
+      "probability_score": 0.96554,
       "kev": {
         "cveID": "CVE-2025-24016",
         "vendorProject": "Wazuh",

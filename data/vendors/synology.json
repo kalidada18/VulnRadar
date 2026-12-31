@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "synology",
   "count": 85,
   "items": [
@@ -641,7 +641,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.16841,
+      "probability_score": 0.17166,
       "nvd": {
         "cvss_v3_score": 10.0,
         "cvss_v3_severity": "CRITICAL",
@@ -729,7 +729,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00123,
+      "probability_score": 0.00128,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -815,7 +815,7 @@
         "vendor:synology"
       ],
       "active_threat": false,
-      "probability_score": 0.00123,
+      "probability_score": 0.00128,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",

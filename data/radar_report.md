@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-31T09:22:41+00:00`
+Generated: `2026-12-31T17:57:11+00:00`
 
 ## Executive Summary
 
@@ -38,9 +38,9 @@ Top critical items:
 
 ## Summary
 
-- Total items: **48708**
+- Total items: **48709**
 - Watchlist hits: **48420**
-- CISA KEVs: **960**
+- CISA KEVs: **961**
 - Exploit Intel (PoC): **1242**
 - Exploit Intel + Watchlist (CRITICAL): **954**
 
@@ -112,9 +112,9 @@ Top critical items:
 | [CVE-2024-40711](https://www.cve.org/CVERecord?id=CVE-2024-40711) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-11-07 | 0.979 | 9.8 | ✅ | A deserialization of untrusted data vulnerability with a malicious payload can allow an unauthenticated remote code execution (RCE). |
 | [CVE-2025-25257](https://www.cve.org/CVERecord?id=CVE-2025-25257) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-08-08 | 0.999 | 9.6 | ✅ | An improper neutralization of special elements used in an SQL command ('SQL Injection') vulnerability [CWE-89] vulnerability in Fortinet FortiWeb 7.6.0 through… |
 | [CVE-2026-8037](https://www.cve.org/CVERecord?id=CVE-2026-8037) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-10 | 0.998 | 9.6 | ✅ | OS Command Injection Remote Code Execution Vulnerability in API in Progress ADC Products allows an un-authenticated attacker to execute arbitrary commands on t… |
+| [CVE-2025-24016](https://www.cve.org/CVERecord?id=CVE-2025-24016) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-07-01 | 0.966 | 9.9 | ✅ | Wazuh is a free and open source platform used for threat prevention, detection, and response. Starting in version 4.4.0 and prior to version 4.9.1, an unsafe d… |
 | [CVE-2026-63030](https://www.cve.org/CVERecord?id=CVE-2026-63030) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-24 | 0.975 | 9.8 | ✅ | WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Q… |
 | [CVE-2024-1212](https://www.cve.org/CVERecord?id=CVE-2024-1212) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-12-09 | 0.954 | 10.0 | ✅ | Unauthenticated remote attackers can access the system through the LoadMaster management interface, enabling arbitrary system command execution. |
-| [CVE-2025-24016](https://www.cve.org/CVERecord?id=CVE-2025-24016) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-07-01 | 0.963 | 9.9 | ✅ | Wazuh is a free and open source platform used for threat prevention, detection, and response. Starting in version 4.4.0 and prior to version 4.9.1, an unsafe d… |
 | [CVE-2023-24489](https://www.cve.org/CVERecord?id=CVE-2023-24489) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-09-06 | 0.972 | 9.8 | ✅ | A vulnerability has been discovered in the customer-managed ShareFile storage zones controller which, if exploited, could allow an unauthenticated attacker to … |
 | [CVE-2024-20439](https://www.cve.org/CVERecord?id=CVE-2024-20439) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-04-21 | 0.971 | 9.8 | ✅ | A vulnerability in Cisco Smart Licensing Utility (CSLU) could allow an unauthenticated, remote attacker to log into an affected system by using a static admini… |
 | [CVE-2023-7028](https://www.cve.org/CVERecord?id=CVE-2023-7028) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-05-22 | 0.951 | 10.0 | ✅ | An issue has been discovered in GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6, 16.2 prior to 16.2.9, 16.3 prior to 16.3.7, 16.4 prior to 16.4.5… |
@@ -192,7 +192,7 @@ Top critical items:
 | [CVE-2024-28987](https://www.cve.org/CVERecord?id=CVE-2024-28987) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-11-05 | 0.935 | 9.1 | ✅ | The SolarWinds Web Help Desk (WHD) software is affected by a hardcoded credential vulnerability, allowing remote unauthenticated user to access internal functi… |
 | [CVE-2022-21445](https://www.cve.org/CVERecord?id=CVE-2022-21445) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-10-09 | 0.865 | 9.8 | ✅ | Vulnerability in the Oracle Application Development Framework (ADF) product of Oracle Fusion Middleware (component: ADF Faces).  Supported versions that are af… |
 | [CVE-2026-21589](https://www.cve.org/CVERecord?id=CVE-2026-21589) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-10-18 | 0.910 | 9.3 | ✅ | This is a vulnerability in Bitbucket Data Center, Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center. C… |
-| [CVE-2025-40551](https://www.cve.org/CVERecord?id=CVE-2025-40551) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-02-06 | 0.854 | 9.8 | ✅ | SolarWinds Web Help Desk was found to be susceptible to an untrusted data deserialization vulnerability that could lead to remote code execution, which would a… |
+| [CVE-2025-40551](https://www.cve.org/CVERecord?id=CVE-2025-40551) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-02-06 | 0.857 | 9.8 | ✅ | SolarWinds Web Help Desk was found to be susceptible to an untrusted data deserialization vulnerability that could lead to remote code execution, which would a… |
 | [CVE-2023-2868](https://www.cve.org/CVERecord?id=CVE-2023-2868) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-06-16 | 0.884 | 9.4 | ✅ | A remote command injection vulnerability exists in the Barracuda Email Security Gateway (appliance form factor only) product effecting versions 5.1.3.001-9.2.0… |
 | [CVE-2025-54309](https://www.cve.org/CVERecord?id=CVE-2025-54309) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-08-12 | 0.924 | 9.0 | ✅ | CrushFTP 10 before 10.8.5 and 11 before 11.3.4_23, when the DMZ proxy feature is not used, mishandles AS2 validation and consequently allows remote attackers t… |
 | [CVE-2024-21893](https://www.cve.org/CVERecord?id=CVE-2024-21893) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-02-02 | 1.000 | 8.2 | ✅ | A server-side request forgery vulnerability in the SAML component of Ivanti Connect Secure (9.x, 22.x) and Ivanti Policy Secure (9.x, 22.x) and Ivanti Neurons … |
@@ -230,7 +230,7 @@ Top critical items:
 | [CVE-2024-45195](https://www.cve.org/CVERecord?id=CVE-2024-45195) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-02-25 | 1.000 | 7.5 | ✅ | Direct Request ('Forced Browsing') vulnerability in Apache OFBiz.  This issue affects Apache OFBiz: before 18.12.16.  Users are recommended to upgrade to versi… |
 | [CVE-2023-21839](https://www.cve.org/CVERecord?id=CVE-2023-21839) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-05-22 | 0.999 | 7.5 | ✅ | Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.3.0, 12.2.1… |
 | [CVE-2025-4123](https://www.cve.org/CVERecord?id=CVE-2025-4123) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-30 | 0.988 | 7.6 | ✅ | A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect u… |
-| [CVE-2026-20230](https://www.cve.org/CVERecord?id=CVE-2026-20230) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-06-28 | 0.885 | 8.6 | ✅ | A vulnerability in Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) could… |
+| [CVE-2026-20230](https://www.cve.org/CVERecord?id=CVE-2026-20230) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-06-28 | 0.888 | 8.6 | ✅ | A vulnerability in Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) could… |
 | [CVE-2026-0257](https://www.cve.org/CVERecord?id=CVE-2026-0257) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-06-01 | 0.964 | 7.8 | ✅ | Authentication bypass vulnerabilities in the GlobalProtect portal and gateway of Palo Alto Networks PAN-OS® software allows the attacker to bypass security res… |
 | [CVE-2023-36884](https://www.cve.org/CVERecord?id=CVE-2023-36884) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-08-29 | 0.994 | 7.5 | ✅ | Windows Search Remote Code Execution Vulnerability |
 | [CVE-2024-29059](https://www.cve.org/CVERecord?id=CVE-2024-29059) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-02-25 | 0.986 | 7.5 | ✅ | .NET Framework Information Disclosure Vulnerability |
@@ -303,4 +303,4 @@ Top critical items:
 | Dec 31 | [CVE-2026-161618](https://www.cve.org/CVERecord?id=CVE-2026-161618) | 🆕 New |
 | Dec 31 | [CVE-2026-161628](https://www.cve.org/CVERecord?id=CVE-2026-161628) | 🆕 New |
 | Dec 31 | [CVE-2026-161637](https://www.cve.org/CVERecord?id=CVE-2026-161637) | 🆕 New |
-| ... | | _and 48516 more_ |
+| ... | | _and 48723 more_ |

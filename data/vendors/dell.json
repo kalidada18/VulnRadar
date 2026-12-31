@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "dell",
   "count": 884,
   "items": [
@@ -2772,7 +2772,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.01305,
+      "probability_score": 0.01337,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -2945,7 +2945,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.01078,
+      "probability_score": 0.01104,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -2988,7 +2988,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -3636,7 +3636,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00243,
+      "probability_score": 0.00245,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -15734,7 +15734,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00351,
+      "probability_score": 0.00367,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -17199,7 +17199,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00134,
+      "probability_score": 0.0014,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -17633,7 +17633,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00436,
+      "probability_score": 0.00467,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -18810,7 +18810,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00556,
+      "probability_score": 0.0058,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -18939,7 +18939,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.69572,
+      "probability_score": 0.70648,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -18982,7 +18982,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00449,
+      "probability_score": 0.00481,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -19025,7 +19025,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00461,
+      "probability_score": 0.00494,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -19124,7 +19124,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00473,
+      "probability_score": 0.00494,
       "nvd": {
         "cvss_v3_score": 5.3,
         "cvss_v3_severity": "MEDIUM",
@@ -19167,7 +19167,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.0045,
+      "probability_score": 0.0047,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -19495,7 +19495,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00244,
+      "probability_score": 0.00249,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -20222,7 +20222,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00111,
+      "probability_score": 0.00119,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -30699,7 +30699,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00651,
+      "probability_score": 0.00635,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -30914,7 +30914,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00651,
+      "probability_score": 0.00635,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -31049,7 +31049,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.02134,
+      "probability_score": 0.02151,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -31092,7 +31092,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.01609,
+      "probability_score": 0.01622,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",

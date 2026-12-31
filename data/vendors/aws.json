@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "aws",
   "count": 156,
   "items": [
@@ -5705,7 +5705,7 @@
         "vendor:aws"
       ],
       "active_threat": false,
-      "probability_score": 0.01035,
+      "probability_score": 0.0102,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5748,7 +5748,7 @@
         "vendor:aws"
       ],
       "active_threat": false,
-      "probability_score": 0.00845,
+      "probability_score": 0.00833,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5791,7 +5791,7 @@
         "vendor:aws"
       ],
       "active_threat": false,
-      "probability_score": 0.0134,
+      "probability_score": 0.01321,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -6812,7 +6812,7 @@
         "vendor:aws"
       ],
       "active_threat": false,
-      "probability_score": 0.00617,
+      "probability_score": 0.00631,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -6861,7 +6861,7 @@
         "vendor:aws"
       ],
       "active_threat": false,
-      "probability_score": 0.00516,
+      "probability_score": 0.00528,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "tenda",
   "count": 741,
   "items": [
@@ -10744,7 +10744,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.00964,
+      "probability_score": 0.01053,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -12466,7 +12466,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.00824,
+      "probability_score": 0.00843,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -17229,7 +17229,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.01114,
+      "probability_score": 0.01136,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -17992,7 +17992,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.0106,
+      "probability_score": 0.01079,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -18034,7 +18034,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.01098,
+      "probability_score": 0.01117,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -24491,7 +24491,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01117,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -24533,7 +24533,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00646,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -30787,7 +30787,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.0062,
+      "probability_score": 0.00634,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -30829,7 +30829,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.00685,
+      "probability_score": 0.00701,
       "nvd": {
         "cvss_v3_score": 8.0,
         "cvss_v3_severity": "HIGH",
@@ -30871,7 +30871,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.00765,
+      "probability_score": 0.00754,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -30913,7 +30913,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.00738,
+      "probability_score": 0.00728,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -30955,7 +30955,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.00738,
+      "probability_score": 0.00728,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",

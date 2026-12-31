@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "opentext",
   "count": 71,
   "items": [
@@ -332,7 +332,7 @@
         "vendor:opentext"
       ],
       "active_threat": false,
-      "probability_score": 0.00758,
+      "probability_score": 0.00752,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -634,7 +634,7 @@
         "vendor:opentext"
       ],
       "active_threat": false,
-      "probability_score": 0.00512,
+      "probability_score": 0.00508,
       "nvd": {
         "cvss_v3_score": 6.1,
         "cvss_v3_severity": "MEDIUM",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "abb",
   "count": 107,
   "items": [
@@ -5608,7 +5608,7 @@
         "vendor:abb"
       ],
       "active_threat": false,
-      "probability_score": 0.00347,
+      "probability_score": 0.00353,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -5649,7 +5649,7 @@
         "vendor:abb"
       ],
       "active_threat": false,
-      "probability_score": 0.00292,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5691,7 +5691,7 @@
         "vendor:abb"
       ],
       "active_threat": false,
-      "probability_score": 0.00181,
+      "probability_score": 0.00188,
       "nvd": {
         "cvss_v3_score": 5.4,
         "cvss_v3_severity": "MEDIUM",
@@ -5733,7 +5733,7 @@
         "vendor:abb"
       ],
       "active_threat": false,
-      "probability_score": 0.0018,
+      "probability_score": 0.00189,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",

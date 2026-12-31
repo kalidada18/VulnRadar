@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:22:37+00:00",
+  "generated_at": "2026-12-31T17:57:05+00:00",
   "vendor": "atlassian",
   "count": 80,
   "items": [
@@ -2080,7 +2080,7 @@
         "vendor:atlassian"
       ],
       "active_threat": false,
-      "probability_score": 0.00701,
+      "probability_score": 0.00721,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
