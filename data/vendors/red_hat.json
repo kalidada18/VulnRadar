@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T20:50:34+00:00",
+  "generated_at": "2026-12-31T01:44:38+00:00",
   "vendor": "red_hat",
-  "count": 1103,
+  "count": 1107,
   "items": [
     {
       "cve_id": "CVE-2022-1415",
@@ -174541,6 +174541,159 @@
         "cpe_count": 0,
         "reference_count": 31
       }
+    },
+    {
+      "cve_id": "CVE-2026-162346",
+      "description": "A flaw was found in rsyslog\u2019s rate-limiting path. If a message failed to parse before the rate-limit decision, rsyslog could drop the message without freeing its memory. Repeated unparsable input can grow rsyslogd memory until the process is killed or the host is memory-stressed. Network exposure typically requires a reachable input (imudp/imtcp/imptcp/imrelp) with rate limiting together with RepeatedMsgReduction (or a severity-threshold rate limit). Upstream also notes a default local imuxsock exposure starting in 8.2612.0.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat enterprise linux 10",
+        "product:red hat enterprise linux 6",
+        "product:red hat enterprise linux 7",
+        "product:red hat enterprise linux 8",
+        "product:red hat enterprise linux 9",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-162381",
+      "description": "A flaw was found in libqb's interprocess communication (IPC) implementation. When a client connects, a per-connection directory is created in a world-readable temporary filesystem and its ownership is given to the client before the service creates its communication files inside it. A local attacker permitted to connect to an affected service can exploit this to replace those files with symbolic links, causing the service to transfer ownership of arbitrary files to the attacker. When the affected service runs with elevated privileges, this can lead to a local privilege escalation.",
+      "cvss_score": 8.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat enterprise linux 10",
+        "product:red hat enterprise linux 8",
+        "product:red hat enterprise linux 9",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00281
+    },
+    {
+      "cve_id": "CVE-2026-162394",
+      "description": "A flaw was found in the keylime registrar. A re-registration request for an existing agent that omits the TPM identity fields is accepted, allowing the stored contact address and TLS certificate of that agent to be replaced before the TPM-based challenge-response is completed, while the original TPM keys and the active state of the entry remain unchanged. An unauthenticated network attacker who can reach the registrar's agent registration port and knows an agent's UUID can use this to redirect subsequent enrollment operations for that agent to an attacker-controlled endpoint.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat enterprise linux 10",
+        "product:red hat enterprise linux 9",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00335
+    },
+    {
+      "cve_id": "CVE-2026-162399",
+      "description": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the cluster node. An attacker needs client access to the managed server with permission to run a small set of database commands; on servers without authentication configured, any client that can reach the server port can exploit this flaw to gain root privileges on the cluster node.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat enterprise linux 10",
+        "product:red hat enterprise linux 9",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01626
     },
     {
       "cve_id": "CVE-2026-16102",

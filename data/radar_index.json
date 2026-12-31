@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T20:50:34+00:00",
-  "total_count": 48425,
+  "generated_at": "2026-12-31T01:44:38+00:00",
+  "total_count": 48501,
   "vendor_count": 76,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 3782
+      "count": 3786
     },
     "abb": {
       "file": "vendors/abb.json",
@@ -153,7 +153,7 @@
     },
     "linux": {
       "file": "vendors/linux.json",
-      "count": 8140
+      "count": 8193
     },
     "manageengine": {
       "file": "vendors/manageengine.json",
@@ -201,7 +201,7 @@
     },
     "progress": {
       "file": "vendors/progress.json",
-      "count": 58
+      "count": 59
     },
     "progress_software": {
       "file": "vendors/progress_software.json",
@@ -221,7 +221,7 @@
     },
     "red_hat": {
       "file": "vendors/red_hat.json",
-      "count": 1103
+      "count": 1107
     },
     "rockwell_automation": {
       "file": "vendors/rockwell_automation.json",
@@ -237,7 +237,7 @@
     },
     "siemens": {
       "file": "vendors/siemens.json",
-      "count": 843
+      "count": 845
     },
     "solarwinds": {
       "file": "vendors/solarwinds.json",
@@ -261,11 +261,11 @@
     },
     "tenda": {
       "file": "vendors/tenda.json",
-      "count": 739
+      "count": 741
     },
     "totolink": {
       "file": "vendors/totolink.json",
-      "count": 435
+      "count": 438
     },
     "tp_link": {
       "file": "vendors/tp_link.json",
@@ -281,7 +281,7 @@
     },
     "ubiquiti_inc": {
       "file": "vendors/ubiquiti_inc.json",
-      "count": 120
+      "count": 127
     },
     "veeam": {
       "file": "vendors/veeam.json",

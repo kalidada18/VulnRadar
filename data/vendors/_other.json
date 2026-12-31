@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T20:50:34+00:00",
+  "generated_at": "2026-12-31T01:44:38+00:00",
   "vendor": "_other",
-  "count": 3782,
+  "count": 3786,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -33113,9 +33113,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": true,
-      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:trellix hx console",
         "vendor:trellix"
@@ -33165,9 +33165,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": true,
-      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:trellix hx console",
         "vendor:trellix"
@@ -33258,9 +33258,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": true,
-      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:trellix hx console",
         "vendor:trellix"
@@ -38985,7 +38985,7 @@
     },
     {
       "cve_id": "CVE-2026-160795",
-      "description": "SOPE through 5.12.14, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.",
+      "description": "SOPE before 5.12.15, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.",
       "cvss_score": 8.7,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
@@ -38998,7 +38998,7 @@
               "version": "0",
               "status": "affected",
               "versionType": "semver",
-              "lessThanOrEqual": "5.12.14"
+              "lessThan": "5.12.15"
             }
           ]
         },
@@ -39010,7 +39010,7 @@
               "version": "0",
               "status": "affected",
               "versionType": "semver",
-              "lessThanOrEqual": "5.12.14"
+              "lessThan": "5.12.15"
             }
           ]
         },
@@ -80304,6 +80304,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-156608",
+      "description": "Improper verification of a communication endpoint in the web experience auto-discovery feature in the Amazon Q Business browser extension for Chrome and Firefox before 1.0.2003.0 might allow a remote unauthenticated actor to obtain the credentials issued for a user's Amazon Q Business session and access the data that user is entitled to via a crafted web page that the extension presents as a trusted web experience.\n\n\n\nTo remediate this issue, users should upgrade to version 1.0.2003.0 or later. Users who signed in through a suggested web experience on an affected version should also reset the web experience URL stored in the extension, because upgrading does not clear a previously stored URL.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "amazon",
+          "product": "amazon q business browser extension for chrome and firefox",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.0.2003.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:amazon q business browser extension for chrome and firefox",
+        "vendor:amazon"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-158040",
       "description": "Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files.\n\n\n\nTo remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.",
       "cvss_score": 9.8,
@@ -84164,9 +84196,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": true,
-      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:ng, mf",
         "vendor:papercut"
@@ -84273,9 +84305,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": true,
-      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:ng, mf",
         "vendor:papercut"
@@ -84333,9 +84365,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": true,
-      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:ng, mf",
         "vendor:papercut"
@@ -84835,9 +84867,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": true,
-      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:papercut ng/mf",
         "vendor:papercut"
@@ -165756,6 +165788,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-162434",
+      "description": "Budibase before 4.4.0 contains a missing authorization vulnerability in the public API table write endpoints that allows BASIC app users to modify tables by using an API key. Attackers holding a key minted while a builder elsewhere can create, rewrite, or delete tables and rows, including issuing DROP TABLE against external SQL datasources.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "budibase",
+          "product": "server",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "4.4.0",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:server",
+        "vendor:budibase"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-72849",
       "description": "Budibase before 3.40.0 contains a cross-site request forgery vulnerability in the chat-link handoff endpoint that allows attackers to bind an external chat identity to a victim's account. Attackers can craft a phishing page that auto-submits a POST request with a leaked confirmation token to bind their chat identity to a victim user's account, enabling impersonation within agent operations and inheritance of victim permissions.",
       "cvss_score": 8.7,
@@ -184400,6 +184464,70 @@
       ],
       "active_threat": false,
       "probability_score": 0.00416
+    },
+    {
+      "cve_id": "CVE-2026-162547",
+      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an unrestricted file exposure vulnerability that allows unauthenticated remote attackers to access imported CRM data by directly requesting import source files and error reports stored on the publicly linked storage disk. Attackers can enumerate predictable timestamp-based filenames under storage/imports to download sensitive customer data including names, emails and phone numbers without authentication.",
+      "cvss_score": 8.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.1.0",
+              "versionType": "semver",
+              "lessThan": "2.2.8"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-162548",
+      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains a vulnerability where import source files and error reports are stored under the public web root and given predictable filenames based on a Unix timestamp, allowing unauthenticated attackers to bypass the authenticated ImportController download route. Attackers can enumerate timestamps to directly request files such as imports/{timestamp}-error-report.csv, exposing sensitive CRM data including customer names, emails, and phone numbers.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.1.0",
+              "versionType": "semver",
+              "lessThan": "2.2.8"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-41452",

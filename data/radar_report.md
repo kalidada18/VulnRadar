@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-30T20:50:39+00:00`
+Generated: `2026-12-31T01:44:44+00:00`
 
 ## Executive Summary
 
@@ -38,11 +38,11 @@ Top critical items:
 
 ## Summary
 
-- Total items: **48425**
-- Watchlist hits: **48137**
+- Total items: **48501**
+- Watchlist hits: **48213**
 - CISA KEVs: **960**
-- Exploit Intel (PoC): **1234**
-- Exploit Intel + Watchlist (CRITICAL): **946**
+- Exploit Intel (PoC): **1242**
+- Exploit Intel + Watchlist (CRITICAL): **954**
 
 ## Top Findings (max 200)
 
@@ -271,9 +271,10 @@ Top critical items:
 | Dec 30 | [CVE-2026-126504](https://www.cve.org/CVERecord?id=CVE-2026-126504) | 🆕 New |
 | Dec 30 | [CVE-2026-126505](https://www.cve.org/CVERecord?id=CVE-2026-126505) | 🆕 New |
 | Dec 30 | [CVE-2026-126506](https://www.cve.org/CVERecord?id=CVE-2026-126506) | 🆕 New |
-| Dec 29 | [CVE-2026-160616](https://www.cve.org/CVERecord?id=CVE-2026-160616) | 🆕 New |
+| Dec 30 | [CVE-2026-160618](https://www.cve.org/CVERecord?id=CVE-2026-160618) | 🔴 In CISA KEV |
+| Dec 29 | [CVE-2026-160616](https://www.cve.org/CVERecord?id=CVE-2026-160616) | 🔴 In CISA KEV |
 | Dec 29 | [CVE-2026-160617](https://www.cve.org/CVERecord?id=CVE-2026-160617) | 🆕 New |
-| Dec 29 | [CVE-2026-160619](https://www.cve.org/CVERecord?id=CVE-2026-160619) | 🆕 New |
+| Dec 29 | [CVE-2026-160619](https://www.cve.org/CVERecord?id=CVE-2026-160619) | 🔴 In CISA KEV |
 | Dec 29 | [CVE-2026-160620](https://www.cve.org/CVERecord?id=CVE-2026-160620) | 🆕 New |
 | Dec 29 | [CVE-2026-160621](https://www.cve.org/CVERecord?id=CVE-2026-160621) | 🆕 New |
 | Dec 29 | [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | 🔴 In CISA KEV |
@@ -302,5 +303,4 @@ Top critical items:
 | Dec 29 | [CVE-2023-1523](https://www.cve.org/CVERecord?id=CVE-2023-1523) | 🆕 New |
 | Dec 29 | [CVE-2023-32550](https://www.cve.org/CVERecord?id=CVE-2023-32550) | 🆕 New |
 | Dec 29 | [CVE-2023-3297](https://www.cve.org/CVERecord?id=CVE-2023-3297) | 🆕 New |
-| Dec 29 | [CVE-2024-5138](https://www.cve.org/CVERecord?id=CVE-2024-5138) | 🆕 New |
-| ... | | _and 48439 more_ |
+| ... | | _and 48440 more_ |
