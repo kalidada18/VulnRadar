@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:57:05+00:00",
+  "generated_at": "2026-12-31T23:32:36+00:00",
   "vendor": "_other",
   "count": 3937,
   "items": [
@@ -202602,7 +202602,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
