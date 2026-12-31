@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T01:44:38+00:00",
+  "generated_at": "2026-12-31T09:22:37+00:00",
   "vendor": "red_hat",
-  "count": 1107,
+  "count": 1108,
   "items": [
     {
       "cve_id": "CVE-2022-1415",
@@ -174543,6 +174543,47 @@
       }
     },
     {
+      "cve_id": "CVE-2026-161472",
+      "description": "A flaw was found in the UserPolicyProvider component of Keycloak. The issue occurs because the system uses a substring matching method instead of an exact match when evaluating user policies. This allows a client manager to gain the authorization rights of a target user by using a portion of that user name or ID. As a result, an attacker could access sensitive information or perform actions intended only for the target user.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat build of keycloak",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00435,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-285"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-162346",
       "description": "A flaw was found in rsyslog\u2019s rate-limiting path. If a message failed to parse before the rate-limit decision, rsyslog could drop the message without freeing its memory. Repeated unparsable input can grow rsyslogd memory until the process is killed or the host is memory-stressed. Network exposure typically requires a reachable input (imudp/imtcp/imptcp/imrelp) with rate limiting together with RepeatedMsgReduction (or a severity-threshold rate limit). Upstream also notes a default local imuxsock exposure starting in 8.2612.0.",
       "cvss_score": 7.5,
@@ -174594,7 +174635,18 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-401"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-162381",
@@ -174631,7 +174683,18 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00281
+      "probability_score": 0.00281,
+      "nvd": {
+        "cvss_v3_score": 8.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-59"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-162394",
@@ -174662,7 +174725,18 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00335
+      "probability_score": 0.00335,
+      "nvd": {
+        "cvss_v3_score": 8.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-306"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-162399",
@@ -174693,7 +174767,18 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.01626
+      "probability_score": 0.01626,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-16102",

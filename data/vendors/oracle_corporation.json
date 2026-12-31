@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:44:38+00:00",
+  "generated_at": "2026-12-31T09:22:37+00:00",
   "vendor": "oracle_corporation",
   "count": 3392,
   "items": [
@@ -147517,7 +147517,7 @@
         "cwe_ids": [
           "CWE-284"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 1
       }
     },

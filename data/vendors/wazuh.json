@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:44:38+00:00",
+  "generated_at": "2026-12-31T09:22:37+00:00",
   "vendor": "wazuh",
   "count": 61,
   "items": [
@@ -398,7 +398,7 @@
           "CWE-502"
         ],
         "cpe_count": 1,
-        "reference_count": 2
+        "reference_count": 5
       }
     },
     {

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T01:44:38+00:00",
-  "total_count": 48501,
+  "generated_at": "2026-12-31T09:22:37+00:00",
+  "total_count": 48708,
   "vendor_count": 76,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 3786
+      "count": 3936
     },
     "abb": {
       "file": "vendors/abb.json",
@@ -17,11 +17,11 @@
     },
     "apache_software_foundation": {
       "file": "vendors/apache_software_foundation.json",
-      "count": 1827
+      "count": 1882
     },
     "apple": {
       "file": "vendors/apple.json",
-      "count": 1575
+      "count": 1576
     },
     "arista_networks": {
       "file": "vendors/arista_networks.json",
@@ -221,7 +221,7 @@
     },
     "red_hat": {
       "file": "vendors/red_hat.json",
-      "count": 1107
+      "count": 1108
     },
     "rockwell_automation": {
       "file": "vendors/rockwell_automation.json",
