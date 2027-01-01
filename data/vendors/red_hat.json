@@ -1,769 +1,8 @@
 {
-  "generated_at": "2026-12-31T23:32:36+00:00",
+  "generated_at": "2027-01-01T06:42:21+00:00",
   "vendor": "red_hat",
-  "count": 1108,
+  "count": 1102,
   "items": [
-    {
-      "cve_id": "CVE-2022-1415",
-      "description": "A flaw was found where some utility classes in Drools core did not use proper safeguards when deserializing data. This flaw allows an authenticated attacker to construct malicious serialized objects (usually called gadgets) and achieve code execution on the server.",
-      "cvss_score": 8.1,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "rhpam 7.13.1 async",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of apache camel for spring boot",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of quarkus",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat decision manager 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat integration camel k",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat integration camel quarkus",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss data grid 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss data virtualization 6",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform 6",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform expansion pack",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss fuse 6",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss fuse 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss fuse service works 6",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat process automation 7",
-          "versions": null
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat build of apache camel for spring boot",
-        "product:red hat build of quarkus",
-        "product:red hat decision manager 7",
-        "product:red hat integration camel k",
-        "product:red hat integration camel quarkus",
-        "product:red hat jboss data grid 7",
-        "product:red hat jboss data virtualization 6",
-        "product:red hat jboss enterprise application platform 6",
-        "product:red hat jboss enterprise application platform 7",
-        "product:red hat jboss enterprise application platform expansion pack",
-        "product:red hat jboss fuse 6",
-        "product:red hat jboss fuse 7",
-        "product:red hat jboss fuse service works 6",
-        "product:red hat process automation 7",
-        "product:rhpam 7.13.1 async",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.01044,
-      "nvd": {
-        "cvss_v3_score": 8.8,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-502"
-        ],
-        "cpe_count": 4,
-        "reference_count": 6
-      }
-    },
-    {
-      "cve_id": "CVE-2022-2232",
-      "description": "A flaw was found in the Keycloak package. This flaw allows an attacker to utilize an LDAP injection to bypass the username lookup or potentially perform other malicious actions.",
-      "cvss_score": 7.5,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7",
-          "versions": null
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat single sign-on 7",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00803,
-      "nvd": {
-        "cvss_v3_score": 7.5,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-20"
-        ],
-        "cpe_count": 0,
-        "reference_count": 5
-      }
-    },
-    {
-      "cve_id": "CVE-2022-3596",
-      "description": "An information leak was found in OpenStack's undercloud. This flaw allows unauthenticated, remote attackers to inspect sensitive data after discovering the IP address of the undercloud, possibly leading to compromising private information, including administrator access credentials.",
-      "cvss_score": 7.5,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "red hat openstack platform 13.0 - els",
-          "versions": [
-            {
-              "version": "0:8.4.9-13.el7ost",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat openstack platform 13.0 (queens) for rhel 7.6 eus",
-          "versions": [
-            {
-              "version": "0:8.4.9-13.el7ost",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat openstack platform 13.0 (queens) for rhel 7.6 eus",
-        "product:red hat openstack platform 13.0 - els",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.01107,
-      "nvd": {
-        "cvss_v3_score": 7.5,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-402"
-        ],
-        "cpe_count": 2,
-        "reference_count": 6
-      }
-    },
-    {
-      "cve_id": "CVE-2022-3874",
-      "description": "A command injection flaw was found in foreman. This flaw allows an authenticated user with admin privileges on the foreman instance to transpile commands through CoreOS and Fedora CoreOS configurations in templates, possibly resulting in arbitrary command execution on the underlying operating system.",
-      "cvss_score": 8.0,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "n/a",
-          "product": "foreman",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat satellite 6",
-          "versions": null
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat satellite 6",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.02172,
-      "nvd": {
-        "cvss_v3_score": 9.1,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-78"
-        ],
-        "cpe_count": 2,
-        "reference_count": 4
-      }
-    },
-    {
-      "cve_id": "CVE-2022-4039",
-      "description": "A flaw was found in Red Hat Single Sign-On for OpenShift container images, which are configured with an unsecured management interface enabled. This flaw allows an attacker to use this interface to deploy malicious code and access and modify potentially sensitive information in the app server configuration.",
-      "cvss_score": 8.0,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "rhel-8 based middleware containers",
-          "versions": [
-            {
-              "version": "7.6-20",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7",
-          "versions": null
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat single sign-on 7",
-        "product:rhel-8 based middleware containers",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00789,
-      "nvd": {
-        "cvss_v3_score": 9.8,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-276"
-        ],
-        "cpe_count": 10,
-        "reference_count": 6
-      }
-    },
-    {
-      "cve_id": "CVE-2022-4137",
-      "description": "A reflected cross-site scripting (XSS) vulnerability was found in the 'oob' OAuth endpoint due to incorrect null-byte handling. This issue allows a malicious link to insert an arbitrary URI into a Keycloak error page. This flaw requires a user or administrator to interact with a link in order to be vulnerable. This may compromise user details, allowing it to be changed or collected by an attacker.",
-      "cvss_score": 8.1,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7.6 for rhel 7",
-          "versions": [
-            {
-              "version": "0:18.0.6-1.redhat_00001.1.el7sso",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7.6 for rhel 8",
-          "versions": [
-            {
-              "version": "0:18.0.6-1.redhat_00001.1.el8sso",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7.6 for rhel 9",
-          "versions": [
-            {
-              "version": "0:18.0.6-1.redhat_00001.1.el9sso",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat single sign-on 7",
-        "product:red hat single sign-on 7.6 for rhel 7",
-        "product:red hat single sign-on 7.6 for rhel 8",
-        "product:red hat single sign-on 7.6 for rhel 9",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.01193,
-      "nvd": {
-        "cvss_v3_score": 6.1,
-        "cvss_v3_severity": "MEDIUM",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-81",
-          "CWE-79"
-        ],
-        "cpe_count": 5,
-        "reference_count": 12
-      }
-    },
-    {
-      "cve_id": "CVE-2022-4244",
-      "description": "A flaw was found in codeplex-codehaus. A directory traversal attack (also known as path traversal) aims to access files and directories stored outside the intended folder. By manipulating files with \"dot-dot-slash (../)\" sequences and their variations or by using absolute file paths, it may be possible to access arbitrary files and directories stored on the file system, including application source code, configuration, and other critical system files.",
-      "cvss_score": 7.5,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "rhint camel-k-1.10.1",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "rhpam 7.13.1 async",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "a-mq clients 2",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat a-mq online",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of apache camel for spring boot",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of quarkus",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat data grid 8",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat decision manager 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat enterprise linux 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat enterprise linux 8",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat enterprise linux 8",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat enterprise linux 9",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat enterprise linux 9",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat integration camel quarkus",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat integration change data capture",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat integration service registry",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss a-mq 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss data grid 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform 6",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform expansion pack",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss fuse 6",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss fuse 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss fuse service works 6",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss web server 3",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss web server 5",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat openshift application runtimes",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat process automation 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat software collections",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat support for spring boot",
-          "versions": null
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:a-mq clients 2",
-        "product:red hat a-mq online",
-        "product:red hat build of apache camel for spring boot",
-        "product:red hat build of quarkus",
-        "product:red hat data grid 8",
-        "product:red hat decision manager 7",
-        "product:red hat enterprise linux 7",
-        "product:red hat enterprise linux 8",
-        "product:red hat enterprise linux 9",
-        "product:red hat integration camel quarkus",
-        "product:red hat integration change data capture",
-        "product:red hat integration service registry",
-        "product:red hat jboss a-mq 7",
-        "product:red hat jboss data grid 7",
-        "product:red hat jboss enterprise application platform 6",
-        "product:red hat jboss enterprise application platform 7",
-        "product:red hat jboss enterprise application platform expansion pack",
-        "product:red hat jboss fuse 6",
-        "product:red hat jboss fuse 7",
-        "product:red hat jboss fuse service works 6",
-        "product:red hat jboss web server 3",
-        "product:red hat jboss web server 5",
-        "product:red hat openshift application runtimes",
-        "product:red hat process automation 7",
-        "product:red hat single sign-on 7",
-        "product:red hat software collections",
-        "product:red hat support for spring boot",
-        "product:rhint camel-k-1.10.1",
-        "product:rhpam 7.13.1 async",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.01358,
-      "nvd": {
-        "cvss_v3_score": 7.5,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-22"
-        ],
-        "cpe_count": 2,
-        "reference_count": 8
-      }
-    },
-    {
-      "cve_id": "CVE-2022-4318",
-      "description": "A vulnerability was found in cri-o. This issue allows the addition of arbitrary lines into /etc/passwd by use of a specially crafted environment variable.",
-      "cvss_score": 7.8,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "red hat openshift container platform 4.11",
-          "versions": [
-            {
-              "version": "0:1.24.4-10.rhaos4.11.git1ed5ac5.el8",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat openshift container platform 4.12",
-          "versions": [
-            {
-              "version": "0:1.25.2-9.rhaos4.12.git0a083f9.el9",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat enterprise linux 9",
-          "versions": null
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat enterprise linux 9",
-        "product:red hat openshift container platform 4.11",
-        "product:red hat openshift container platform 4.12",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.0029,
-      "nvd": {
-        "cvss_v3_score": 7.8,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-538",
-          "CWE-913"
-        ],
-        "cpe_count": 19,
-        "reference_count": 8
-      }
-    },
-    {
-      "cve_id": "CVE-2022-4975",
-      "description": "A flaw was found in the Red Hat Advanced Cluster Security (RHACS) portal. When rendering a table view in the portal, for example, on any of the /main/configmanagement/* endpoints, the front-end generates a DOM table-element (id=\"pdf-table\"). This information is then populated with unsanitized data using innerHTML. An attacker with some control over the data rendered can trigger a cross-site scripting (XSS) vulnerability.",
-      "cvss_score": 8.9,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:L",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "red hat advanced cluster security 3",
-          "versions": null
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat advanced cluster security 3",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00339,
-      "nvd": {
-        "cvss_v3_score": 8.9,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-79"
-        ],
-        "cpe_count": 0,
-        "reference_count": 2
-      }
-    },
     {
       "cve_id": "CVE-2023-0118",
       "description": "An arbitrary code execution flaw was found in Foreman. This flaw allows an admin user to bypass safe mode in templates and execute arbitrary code on the underlying operating system.",
@@ -149257,6 +148496,194 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146619",
+      "description": "A flaw was found in Red Hat Ansible Automation Platform's Automation Hub. When a collection is imported, the documentation-generation step loads plugin files as Python modules, causing their module-level code to execute inside the Hub import worker before any content review or approval. A low-privileged authenticated user able to submit a collection can therefore execute arbitrary code on the Hub worker.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.4 for rhel 8",
+          "versions": [
+            {
+              "version": "0:2.4-17.1.el8ap",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.4 for rhel 9",
+          "versions": [
+            {
+              "version": "0:2.4-17.1.el9ap",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.5 for rhel 8",
+          "versions": [
+            {
+              "version": "0:2.5-24.1.el8ap",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.5 for rhel 9",
+          "versions": [
+            {
+              "version": "0:2.5-24.1.el9ap",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.6 for rhel 9",
+          "versions": [
+            {
+              "version": "0:2.6-10.1.el9ap",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.7 for rhel 9",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.4",
+          "versions": [
+            {
+              "version": "1798553252",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.5",
+          "versions": [
+            {
+              "version": "1798555438",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.6",
+          "versions": [
+            {
+              "version": "1798553216",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2.7",
+          "versions": [
+            {
+              "version": "1798553307",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ansible automation platform 2",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat ansible automation platform 2",
+        "product:red hat ansible automation platform 2.4",
+        "product:red hat ansible automation platform 2.4 for rhel 8",
+        "product:red hat ansible automation platform 2.4 for rhel 9",
+        "product:red hat ansible automation platform 2.5",
+        "product:red hat ansible automation platform 2.5 for rhel 8",
+        "product:red hat ansible automation platform 2.5 for rhel 9",
+        "product:red hat ansible automation platform 2.6",
+        "product:red hat ansible automation platform 2.6 for rhel 9",
+        "product:red hat ansible automation platform 2.7",
+        "product:red hat ansible automation platform 2.7 for rhel 9",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-146709",
       "description": "A flaw was found in librelp. An attacker on the network can bypass peer authentication to inject forged log entries or intercept sensitive log data. This issue occurs when Transport Layer Security (TLS) is configured with a list of permitted peers but no authentication mode is explicitly set, causing the system to accept unverified anonymous connections. An attacker can exploit this weakness to impersonate trusted log senders or receivers operating over the Reliable Event Logging Protocol (RELP).",
       "cvss_score": 7.5,
@@ -155406,6 +154833,83 @@
         ],
         "cpe_count": 0,
         "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154266",
+      "description": "A flaw was found in the rsyslog imdtls input module. When a DTLS peer closed its session, imdtls could keep the session allocated until timeout. Further datagrams for that session could busy-loop the input thread (full CPU) until timeout, and closed sessions continued to count toward the per-input session limit, blocking new clients. An unauthenticated remote attacker who can reach an imdtls listener (including with tls.AuthMode=anon) can cause denial of service.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "rsyslog",
+          "product": "rsyslog",
+          "versions": [
+            {
+              "version": "8.2402.0",
+              "lessThan": "8.2612.30",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat enterprise linux 10",
+        "product:red hat enterprise linux 6",
+        "product:red hat enterprise linux 7",
+        "product:red hat enterprise linux 8",
+        "product:red hat enterprise linux 9",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00674,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -174752,7 +174256,37 @@
         },
         {
           "vendor": "red hat",
+          "product": "red hat enterprise linux 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
           "product": "red hat enterprise linux 9",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift container platform 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift container platform 5",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift container platform 5",
           "versions": null
         }
       ],
@@ -174763,7 +174297,12 @@
       "priority_label": "",
       "matched_terms": [
         "product:red hat enterprise linux 10",
+        "product:red hat enterprise linux 6",
+        "product:red hat enterprise linux 7",
+        "product:red hat enterprise linux 8",
         "product:red hat enterprise linux 9",
+        "product:red hat openshift container platform 4",
+        "product:red hat openshift container platform 5",
         "vendor:red hat"
       ],
       "active_threat": false,
@@ -174779,6 +174318,67 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-163044",
+      "description": "A flaw was found in glib-networking. The macOS OpenSSL TLS backend does not retain User or Admin domain kSecTrustSettingsResultDeny decisions when building the OpenSSL trust store, so a System keychain root CA that was explicitly distrusted can still be imported as a TLS trust anchor. An attacker who can present a certificate chain anchored by such a CA may cause applications using this backend to accept a connection that should have been rejected.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "version": "2.78.0",
+              "lessThan": "*",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat enterprise linux 10",
+        "product:red hat enterprise linux 6",
+        "product:red hat enterprise linux 7",
+        "product:red hat enterprise linux 8",
+        "product:red hat enterprise linux 9",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-16102",

@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-31T23:32:36+00:00",
-  "total_count": 48709,
-  "vendor_count": 76,
+  "generated_at": "2027-01-01T06:42:21+00:00",
+  "total_count": 44685,
+  "vendor_count": 74,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 3937
+      "count": 3684
     },
     "abb": {
       "file": "vendors/abb.json",
-      "count": 107
+      "count": 97
     },
     "acronis": {
       "file": "vendors/acronis.json",
-      "count": 80
+      "count": 61
     },
     "apache_software_foundation": {
       "file": "vendors/apache_software_foundation.json",
-      "count": 1882
+      "count": 1728
     },
     "apple": {
       "file": "vendors/apple.json",
-      "count": 1576
+      "count": 1319
     },
     "arista_networks": {
       "file": "vendors/arista_networks.json",
@@ -29,15 +29,15 @@
     },
     "asus": {
       "file": "vendors/asus.json",
-      "count": 115
+      "count": 98
     },
     "atlassian": {
       "file": "vendors/atlassian.json",
-      "count": 80
+      "count": 69
     },
     "aws": {
       "file": "vendors/aws.json",
-      "count": 156
+      "count": 153
     },
     "canonical": {
       "file": "vendors/canonical.json",
@@ -45,11 +45,11 @@
     },
     "cisco": {
       "file": "vendors/cisco.json",
-      "count": 603
+      "count": 490
     },
     "citrix": {
       "file": "vendors/citrix.json",
-      "count": 55
+      "count": 51
     },
     "curl": {
       "file": "vendors/curl.json",
@@ -57,31 +57,31 @@
     },
     "d_link": {
       "file": "vendors/d_link.json",
-      "count": 602
+      "count": 582
     },
     "dell": {
       "file": "vendors/dell.json",
-      "count": 884
+      "count": 760
     },
     "devolutions": {
       "file": "vendors/devolutions.json",
-      "count": 78
+      "count": 74
     },
     "drupal": {
       "file": "vendors/drupal.json",
-      "count": 146
+      "count": 142
     },
     "elastic": {
       "file": "vendors/elastic.json",
-      "count": 76
+      "count": 71
     },
     "f5": {
       "file": "vendors/f5.json",
-      "count": 240
+      "count": 196
     },
     "fortinet": {
       "file": "vendors/fortinet.json",
-      "count": 349
+      "count": 289
     },
     "gitea": {
       "file": "vendors/gitea.json",
@@ -89,23 +89,19 @@
     },
     "github": {
       "file": "vendors/github.json",
-      "count": 77
+      "count": 67
     },
     "gitlab": {
       "file": "vendors/gitlab.json",
-      "count": 211
+      "count": 184
     },
     "google": {
       "file": "vendors/google.json",
-      "count": 4773
+      "count": 4496
     },
     "google_cloud": {
       "file": "vendors/google_cloud.json",
       "count": 68
-    },
-    "grafana": {
-      "file": "vendors/grafana.json",
-      "count": 51
     },
     "hashicorp": {
       "file": "vendors/hashicorp.json",
@@ -113,19 +109,19 @@
     },
     "hewlett_packard_enterprise_hpe": {
       "file": "vendors/hewlett_packard_enterprise_hpe.json",
-      "count": 540
+      "count": 508
     },
     "ibm": {
       "file": "vendors/ibm.json",
-      "count": 1514
+      "count": 1464
     },
     "isc": {
       "file": "vendors/isc.json",
-      "count": 64
+      "count": 53
     },
     "ivanti": {
       "file": "vendors/ivanti.json",
-      "count": 327
+      "count": 312
     },
     "jahlives": {
       "file": "vendors/jahlives.json",
@@ -133,27 +129,27 @@
     },
     "jenkins_project": {
       "file": "vendors/jenkins_project.json",
-      "count": 272
+      "count": 174
     },
     "jetbrains": {
       "file": "vendors/jetbrains.json",
-      "count": 260
+      "count": 254
     },
     "joomla_project": {
       "file": "vendors/joomla_project.json",
-      "count": 76
+      "count": 72
     },
     "juniper_networks": {
       "file": "vendors/juniper_networks.json",
-      "count": 304
+      "count": 253
     },
     "lenovo": {
       "file": "vendors/lenovo.json",
-      "count": 127
+      "count": 117
     },
     "linux": {
       "file": "vendors/linux.json",
-      "count": 8193
+      "count": 7539
     },
     "manageengine": {
       "file": "vendors/manageengine.json",
@@ -161,23 +157,23 @@
     },
     "microsoft": {
       "file": "vendors/microsoft.json",
-      "count": 8247
+      "count": 7564
     },
     "moxa": {
       "file": "vendors/moxa.json",
-      "count": 61
+      "count": 58
     },
     "mozilla": {
       "file": "vendors/mozilla.json",
-      "count": 1278
+      "count": 1197
     },
     "n_a": {
       "file": "vendors/n_a.json",
-      "count": 91
+      "count": 54
     },
     "netgear": {
       "file": "vendors/netgear.json",
-      "count": 70
+      "count": 61
     },
     "ni": {
       "file": "vendors/ni.json",
@@ -185,19 +181,19 @@
     },
     "openssl": {
       "file": "vendors/openssl.json",
-      "count": 72
+      "count": 62
     },
     "opentext": {
       "file": "vendors/opentext.json",
-      "count": 71
+      "count": 69
     },
     "oracle_corporation": {
       "file": "vendors/oracle_corporation.json",
-      "count": 3392
+      "count": 3310
     },
     "palo_alto_networks": {
       "file": "vendors/palo_alto_networks.json",
-      "count": 62
+      "count": 56
     },
     "progress": {
       "file": "vendors/progress.json",
@@ -213,63 +209,63 @@
     },
     "qnap_systems_inc": {
       "file": "vendors/qnap_systems_inc.json",
-      "count": 156
+      "count": 152
     },
     "qualcomm_inc": {
       "file": "vendors/qualcomm_inc.json",
-      "count": 863
+      "count": 647
     },
     "red_hat": {
       "file": "vendors/red_hat.json",
-      "count": 1108
+      "count": 1102
     },
     "rockwell_automation": {
       "file": "vendors/rockwell_automation.json",
-      "count": 232
+      "count": 220
     },
     "sap_se": {
       "file": "vendors/sap_se.json",
-      "count": 297
+      "count": 223
     },
     "schneider_electric": {
       "file": "vendors/schneider_electric.json",
-      "count": 187
+      "count": 133
     },
     "siemens": {
       "file": "vendors/siemens.json",
-      "count": 845
+      "count": 652
     },
     "solarwinds": {
       "file": "vendors/solarwinds.json",
-      "count": 135
+      "count": 120
     },
     "sonicwall": {
       "file": "vendors/sonicwall.json",
-      "count": 104
+      "count": 92
     },
     "splunk": {
       "file": "vendors/splunk.json",
-      "count": 192
+      "count": 178
     },
     "suse": {
       "file": "vendors/suse.json",
-      "count": 104
+      "count": 91
     },
     "synology": {
       "file": "vendors/synology.json",
-      "count": 85
+      "count": 66
     },
     "tenda": {
       "file": "vendors/tenda.json",
-      "count": 741
+      "count": 747
     },
     "totolink": {
       "file": "vendors/totolink.json",
-      "count": 438
+      "count": 439
     },
     "tp_link": {
       "file": "vendors/tp_link.json",
-      "count": 65
+      "count": 57
     },
     "tp_link_systems_inc": {
       "file": "vendors/tp_link_systems_inc.json",
@@ -277,7 +273,7 @@
     },
     "trend_micro_inc": {
       "file": "vendors/trend_micro_inc.json",
-      "count": 145
+      "count": 135
     },
     "ubiquiti_inc": {
       "file": "vendors/ubiquiti_inc.json",
@@ -289,7 +285,7 @@
     },
     "vmware": {
       "file": "vendors/vmware.json",
-      "count": 114
+      "count": 112
     },
     "watchguard": {
       "file": "vendors/watchguard.json",
@@ -299,13 +295,9 @@
       "file": "vendors/wazuh.json",
       "count": 61
     },
-    "zoom_video_communications_inc": {
-      "file": "vendors/zoom_video_communications_inc.json",
-      "count": 57
-    },
     "zyxel": {
       "file": "vendors/zyxel.json",
-      "count": 94
+      "count": 83
     }
   }
 }

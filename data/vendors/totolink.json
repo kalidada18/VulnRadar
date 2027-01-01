@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T23:32:36+00:00",
+  "generated_at": "2027-01-01T06:42:21+00:00",
   "vendor": "totolink",
-  "count": 438,
+  "count": 439,
   "items": [
     {
       "cve_id": "CVE-2023-4746",
@@ -12459,6 +12459,36 @@
         "cpe_count": 0,
         "reference_count": 6
       }
+    },
+    {
+      "cve_id": "CVE-2026-162939",
+      "description": "A weakness has been identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This issue affects the function web_getData of the file /cgi-bin/cstecgi.cgi of the component Web Data Handler. This manipulation of the argument aptopicurl causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
+      "affected": [
+        {
+          "vendor": "totolink",
+          "product": "ex200",
+          "versions": [
+            {
+              "version": "5.2.3c.7200_B20190524",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ex200",
+        "vendor:totolink"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-19811",
