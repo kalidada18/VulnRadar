@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "tenda",
   "count": 747,
   "items": [
@@ -17271,7 +17271,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.01075,
+      "probability_score": 0.01097,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -17314,7 +17314,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.01075,
+      "probability_score": 0.01097,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -17356,7 +17356,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.01075,
+      "probability_score": 0.01097,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -17440,7 +17440,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": 0.01075,
+      "probability_score": 0.01097,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -24701,7 +24701,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00752
     },
     {
       "cve_id": "CVE-2026-162938",
@@ -24731,7 +24731,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0066
     },
     {
       "cve_id": "CVE-2026-162950",
@@ -24761,7 +24761,7 @@
         "vendor:tenda"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00603
     },
     {
       "cve_id": "CVE-2026-16248",

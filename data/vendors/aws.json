@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "aws",
   "count": 153,
   "items": [
@@ -5723,7 +5723,7 @@
         "vendor:aws"
       ],
       "active_threat": false,
-      "probability_score": 0.00619,
+      "probability_score": 0.0061,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -6596,7 +6596,7 @@
         "vendor:aws"
       ],
       "active_threat": false,
-      "probability_score": 0.00147,
+      "probability_score": 0.00149,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",

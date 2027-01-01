@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "hewlett_packard_enterprise_hpe",
   "count": 508,
   "items": [
@@ -12585,7 +12585,7 @@
         "vendor:hewlett packard enterprise (hpe)"
       ],
       "active_threat": false,
-      "probability_score": 0.00374,
+      "probability_score": 0.00383,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",

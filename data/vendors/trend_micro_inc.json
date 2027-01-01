@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "trend_micro_inc",
   "count": 135,
   "items": [
@@ -4647,7 +4647,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": true,
-      "probability_score": 0.32872,
+      "probability_score": 0.33725,
       "kev": {
         "cveID": "CVE-2025-54948",
         "vendorProject": "Trend Micro",
@@ -4701,7 +4701,7 @@
         "vendor:trend micro, inc."
       ],
       "active_threat": false,
-      "probability_score": 0.27302,
+      "probability_score": 0.28044,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",

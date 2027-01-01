@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "mozilla",
   "count": 1197,
   "items": [
@@ -12339,7 +12339,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00303,
+      "probability_score": 0.00326,
       "nvd": {
         "cvss_v3_score": 8.6,
         "cvss_v3_severity": "HIGH",
@@ -12382,7 +12382,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00261,
+      "probability_score": 0.0028,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -12662,7 +12662,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00309,
+      "probability_score": 0.00307,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -16086,7 +16086,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.01976,
+      "probability_score": 0.01963,
       "nvd": {
         "cvss_v3_score": 10.0,
         "cvss_v3_severity": "CRITICAL",
@@ -65614,7 +65614,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00408,
+      "probability_score": 0.00418,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -65682,7 +65682,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00421,
+      "probability_score": 0.0043,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -65737,7 +65737,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00365,
+      "probability_score": 0.00373,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -65805,7 +65805,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00395,
+      "probability_score": 0.00404,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -65861,7 +65861,7 @@
         "vendor:mozilla"
       ],
       "active_threat": false,
-      "probability_score": 0.00309,
+      "probability_score": 0.00316,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",

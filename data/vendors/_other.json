@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "_other",
   "count": 3684,
   "items": [
@@ -3599,7 +3599,7 @@
         "vendor:rapid7"
       ],
       "active_threat": false,
-      "probability_score": 0.00177,
+      "probability_score": 0.00181,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -4553,7 +4553,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01828,
+      "probability_score": 0.01813,
       "kev": {
         "cveID": "CVE-2023-26083",
         "vendorProject": "Arm",
@@ -4655,7 +4655,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.68079,
+      "probability_score": 0.67856,
       "kev": {
         "cveID": "CVE-2023-28461",
         "vendorProject": "Array Networks",
@@ -5979,7 +5979,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.93963,
+      "probability_score": 0.94748,
       "kev": {
         "cveID": "CVE-2024-51378",
         "vendorProject": "CyberPersons",
@@ -14351,7 +14351,7 @@
         "vendor:trellix"
       ],
       "active_threat": true,
-      "probability_score": 0.0167,
+      "probability_score": 0.03171,
       "kev": {
         "cveID": "CVE-2026-13403",
         "vendorProject": "Trellix",
@@ -25184,7 +25184,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01195,
+      "probability_score": 0.01208,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -25242,7 +25242,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01166,
+      "probability_score": 0.01198,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -25282,7 +25282,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00409,
+      "probability_score": 0.0042,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -26407,7 +26407,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0228,
+      "probability_score": 0.02232,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -34160,7 +34160,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00806,
+      "probability_score": 0.00775,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -39808,7 +39808,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00647,
+      "probability_score": 0.00623,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -39929,7 +39929,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00782,
+      "probability_score": 0.00804,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -39969,7 +39969,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00847,
+      "probability_score": 0.0087,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -40009,7 +40009,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00957,
+      "probability_score": 0.00984,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -40049,7 +40049,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0071,
+      "probability_score": 0.00729,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -49785,7 +49785,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.33392,
+      "probability_score": 0.34549,
       "kev": {
         "cveID": "CVE-2023-26359",
         "vendorProject": "Adobe",
@@ -50358,7 +50358,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.84461,
+      "probability_score": 0.84223,
       "kev": {
         "cveID": "CVE-2025-54253",
         "vendorProject": "Adobe",
@@ -57358,7 +57358,7 @@
         "vendor:mailcow"
       ],
       "active_threat": false,
-      "probability_score": 0.02243,
+      "probability_score": 0.02229,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -63647,7 +63647,7 @@
         "vendor:zscaler"
       ],
       "active_threat": false,
-      "probability_score": 0.00424,
+      "probability_score": 0.00442,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -66779,7 +66779,7 @@
         "vendor:zabbix"
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00316,
       "nvd": {
         "cvss_v3_score": 6.8,
         "cvss_v3_severity": "MEDIUM",
@@ -66852,7 +66852,7 @@
         "vendor:zabbix"
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00316,
       "nvd": {
         "cvss_v3_score": 6.8,
         "cvss_v3_severity": "MEDIUM",
@@ -69754,7 +69754,7 @@
         "vendor:sangfor"
       ],
       "active_threat": false,
-      "probability_score": 0.64974,
+      "probability_score": 0.66546,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -85133,7 +85133,7 @@
         "vendor:meta"
       ],
       "active_threat": false,
-      "probability_score": 0.01591,
+      "probability_score": 0.01654,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -107908,7 +107908,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.64275,
+      "probability_score": 0.66288,
       "kev": {
         "cveID": "CVE-2026-61500",
         "vendorProject": "Rejetto",
@@ -113677,7 +113677,7 @@
         "vendor:rack"
       ],
       "active_threat": false,
-      "probability_score": 0.00307,
+      "probability_score": 0.00302,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -120088,7 +120088,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.60536,
+      "probability_score": 0.60272,
       "kev": {
         "cveID": "CVE-2024-54085",
         "vendorProject": "AMI",
@@ -136870,7 +136870,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.5622,
+      "probability_score": 0.57837,
       "kev": {
         "cveID": "CVE-2025-14611",
         "vendorProject": "Gladinet",
@@ -140034,7 +140034,7 @@
         "vendor:djangoproject"
       ],
       "active_threat": false,
-      "probability_score": 0.00873,
+      "probability_score": 0.0086,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -140104,7 +140104,7 @@
         "vendor:djangoproject"
       ],
       "active_threat": false,
-      "probability_score": 0.00485,
+      "probability_score": 0.00477,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -140174,7 +140174,7 @@
         "vendor:djangoproject"
       ],
       "active_threat": false,
-      "probability_score": 0.0051,
+      "probability_score": 0.00502,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -145938,7 +145938,7 @@
         "vendor:eli"
       ],
       "active_threat": false,
-      "probability_score": 0.00182,
+      "probability_score": 0.0019,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -145987,7 +145987,7 @@
         "vendor:eli"
       ],
       "active_threat": false,
-      "probability_score": 0.00216,
+      "probability_score": 0.00222,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -152060,7 +152060,7 @@
         "vendor:nihon kohden corporation"
       ],
       "active_threat": false,
-      "probability_score": 0.00526,
+      "probability_score": 0.00565,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -164561,7 +164561,7 @@
         "vendor:the wikimedia foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00305,
+      "probability_score": 0.00312,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -172003,7 +172003,7 @@
         "vendor:citrix netscaler"
       ],
       "active_threat": true,
-      "probability_score": 0.83116,
+      "probability_score": 0.84134,
       "kev": {
         "cveID": "CVE-2026-88771",
         "vendorProject": "Citrix",
@@ -179331,7 +179331,7 @@
         "vendor:krayin"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00337
     },
     {
       "cve_id": "CVE-2026-41452",
@@ -181779,7 +181779,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.09362,
+      "probability_score": 0.10898,
       "kev": {
         "cveID": "CVE-2026-139968",
         "vendorProject": "Six Apart",
@@ -191341,7 +191341,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01446,
+      "probability_score": 0.08548,
       "kev": {
         "cveID": "CVE-2026-160777",
         "vendorProject": "Halo Service Solutions",
@@ -191637,7 +191637,7 @@
         "vendor:xiaokai-wang"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.005
     },
     {
       "cve_id": "CVE-2026-17510",
@@ -195558,7 +195558,7 @@
         "vendor:github.com/jackc/pgx/v5"
       ],
       "active_threat": false,
-      "probability_score": 0.00687,
+      "probability_score": 0.00677,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -195601,7 +195601,7 @@
         "vendor:github.com/jackc/pgx/v5"
       ],
       "active_threat": false,
-      "probability_score": 0.00687,
+      "probability_score": 0.00677,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",

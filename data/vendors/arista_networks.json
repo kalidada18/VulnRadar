@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "arista_networks",
   "count": 96,
   "items": [
@@ -334,7 +334,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00317,
+      "probability_score": 0.00323,
       "nvd": {
         "cvss_v3_score": 5.9,
         "cvss_v3_severity": "MEDIUM",
@@ -640,7 +640,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.0443,
+      "probability_score": 0.04508,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -725,7 +725,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00302,
+      "probability_score": 0.00307,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -1918,7 +1918,7 @@
         "vendor:arista networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00386,
+      "probability_score": 0.00401,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

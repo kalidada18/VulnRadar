@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "palo_alto_networks",
   "count": 56,
   "items": [
@@ -2009,7 +2009,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": false,
-      "probability_score": 0.0041,
+      "probability_score": 0.00414,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -3011,7 +3011,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00411,
+      "probability_score": 0.00414,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -4121,7 +4121,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00991,
+      "probability_score": 0.01,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -4602,7 +4602,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": true,
-      "probability_score": 0.96449,
+      "probability_score": 0.96956,
       "kev": {
         "cveID": "CVE-2026-0257",
         "vendorProject": "Palo Alto Networks",
@@ -5486,7 +5486,7 @@
         "vendor:palo alto networks"
       ],
       "active_threat": true,
-      "probability_score": 0.41528,
+      "probability_score": 0.41982,
       "kev": {
         "cveID": "CVE-2026-0300",
         "vendorProject": "Palo Alto Networks",

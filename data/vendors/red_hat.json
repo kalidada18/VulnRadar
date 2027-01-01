@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "red_hat",
   "count": 1102,
   "items": [
@@ -2668,7 +2668,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00515,
+      "probability_score": 0.00519,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -5683,7 +5683,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.0027,
+      "probability_score": 0.00272,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -6308,7 +6308,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00272,
+      "probability_score": 0.00275,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -7249,7 +7249,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00548,
+      "probability_score": 0.00553,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -8632,7 +8632,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00987,
+      "probability_score": 0.00995,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -8860,7 +8860,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00279,
+      "probability_score": 0.00281,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -9609,7 +9609,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00662,
+      "probability_score": 0.00667,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -10946,7 +10946,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.01714,
+      "probability_score": 0.01729,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -45858,7 +45858,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00736,
+      "probability_score": 0.00742,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -76935,7 +76935,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00777,
+      "probability_score": 0.0081,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -82101,7 +82101,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00186,
+      "probability_score": 0.00183,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -101626,7 +101626,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.01126,
+      "probability_score": 0.0117,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -115629,7 +115629,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.0022,
+      "probability_score": 0.00228,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -115676,7 +115676,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00328,
+      "probability_score": 0.00341,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -148681,7 +148681,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.01514
     },
     {
       "cve_id": "CVE-2026-146709",
@@ -154899,7 +154899,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00674,
+      "probability_score": 0.00665,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -156338,7 +156338,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00764,
+      "probability_score": 0.00909,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -174139,7 +174139,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00846,
+      "probability_score": 0.00835,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -174378,7 +174378,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00324
     },
     {
       "cve_id": "CVE-2026-16102",
@@ -205206,7 +205206,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.22094,
+      "probability_score": 0.21795,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -205682,7 +205682,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00157,
+      "probability_score": 0.00155,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",

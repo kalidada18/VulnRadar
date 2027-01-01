@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "dell",
   "count": 760,
   "items": [
@@ -15494,7 +15494,7 @@
         "vendor:dell"
       ],
       "active_threat": false,
-      "probability_score": 0.00327,
+      "probability_score": 0.0034,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

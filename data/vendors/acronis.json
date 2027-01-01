@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "acronis",
   "count": 61,
   "items": [
@@ -1350,7 +1350,7 @@
         "vendor:acronis"
       ],
       "active_threat": false,
-      "probability_score": 0.00191,
+      "probability_score": 0.00205,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -1828,7 +1828,7 @@
         "vendor:acronis"
       ],
       "active_threat": false,
-      "probability_score": 0.00165,
+      "probability_score": 0.00169,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -1910,7 +1910,7 @@
         "vendor:acronis"
       ],
       "active_threat": false,
-      "probability_score": 0.00133,
+      "probability_score": 0.00143,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",

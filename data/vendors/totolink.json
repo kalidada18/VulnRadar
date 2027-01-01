@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21+00:00",
+  "generated_at": "2027-01-01T15:51:20+00:00",
   "vendor": "totolink",
   "count": 439,
   "items": [
@@ -7862,7 +7862,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.01057,
+      "probability_score": 0.01075,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -7904,7 +7904,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.01061,
+      "probability_score": 0.0108,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -7946,7 +7946,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.0106,
+      "probability_score": 0.01079,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -8282,7 +8282,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.12412,
+      "probability_score": 0.1334,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -8366,7 +8366,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": 0.12412,
+      "probability_score": 0.1334,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -12488,7 +12488,7 @@
         "vendor:totolink"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0066
     },
     {
       "cve_id": "CVE-2026-19811",
