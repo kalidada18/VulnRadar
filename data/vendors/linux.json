@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:26:44+00:00",
+  "generated_at": "2027-01-02T11:26:32+00:00",
   "vendor": "linux",
   "count": 7539,
   "items": [
@@ -882125,7 +882125,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 1
+        "reference_count": 2
       }
     },
     {

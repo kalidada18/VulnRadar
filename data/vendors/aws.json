@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:26:44+00:00",
+  "generated_at": "2027-01-02T11:26:32+00:00",
   "vendor": "aws",
   "count": 153,
   "items": [
@@ -6606,7 +6606,7 @@
           "CWE-23"
         ],
         "cpe_count": 0,
-        "reference_count": 3
+        "reference_count": 4
       }
     },
     {
