@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T22:16:31+00:00",
+  "generated_at": "2027-01-02T03:26:44+00:00",
   "vendor": "_other",
-  "count": 3684,
+  "count": 3691,
   "items": [
     {
       "cve_id": "CVE-2023-0014",
@@ -53645,6 +53645,44 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-159979",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in miniOrange WordPress Social Login and Register miniorange-login-openid allows Reflected XSS.This issue affects WordPress Social Login and Register: from n/a before 7.9.5.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "miniorange",
+          "product": "wordpress social login and register",
+          "versions": [
+            {
+              "version": "0",
+              "versionType": "custom",
+              "status": "affected",
+              "lessThan": "7.9.5",
+              "changes": [
+                {
+                  "at": "7.9.5",
+                  "status": "unaffected"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:wordpress social login and register",
+        "vendor:miniorange"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-28008",
@@ -175233,6 +175271,106 @@
       }
     },
     {
+      "cve_id": "CVE-2026-158615",
+      "description": "In HAProxy 3.2.5 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11, and 3.5 before 3.5.2, when data is fast-forwarded (zero-copy forwarding) on an HTTP/2 connection, a pending RST_STREAM frame can be emitted at an incorrect point, causing a one-byte out-of-bounds write that corrupts a list pointer in adjacent memory. The malicious payload must come from a backend server, so exploitation requires an attacker who controls both a client and a server that HAProxy forwards to. In most cases the result is a crash of the HAProxy process (denial of service). On an otherwise idle system, it can allow reading process memory, including TLS secrets; this was demonstrated on ARM64. The issue does not allow arbitrary code execution but can expose memory/secrets.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "haproxy",
+          "product": "haproxy",
+          "versions": [
+            {
+              "lessThan": "3.2.31",
+              "status": "affected",
+              "version": "3.2.5",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.3.21",
+              "status": "affected",
+              "version": "3.3.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.4.11",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.5.2",
+              "status": "affected",
+              "version": "3.5.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise",
+          "versions": [
+            {
+              "lessThan": "3.2r1-lb-1.0.0-380.1675",
+              "status": "affected",
+              "version": "3.2r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.3r1-lb-1.0.0-379.1473",
+              "status": "affected",
+              "version": "3.3r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4r1-lb-1.0.0-383.1042",
+              "status": "affected",
+              "version": "3.4r1",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy aloha",
+          "versions": [
+            {
+              "lessThan": "17.5.43",
+              "status": "affected",
+              "version": "17.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.0.22",
+              "status": "affected",
+              "version": "18.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.5.7",
+              "status": "affected",
+              "version": "18.5",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:haproxy",
+        "product:haproxy aloha",
+        "product:haproxy enterprise",
+        "vendor:haproxy"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00983
+    },
+    {
       "cve_id": "CVE-2026-159626",
       "description": "HAProxy 3.5.0 before 3.5.2 contains a heap-based buffer overflow in ssl_ocsp_create_request_details() that serializes OCSP requests into a fixed-size buffer without length checks. Remote attackers can present a client certificate with an oversized serialNumber to a TLS frontend running do-ocsp-request, overflowing the heap and crashing the worker process.",
       "cvss_score": 8.8,
@@ -179332,6 +179470,70 @@
       ],
       "active_threat": false,
       "probability_score": 0.00337
+    },
+    {
+      "cve_id": "CVE-2026-163735",
+      "description": "Krayin CRM before 2.2.9 contains an authorization bypass vulnerability in QuoteRepository::update() and LeadRepository::update() that fails to verify line item ownership. Authenticated users with quotes.edit or leads.edit permission can submit another user's quote item or lead product ID to overwrite its quantity and price and move it into their own record.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "2.2.9",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00385
+    },
+    {
+      "cve_id": "CVE-2026-163736",
+      "description": "Krayin CRM 2.1.0 before 2.2.9 contains an authorization bypass vulnerability in LeadRepository::create() and LeadRepository::update() that resolves person[id] without scoping it to the user's data scope. Authenticated users with leads.create or leads.edit permission can attach any contact id to their own lead to read that contact's name, emails, phone numbers and organization.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "krayin",
+          "product": "laravel-crm",
+          "versions": [
+            {
+              "version": "2.1.0",
+              "lessThan": "2.2.9",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:laravel-crm",
+        "vendor:krayin"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0045
     },
     {
       "cve_id": "CVE-2026-41452",
@@ -190175,6 +190377,82 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149358",
+      "description": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y",
+      "affected": [
+        {
+          "vendor": "carel industries s.p.a.",
+          "product": "boss",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "carel industries s.p.a.",
+          "product": "boss one",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "carel industries s.p.a.",
+          "product": "boss micro",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "carel industries s.p.a.",
+          "product": "boss mini",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.0 hotfix 20260501",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-149358",
+        "vendorProject": "CAREL",
+        "product": "boss Supervisors",
+        "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+        "dateAdded": "2026-12-29",
+        "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-149837",
       "description": "pynapple 0.3.5 through 0.11.4 contains an unsafe deserialization vulnerability in its NPZ loader that unpickles object arrays via np.load with allow_pickle=True. Attackers can trick users into loading a crafted .npz file with load_file() to execute arbitrary code with that user's privileges.",
       "cvss_score": 8.5,
@@ -191638,6 +191916,38 @@
       ],
       "active_threat": false,
       "probability_score": 0.005
+    },
+    {
+      "cve_id": "CVE-2026-163962",
+      "description": "TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api/auth.py that allows unauthenticated attackers to guess security answers without limit. Attackers can retrieve a user's security question via POST /auth/check-reset-user and brute force answers via POST /auth/reset-password to reset passwords and take over accounts, including the administrator.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "lc044",
+          "product": "trailsnap",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "0.23.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:trailsnap",
+        "vendor:lc044"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-17510",
@@ -197360,6 +197670,38 @@
         "cpe_count": 1,
         "reference_count": 5
       }
+    },
+    {
+      "cve_id": "CVE-2026-43923",
+      "description": "The Hare standard library runtime before 0.26.0.1 on Linux does not ensure that file descriptors 0, 1, and 2 were open when starting a program in a privileged context (SUID, SGID, or AT_SECURE). A local attacker able to execute an affected SUID/SGID Hare binary could close one or more of these descriptors before exec, causing the next file opened by the program to occupy that descriptor number. Subsequent I/O the program directs at stdin/stdout/stderr, including ordinary output, logs, abort messages, would then read from or write to the opened files using the program's elevated privileges. On FreeBSD and other BSDs, this is mitigated in the kernel (see SA-02:23); on Linux this is the userspace's responsibility.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "sircmpwn",
+          "product": "hare",
+          "versions": [
+            {
+              "lessThan": "0.26.0.1",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hare",
+        "vendor:sircmpwn"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-44265",
